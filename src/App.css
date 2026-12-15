@@ -1,43 +1,26 @@
-.teste {
-  max-width: 480px;
-  margin: 0 auto;
-  padding: 80px 24px;
-  text-align: center;
+/* O Canvas ocupa todo o pai, então o pai precisa de altura */
+.palco {
+  position: relative;
+  height: 100vh;
 }
 
-h1 {
-  font-size: 56px;
+.legenda {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  pointer-events: none;
+}
+
+.legenda h1 {
+  font-size: 48px;
   font-weight: 300;
   letter-spacing: 0.08em;
   margin: 0;
 }
 
-.sub {
+.legenda p {
   color: #a89f94;
-  margin: 8px 0 40px;
-}
-
-ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  text-align: left;
-}
-
-li {
-  display: flex;
-  justify-content: space-between;
-  padding: 12px 0;
-  border-bottom: 1px solid #2a2622;
-}
-
-.ok {
-  color: #c9a96e;
-  font-family: ui-monospace, monospace;
-}
-
-.aviso {
-  margin-top: 48px;
-  font-size: 13px;
-  color: #6f675e;
+  margin: 8px 0 0;
 }
