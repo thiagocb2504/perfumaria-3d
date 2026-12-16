@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# fotos oficiais das marcas (só referência de estudo, não versionar)
+blender/referencias/
+# prévias geradas pelo Blender
+blender/previas/
+*.blend1

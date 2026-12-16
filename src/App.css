@@ -24,3 +24,44 @@
   color: #a89f94;
   margin: 8px 0 0;
 }
+
+.legenda p span {
+  opacity: 0.6;
+}
+
+/* Seletor de marcas na parte de baixo */
+.marcas {
+  position: absolute;
+  bottom: 28px;
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 24px;
+}
+
+.marcas button {
+  background: rgba(242, 236, 228, 0.06);
+  border: 1px solid rgba(201, 169, 110, 0.35);
+  color: #d8cfc4;
+  font: inherit;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.marcas button:hover {
+  border-color: #c9a96e;
+  color: #f2ece4;
+}
+
+.marcas button.ativo {
+  background: #c9a96e;
+  border-color: #c9a96e;
+  color: #14110f;
+}
