@@ -8,7 +8,7 @@ import {
 } from '@react-three/drei'
 import Frasco from './Frasco.jsx'
 
-export default function Cena({ url }) {
+export default function Cena({ frasco }) {
   return (
     <Canvas
       dpr={[1, 2]}
@@ -39,7 +39,7 @@ export default function Cena({ url }) {
 
       {/* Frasco 3D modelado no Blender (fase 3) */}
       <Suspense fallback={null}>
-        <Frasco key={url} url={url} />
+        <Frasco key={frasco.id} url={frasco.url} corNevoa={frasco.cor_nevoa} />
       </Suspense>
 
       {/* Sombra suave no "chão" */}

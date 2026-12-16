@@ -3,35 +3,135 @@ import * as THREE from 'three'
 import { useFrame } from '@react-three/fiber'
 import { useGLTF } from '@react-three/drei'
 import { FRASCOS } from '../frascos.js'
+import Borrifada from './Borrifada.jsx'
 
 // Os modelos vêm do Blender em tamanho real (metros), cada um com uma altura.
 // Todos são ajustados para ALTURA unidades na cena, com a base em BASE_Y.
 const ALTURA = 2.6
 const BASE_Y = -1.3
 
-export default function Frasco({ url }) {
+// Sequência da borrifada (segundos). Na fase 4 ela roda sozinha, em ciclo;
+// na fase 5 o mesmo "s" passa a vir da rolagem da tela.
+export const SEQUENCIA = {
+  duracao: 10,
+  tampaSobe: [0.8, 1.8], // tampa desencaixa e sobe
+  tampaLado: [1.6, 2.6], // tampa vai para o lado
+  inclina: [2.4, 3.2], // frasco vai para a diagonal
+  disparos: [3.5, 4.9], // duas apertadas no bico
+  volta: [7.4, 8.2], // frasco volta a ficar em pé
+  tampaVolta: [8.0, 8.8], // tampa volta para o lado de cima
+  tampaEncaixa: [8.8, 9.6], // tampa encaixa
+}
+const INCLINACAO = 0 // frasco em pé (Thiago preferiu sem inclinar); o jato sai reto e cai com a gravidade
+const SUBIDA_TAMPA = 0.03 // metros (modelo em tamanho real): o bastante para a tampa passar do bico
+
+// 0 -> 1 suave entre a e b
+function rampa(s, [a, b]) {
+  const x = Math.min(1, Math.max(0, (s - a) / (b - a)))
+  return x * x * (3 - 2 * x)
+}
+
+/** Mede o modelo no espaço dele: caixa para escalar e centralizar. */
+function medir(scene) {
+  scene.updateMatrixWorld(true)
+  const inversa = scene.matrixWorld.clone().invert()
+  const medirCaixa = (raiz) => {
+    const caixa = new THREE.Box3()
+    const v = new THREE.Vector3()
+    const m = new THREE.Matrix4()
+    raiz.traverse((o) => {
+      if (!o.isMesh) return
+      m.multiplyMatrices(inversa, o.matrixWorld)
+      const pos = o.geometry.attributes.position
+      for (let i = 0; i < pos.count; i++) caixa.expandByPoint(v.fromBufferAttribute(pos, i).applyMatrix4(m))
+    })
+    return caixa
+  }
+  const caixa = medirCaixa(scene)
+  const centro = caixa.getCenter(new THREE.Vector3())
+  const alt = caixa.max.y - caixa.min.y
+  return {
+    escala: ALTURA / alt,
+    alt,
+    largura: caixa.max.x - caixa.min.x,
+    centro: [-centro.x, -caixa.min.y, -centro.z],
+  }
+}
+
+export default function Frasco({ url, corNevoa }) {
   const { scene } = useGLTF(url)
-  const grupo = useRef()
 
-  // mede o modelo uma vez: escala para a altura padrão e centraliza no eixo
-  const { escala, centro } = useMemo(() => {
-    const caixa = new THREE.Box3().setFromObject(scene)
-    const tam = caixa.getSize(new THREE.Vector3())
-    const c = caixa.getCenter(new THREE.Vector3())
-    return { escala: ALTURA / tam.y, centro: [-c.x, -caixa.min.y, -c.z] }
+  // cópia própria (a tampa é tirada do frasco e anda sozinha)
+  const { modelo, tampa, bocal, base } = useMemo(() => {
+    const modelo = scene.clone(true)
+    const tampa = modelo.getObjectByName('Tampa')
+    const bocal = modelo.getObjectByName('Bocal')
+    return { modelo, tampa, bocal, base: tampa ? tampa.position.clone() : null }
   }, [scene])
+  const m = useMemo(() => medir(modelo), [modelo])
+  if (tampa && tampa.parent === modelo) modelo.remove(tampa)
 
-  // Balança devagar de um lado para o outro, mostrando mais a frente do frasco
+  const balanco = useRef()
+  const pivo = useRef()
+  const controle = useRef({ origem: new THREE.Vector3(), direcao: new THREE.Vector3(-1, 0, 0), disparos: [-100, -100] })
+  const anterior = useRef(0)
+  const q = useMemo(() => new THREE.Quaternion(), [])
+
+  const pivoY = m.alt * 0.45 // o frasco gira em volta do meio (como na mão)
+
   useFrame((state) => {
-    grupo.current.rotation.y = Math.sin(state.clock.elapsedTime * 0.5) * 0.45
+    const relogio = state.clock.elapsedTime
+    const s = relogio % SEQUENCIA.duracao
+    const S = SEQUENCIA
+
+    // fora da sequência o frasco balança de leve; durante ela fica de frente
+    const emCena = rampa(s, [0.2, 0.8]) * (1 - rampa(s, [9.3, 9.9]))
+    balanco.current.rotation.y = Math.sin(relogio * 0.5) * 0.35 * (1 - emCena)
+
+    // frasco na diagonal
+    const inc = rampa(s, S.inclina) * (1 - rampa(s, S.volta))
+    pivo.current.rotation.z = INCLINACAO * inc
+
+    // tampa: sobe, vai para a direita e gira um pouco; depois faz o caminho de volta
+    if (tampa) {
+      const sobe = rampa(s, S.tampaSobe) * (1 - rampa(s, S.tampaEncaixa))
+      const lado = rampa(s, S.tampaLado) * (1 - rampa(s, S.tampaVolta))
+      tampa.position.set(
+        base.x + m.centro[0] + lado * m.largura * 0.95,
+        base.y + m.centro[1] + sobe * SUBIDA_TAMPA - lado * m.alt * 0.42,
+        base.z + m.centro[2],
+      )
+      tampa.rotation.z = -0.35 * lado
+    }
+
+    // bico: posição e direção do jato no mundo (o furo aponta para -X do frasco)
+    if (bocal) {
+      bocal.getWorldPosition(controle.current.origem)
+      bocal.getWorldQuaternion(q)
+      controle.current.direcao.set(-1, 0, 0.12).applyQuaternion(q).normalize()
+    }
+    // registra cada apertada quando a sequência passa pelo instante dela
+    S.disparos.forEach((d, i) => {
+      if (anterior.current < d && s >= d) controle.current.disparos[i] = relogio - (s - d)
+    })
+    anterior.current = s
   })
 
   return (
-    <group ref={grupo} position={[0, BASE_Y, 0]} scale={escala}>
-      <primitive object={scene} position={centro} />
-    </group>
+    <>
+      <group ref={balanco} position={[0, BASE_Y, 0]} scale={m.escala}>
+        <group ref={pivo} position={[0, pivoY, 0]}>
+          <group position={[0, -pivoY, 0]}>
+            <primitive object={modelo} position={m.centro} />
+          </group>
+        </group>
+        {tampa && <primitive object={tampa} />}
+      </group>
+      {bocal && <Borrifada cor={corNevoa} controle={controle} />}
+    </>
   )
 }
+
 
 // baixa todos os frascos em segundo plano, para a troca ser imediata
 FRASCOS.forEach((f) => useGLTF.preload(f.url))

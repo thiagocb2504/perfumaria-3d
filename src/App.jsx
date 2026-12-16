@@ -8,7 +8,7 @@ export default function App() {
 
   return (
     <main className="palco">
-      <Cena url={atual.url} />
+      <Cena frasco={atual} />
       <div className="legenda">
         <h1>Perfumaí</h1>
         <p>
