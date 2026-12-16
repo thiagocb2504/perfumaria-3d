@@ -8,6 +8,7 @@ import Inicio from './paginas/Inicio.jsx'
 import PaginaCasa from './paginas/PaginaCasa.jsx'
 import { MARCAS } from './data/dados.js'
 import { useRota } from './rota.js'
+import { asset } from './asset.js'
 import './App.css'
 
 gsap.registerPlugin(ScrollTrigger, useGSAP)
@@ -32,6 +33,7 @@ export default function App() {
       <Navbar rota={rota} />
       <main>{marca ? <PaginaCasa key={marca.slug} marca={marca} /> : <Inicio ancora={rota.ancora} />}</main>
       <footer className="rodape">
+        <img className="rodape-marca" src={asset('logo-creme.webp')} alt="" />
         <p className="rodape-logo">Perfumaí</p>
         <p>
           Projeto de estudo e portfólio, sem fins comerciais e sem vínculo com as marcas citadas. Imagens, nomes e marcas

@@ -45,8 +45,9 @@ export default function Navbar({ rota }) {
   return (
     <>
       <header className={`navbar ${solida ? 'solida' : ''}`}>
-        <a className="navbar-logo" href="#/" onClick={fechar}>
-          Perfumaí
+        <a className="navbar-logo" href="#/" onClick={fechar} aria-label="Perfumaí, página inicial">
+          <img src={asset('logo.webp')} alt="" />
+          <span>Perfumaí</span>
         </a>
         <nav className="navbar-links" aria-label="Principal">
           <a href="#/" className={rota.pagina === 'inicio' && !rota.ancora ? 'ativo' : ''}>
