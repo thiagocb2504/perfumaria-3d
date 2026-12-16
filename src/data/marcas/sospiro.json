@@ -1,0 +1,199 @@
+{
+  "marca": "Sospiro",
+  "slug": "sospiro",
+  "site_oficial": "https://sospirointernational.com",
+  "historia_marca": "Sospiro quer dizer \"suspiro\" em italiano, e a casa nasceu na Itália em 2011 com a proposta de compor perfumes como quem escreve música erudita: em movimentos que crescem e se resolvem, à maneira de uma ópera. Desde o início mirou tanto a Europa quanto o Golfo, usando o oud como mais um instrumento da orquestra, nunca como protagonista. Em 2022 a marca abriu um novo capítulo a partir de Dubai, com coleção renovada e criações novas. As marcas registradas seguem as mesmas: frascos de veludo com acabamento que lembra a asa de uma borboleta, símbolo de amor da casa, e nomes tirados do vocabulário musical.",
+  "fonte_historia_marca": "https://sospirointernational.com/pages/about-sospiro",
+  "perfumes": [
+    {
+      "nome": "Vibrato",
+      "slug": "vibrato",
+      "campeao": true,
+      "historia": "Assinado pelo veterano Christian Provenzano, Vibrato é o perfume que viralizou e levou a Sospiro a um público global. A casa o apresenta como um equilíbrio entre o frescor cítrico da abertura e um fundo quente, polido e atalcado, que deixa uma presença confortável e duradoura.",
+      "fonte_historia": "https://sospirointernational.com/products/vibrato | https://sospirointernational.com/pages/perfumers | https://sospirointernational.com/pages/about-sospiro",
+      "piramide": {
+        "topo": ["toranja", "bergamota", "tangerina", "gengibre", "alecrim"],
+        "coracao": ["magnólia", "rosa damascena", "madeira loura"],
+        "fundo": ["vetiver", "patchouli", "sândalo", "almíscar", "âmbar", "fava tonka"]
+      },
+      "fonte_notas": "Site oficial: https://sospirointernational.com/products/vibrato",
+      "foto_recortada": "/fotos/sospiro/vibrato.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0627/8381/5913/files/11.webp?v=1771571217",
+      "a_revisar": [
+        "Foto oficial tem fundo cinza-claro (não branco puro) com sombra suave; pode precisar de recorte."
+      ]
+    },
+    {
+      "nome": "Accento Viola",
+      "slug": "accento-viola",
+      "campeao": false,
+      "historia": "Na loja oficial da Sospiro, o Accento aparece como Accento Viola, em frasco de veludo roxo. A casa o descreve como um feitiço de elegância e sedução que oscila entre alegria e profundidade, deixando um rastro luminoso e uma felicidade quase sem explicação.",
+      "fonte_historia": "https://sospirointernational.com/products/accento",
+      "piramide": {
+        "topo": ["abacaxi", "jacinto"],
+        "coracao": ["jasmim", "íris", "pimenta-rosa"],
+        "fundo": ["almíscar", "âmbar", "vetiver", "patchouli", "baunilha"]
+      },
+      "fonte_notas": "Site oficial: https://sospirointernational.com/products/accento",
+      "foto_recortada": "/fotos/sospiro/accento-viola.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0627/8381/5913/files/2_12e20fdb-ebef-42f2-a1f8-c9e4d23471c8.webp?v=1771570904",
+      "a_revisar": [
+        "A lista pedia \"Accento\"; na loja oficial da Sospiro o nome é \"Accento Viola\" (endereço /products/accento), por isso usei o nome oficial.",
+        "A Xerjoff vende à parte um \"Accento\" (coleção Vibe) com a mesma pirâmide de notas; confirmar se o projeto quer as duas versões.",
+        "Foto oficial tem fundo cinza-claro (não branco puro) com sombra suave; pode precisar de recorte."
+      ]
+    },
+    {
+      "nome": "Dolce Melodia",
+      "slug": "dolce-melodia",
+      "campeao": false,
+      "historia": "Dolce Melodia é apresentado pela casa como uma melodia de doçura e sedução, íntima e luminosa. A ideia é a de um refrão querido que envolve a pele com calor e maciez e fica ecoando do primeiro ao último instante.",
+      "fonte_historia": "https://sospirointernational.com/products/dolce-melodia",
+      "piramide": {
+        "topo": ["tangerina", "laranja", "açafrão"],
+        "coracao": ["rosa", "jasmim", "gardênia", "pera", "cassis"],
+        "fundo": ["sândalo", "baunilha", "almíscar branco"]
+      },
+      "fonte_notas": "Site oficial: https://sospirointernational.com/products/dolce-melodia",
+      "foto_recortada": "/fotos/sospiro/dolce-melodia.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0627/8381/5913/files/21.webp?v=1771571756",
+      "a_revisar": [
+        "Foto oficial tem fundo cinza-claro (não branco puro) com sombra suave; pode precisar de recorte."
+      ]
+    },
+    {
+      "nome": "Opera",
+      "slug": "opera",
+      "campeao": false,
+      "historia": "Hoje vendido pela Xerjoff na coleção Vibe, Opera tem personalidade sofisticada e aristocrática. A marca o associa a uma noite de gala numa sala de concertos forrada de veludo vermelho, com plateia elegante esperando o espetáculo começar.",
+      "fonte_historia": "https://www.xerjoff.com/products/opera-eau-de-parfum",
+      "piramide": {
+        "topo": ["frutas", "rosa turca"],
+        "coracao": ["couro", "âmbar", "noz-moscada", "ylang-ylang"],
+        "fundo": ["cedro", "vetiver", "almíscar", "patchouli", "baunilha"]
+      },
+      "fonte_notas": "Site oficial (Xerjoff): https://www.xerjoff.com/products/opera-eau-de-parfum",
+      "foto_recortada": "/fotos/sospiro/opera.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-opera-eau-de-parfum-50ml.png?v=1745413713",
+      "a_revisar": [
+        "Opera NÃO está na loja oficial da Sospiro; hoje é vendido no site oficial da Xerjoff (coleção Vibe). História, notas e foto vêm da Xerjoff, e a foto mostra o frasco Xerjoff, não o de veludo da Sospiro.",
+        "A Sospiro tem atualmente um perfume diferente chamado \"Opera Grande\" (de Christian Provenzano); confirmar qual dos dois o projeto quer.",
+        "Origem do Opera como criação Sospiro só aparece em fontes secundárias (lojas e Parfumo), não no site oficial."
+      ]
+    },
+    {
+      "nome": "Muse",
+      "slug": "muse",
+      "campeao": false,
+      "historia": "Muse é um floral frutado da coleção Vibe da Xerjoff, inspirado nas figuras que servem de inspiração a artistas. A marca o descreve como sensual e um pouco misterioso, deixando cada ingrediente ter seu momento de protagonista ao longo de uma evolução demorada.",
+      "fonte_historia": "https://www.xerjoff.com/products/muse-eau-de-parfum",
+      "piramide": {
+        "topo": ["acorde de couro", "ameixa", "flores brancas"],
+        "coracao": ["davana", "jasmim", "ládano"],
+        "fundo": ["patchouli", "âmbar", "benjoim", "framboesa"]
+      },
+      "fonte_notas": "Site oficial (Xerjoff): https://www.xerjoff.com/products/muse-eau-de-parfum",
+      "foto_recortada": "/fotos/sospiro/muse.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-muse-eau-de-parfum-50ml.png?v=1745851863",
+      "a_revisar": [
+        "Muse NÃO está na loja oficial da Sospiro; é um perfume da Xerjoff (coleção Vibe). Não encontrei fonte confiável dizendo que já foi da Sospiro — verificar se deve ficar nesta marca ou ir para a Xerjoff.",
+        "A foto mostra o frasco Xerjoff."
+      ]
+    },
+    {
+      "nome": "Erba Pura Magica",
+      "slug": "erba-pura-magica",
+      "campeao": false,
+      "historia": "Erba Pura Magica é a versão da Sospiro para a ideia de Erba Pura, em frasco de veludo turquesa. A casa o descreve como uma ária alegre e cheia de movimento, luminosa e macia, que deixa um rastro de encantamento sereno.",
+      "fonte_historia": "https://sospirointernational.com/products/erba-pura",
+      "piramide": {
+        "topo": ["jasmim", "bergamota", "limão-siciliano", "notas frutadas"],
+        "coracao": ["notas balsâmicas", "íris"],
+        "fundo": ["âmbar", "almíscar", "caramelo", "cedro"]
+      },
+      "fonte_notas": "Site oficial: https://sospirointernational.com/products/erba-pura",
+      "foto_recortada": "/fotos/sospiro/erba-pura-magica.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0627/8381/5913/files/14.webp?v=1771570972",
+      "a_revisar": [
+        "É um perfume diferente do Erba Pura da Xerjoff (pirâmides distintas); a frase \"versão da Sospiro para a ideia de Erba Pura\" é dedução pelo nome, não está no site oficial.",
+        "Foto oficial tem fundo cinza-claro (não branco puro) com sombra suave; pode precisar de recorte."
+      ]
+    },
+    {
+      "nome": "Il Padrino",
+      "slug": "il-padrino",
+      "campeao": false,
+      "historia": "Il Padrino é descrito pela Sospiro como uma força silenciosa, feita de confiança e contenção, como um legado passado em voz baixa. É um perfume quente e envolvente, que transmite autoridade calma, proteção e uma serenidade masculina atemporal.",
+      "fonte_historia": "https://sospirointernational.com/products/il-padrino",
+      "piramide": {
+        "topo": ["rum", "amaretto", "cassis", "bergamota"],
+        "coracao": ["flor de patchouli", "âmbar", "sândalo"],
+        "fundo": ["ládano", "baunilha", "benjoim"]
+      },
+      "fonte_notas": "Site oficial: https://sospirointernational.com/products/il-padrino",
+      "foto_recortada": "/fotos/sospiro/il-padrino.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0627/8381/5913/files/13.webp?v=1771571988",
+      "a_revisar": [
+        "Lojas citam lançamento em 2025 (Esxence) e perfumistas Nathalie Templer e Salah Al Zarooni, mas o site oficial não confirma; não usei esses dados.",
+        "Foto oficial tem fundo cinza-claro (não branco puro) com sombra suave; pode precisar de recorte."
+      ]
+    },
+    {
+      "nome": "Cadenza",
+      "slug": "cadenza",
+      "campeao": false,
+      "historia": "Segundo a loja que o vende, Cadenza é um floral amadeirado almiscarado criado por Christian Provenzano como homenagem ao virtuosismo musical. Abre fresco e elegante, passa por um coração verde e termina num fundo quente e sofisticado.",
+      "fonte_historia": "a revisar (loja: https://www.justmylook.com/products/sospiro-cadenza-eau-de-parfum-100ml)",
+      "piramide": {
+        "topo": ["jasmim", "bergamota"],
+        "coracao": ["notas amadeiradas", "notas verdes", "lírio-do-vale"],
+        "fundo": ["sândalo", "almíscar", "âmbar", "vetiver", "patchouli"]
+      },
+      "fonte_notas": "a revisar (loja: https://www.justmylook.com/products/sospiro-cadenza-eau-de-parfum-100ml)",
+      "foto_recortada": "/fotos/sospiro/cadenza.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0844/3861/4342/files/SOSP0009_d855b35e-dd25-418c-ad22-294f0e6daf06.png?v=1786629449",
+      "a_revisar": [
+        "Cadenza não está mais na loja oficial da Sospiro (busca e /products/cadenza retornam nada); história, notas e foto vêm da loja Just My Look, não de fonte oficial.",
+        "Fragrantica e Parfumo bloquearam o acesso automatizado (403); notas não conferidas lá. A pirâmide da loja bate com a de outras lojas vistas na busca.",
+        "Foto de loja, fundo branco; a ponta da tampa encosta na borda superior."
+      ]
+    },
+    {
+      "nome": "Bel Canto",
+      "slug": "bel-canto",
+      "campeao": false,
+      "historia": "O nome vem de um estilo de canto italiano do século XVIII, e a Sospiro usa Bel Canto como exemplo do seu método: primeiro a ideia, depois a estrutura que a interpreta. É um atalcado moderno que abre luminoso e termina macio, como uma nota sustentada no fim de uma ária.",
+      "fonte_historia": "https://sospirointernational.com/pages/art-of-sospiro | https://sospirointernational.com/products/bel-canto",
+      "piramide": {
+        "topo": ["jasmim", "cítricos"],
+        "coracao": ["notas atalcadas", "violeta", "notas verdes"],
+        "fundo": ["âmbar", "notas amadeiradas", "almíscar", "sândalo", "vetiver", "baunilha", "notas terrosas", "patchouli"]
+      },
+      "fonte_notas": "Site oficial: https://sospirointernational.com/products/bel-canto",
+      "foto_recortada": "/fotos/sospiro/bel-canto.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0627/8381/5913/files/19.webp?v=1771571525",
+      "a_revisar": [
+        "Foto oficial tem fundo cinza-claro (não branco puro) com sombra suave; pode precisar de recorte."
+      ]
+    },
+    {
+      "nome": "Wardasina",
+      "slug": "wardasina",
+      "campeao": false,
+      "historia": "Wardasina significa \"pequena rosa\" em árabe, e a rosa búlgara atalcada é o centro do perfume. Hoje na coleção Vibe da Xerjoff, ele transmite uma confiança culta e discreta, que impressiona sem fazer esforço.",
+      "fonte_historia": "https://www.xerjoff.com/products/wardasina-eau-de-parfum",
+      "piramide": {
+        "topo": ["notas herbais"],
+        "coracao": ["rosa búlgara", "cedro", "patchouli", "açafrão"],
+        "fundo": ["tabaco", "almíscar", "baunilha"]
+      },
+      "fonte_notas": "Site oficial (Xerjoff): https://www.xerjoff.com/products/wardasina-eau-de-parfum",
+      "foto_recortada": "/fotos/sospiro/wardasina.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-wardasina-eau-de-parfum-50ml.png?v=1745850456",
+      "a_revisar": [
+        "Wardasina NÃO está na loja oficial da Sospiro; hoje é vendido no site oficial da Xerjoff (coleção Vibe). História, notas e foto vêm da Xerjoff, e a foto mostra o frasco Xerjoff.",
+        "Origem do Wardasina como criação Sospiro (por volta de 2012) só aparece em fontes secundárias, não no site oficial."
+      ]
+    }
+  ]
+}

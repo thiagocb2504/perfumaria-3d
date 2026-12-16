@@ -1,0 +1,276 @@
+{
+  "marca": "Maison Crivelli",
+  "slug": "crivelli",
+  "site_oficial": "https://maisoncrivelli.com",
+  "historia_marca": "A Maison Crivelli é uma casa de perfumes parisiense fundada por Thibaud Crivelli, que nasceu em Paris e, a partir de 2006, viveu mais de dez anos em países da Ásia, onde conheceu de perto plantações de matérias-primas da perfumaria. Cada criação parte de uma lembrança de descoberta inesperada e intensa de um ingrediente, como provar maracujá numa floresta de oud ou tomar chá de hibisco num mercado de pedras preciosas. Os perfumistas convidados recebem um painel multissensorial com imagens, palavras e sons, e cada projeto é desenvolvido sem pressa, podendo levar de alguns meses até dois anos. A marca resume sua assinatura como 'a arte do inesperado', apostando em contrastes entre ingredientes.",
+  "fonte_historia_marca": "https://maisoncrivelli.com/en-gb/pages/le-fondateur | https://maisoncrivelli.com/en-gb/pages/philosophie",
+  "perfumes": [
+    {
+      "nome": "Oud Maracujá",
+      "slug": "oud-maracuja",
+      "campeao": true,
+      "historia": "Extrait de parfum criado com o perfumista Jordi Fernandez, nasce da lembrança de provar maracujá no meio de uma floresta de oud. O contraste entre o frescor suculento da fruta e o calor tropical do oud, com rosa turca e açafrão no coração, é inédito segundo a marca; foi eleito Melhor Perfume de Nicho de 2024 pelos leitores da Fragrantica.",
+      "fonte_historia": "https://maisoncrivelli.com/en-gb/products/oud-maracuja",
+      "piramide": {
+        "topo": [],
+        "coracao": [
+          "acorde de maracujá",
+          "açafrão",
+          "rosa turca",
+          "acorde de oud",
+          "benjoim",
+          "cisto",
+          "acorde de couro",
+          "patchouli",
+          "baunilha",
+          "Akigalawood"
+        ],
+        "fundo": []
+      },
+      "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/oud-maracuja (lista 'Key raw materials', sem pirâmide)",
+      "foto_recortada": "/fotos/crivelli/oud-maracuja.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/OM_FACE.png",
+      "a_revisar": [
+        "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
+      ]
+    },
+    {
+      "nome": "Hibiscus Mahajád",
+      "slug": "hibiscus-mahajad",
+      "campeao": false,
+      "historia": "Extrait de parfum assinado por Quentin Bisch, recria a memória de tomar chá de hibisco num mercado de pedras preciosas. O duo vibrante de hibisco e rosa contrasta com fava de baunilha, couro e almíscar; o nome junta 'maha' (nobre, em sânscrito) e a pedra jade.",
+      "fonte_historia": "https://maisoncrivelli.com/en-gb/products/hibiscus-mahajad",
+      "piramide": {
+        "topo": [],
+        "coracao": [
+          "rosa damascena",
+          "baunilha",
+          "couro",
+          "hortelã",
+          "cassis",
+          "semente de ambreta",
+          "canela"
+        ],
+        "fundo": []
+      },
+      "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/hibiscus-mahajad (lista 'Key raw materials', sem pirâmide)",
+      "foto_recortada": "/fotos/crivelli/hibiscus-mahajad.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/HM_FACE.png",
+      "a_revisar": [
+        "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
+      ]
+    },
+    {
+      "nome": "Iris Malikhân",
+      "slug": "iris-malikhan",
+      "campeao": false,
+      "historia": "Eau de parfum feito com Marc Zini, inspirado na descoberta de campos de íris floridos à beira de um deserto, ao pôr do sol. A íris verde e atalcada contrasta com baunilha e couro; o nome une 'malik' (rei, em árabe) e 'khân'.",
+      "fonte_historia": "https://maisoncrivelli.com/en-gb/products/iris-malikhan",
+      "piramide": {
+        "topo": [],
+        "coracao": [
+          "cipreste",
+          "lentisco",
+          "gálbano",
+          "manteiga de íris",
+          "mimosa",
+          "baunilha",
+          "acorde de couro",
+          "âmbar",
+          "almíscar"
+        ],
+        "fundo": []
+      },
+      "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/iris-malikhan (lista 'Key raw materials', sem pirâmide)",
+      "foto_recortada": "/fotos/crivelli/iris-malikhan.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/IM_FACE.png",
+      "a_revisar": [
+        "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
+      ]
+    },
+    {
+      "nome": "Papyrus Moléculaire",
+      "slug": "papyrus-moleculaire",
+      "campeao": false,
+      "historia": "Eau de parfum criado com Leslie Girard, nasce do encontro com mulheres tatuadas que fumavam cigarrilhas enquanto teciam folhas de papiro. O papiro, leitoso, amadeirado e atalcado, contrasta com um tabaco profundo; 'moléculaire' remete à faceta atalcada.",
+      "fonte_historia": "https://maisoncrivelli.com/en-gb/products/papyrus-moleculaire",
+      "piramide": {
+        "topo": [],
+        "coracao": [
+          "coentro",
+          "papiro",
+          "sândalo",
+          "pimenta-preta",
+          "fava-tonka",
+          "tabaco",
+          "acorde de couro"
+        ],
+        "fundo": []
+      },
+      "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/papyrus-moleculaire (lista 'Key raw materials', sem pirâmide)",
+      "foto_recortada": "/fotos/crivelli/papyrus-moleculaire.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/PM_FACE.png",
+      "a_revisar": [
+        "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
+      ]
+    },
+    {
+      "nome": "Santal Volcanique",
+      "slug": "santal-volcanique",
+      "campeao": false,
+      "historia": "Eau de parfum feito com Richard Ibanez, evoca o cheiro de sândalo queimado nas encostas de um vulcão em erupção. O sândalo potente ganha brilho com um café especiado, e o nome faz referência ao vulcão que inspirou a criação.",
+      "fonte_historia": "https://maisoncrivelli.com/en-gb/products/santal-volcanique",
+      "piramide": {
+        "topo": [],
+        "coracao": [
+          "gengibre",
+          "cardamomo",
+          "limão-taiti",
+          "sândalo",
+          "cedro",
+          "ylang-ylang",
+          "café",
+          "almíscar"
+        ],
+        "fundo": []
+      },
+      "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/santal-volcanique (lista 'Key raw materials', sem pirâmide)",
+      "foto_recortada": "/fotos/crivelli/santal-volcanique.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/SV_FACE.png",
+      "a_revisar": [
+        "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
+      ]
+    },
+    {
+      "nome": "Citrus Batikanga",
+      "slug": "citrus-batikanga",
+      "campeao": false,
+      "historia": "Eau de parfum assinado por Bertrand Duchaufour, leva ao caos de um mercado tropical sob tecidos coloridos, onde se bebe suco de cítricos com um toque de pimenta. A bergamota especiada contrasta com vetiver e mirra; o nome junta 'batik' (técnica de tingimento de Java) e 'kanga' (tecidos coloridos).",
+      "fonte_historia": "https://maisoncrivelli.com/en-gb/products/citrus-batikanga",
+      "piramide": {
+        "topo": [],
+        "coracao": [
+          "bergamota",
+          "laranja-amarga",
+          "pimenta-chili",
+          "vetiver",
+          "cedro",
+          "mirra"
+        ],
+        "fundo": []
+      },
+      "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/citrus-batikanga (lista 'Key raw materials', sem pirâmide)",
+      "foto_recortada": "/fotos/crivelli/citrus-batikanga.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/CB_FACE.png",
+      "a_revisar": [
+        "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
+      ]
+    },
+    {
+      "nome": "Rose Saltifolia",
+      "slug": "rose-saltifolia",
+      "campeao": false,
+      "historia": "Eau de parfum criado com Stéphanie Bakouche, inspirado num passeio à beira-mar entre campos de rosas balançados pelo vento. A rosa centifolia, cristalina, encontra uma alga marinha salgada; o nome mistura 'salt' (sal) e 'centifolia'.",
+      "fonte_historia": "https://maisoncrivelli.com/en-gb/products/rose-saltifolia",
+      "piramide": {
+        "topo": [],
+        "coracao": [
+          "laranja sanguínea",
+          "pimenta-rosa",
+          "rosa centifolia",
+          "alga marinha",
+          "Cashmeran"
+        ],
+        "fundo": []
+      },
+      "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/rose-saltifolia (lista 'Key raw materials', sem pirâmide)",
+      "foto_recortada": "/fotos/crivelli/rose-saltifolia.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/RS_FACE.png",
+      "a_revisar": [
+        "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
+      ]
+    },
+    {
+      "nome": "Tubéreuse Astrale",
+      "slug": "tubereuse-astrale",
+      "campeao": false,
+      "historia": "Extrait de parfum de Quentin Bisch, apontado pela marca como a criação mais pessoal de Thibaud Crivelli. Evoca uma noite de verão com tuberosas perfumando o ar sob a Via Láctea e estrelas cadentes, contrastando a tuberosa atalcada com a maciez de um couro tipo camurça.",
+      "fonte_historia": "https://maisoncrivelli.com/en-gb/products/tubereuse-astrale",
+      "piramide": {
+        "topo": [],
+        "coracao": [
+          "canela",
+          "tuberosa",
+          "osmanthus",
+          "semente de cenoura",
+          "cisto",
+          "acorde de couro",
+          "almíscar"
+        ],
+        "fundo": []
+      },
+      "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/tubereuse-astrale (lista 'Key raw materials', sem pirâmide)",
+      "foto_recortada": "/fotos/crivelli/tubereuse-astrale.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/TA_FACE.png",
+      "a_revisar": [
+        "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
+      ]
+    },
+    {
+      "nome": "Oud Cadenza",
+      "slug": "oud-cadenza",
+      "campeao": false,
+      "historia": "Extrait de parfum que transporta para uma festa noturna num palmeiral distante, com percussão, tochas acesas e gente dançando. Combina a energia do açúcar de cana tostado, a maciez de tâmaras cristalizadas e a força do oud; 'cadenza' lembra o ritmo musical dessa celebração.",
+      "fonte_historia": "https://maisoncrivelli.com/en-gb/products/oud-cadenza",
+      "piramide": {
+        "topo": [],
+        "coracao": [
+          "cardamomo",
+          "canela",
+          "açafrão",
+          "acorde de oud",
+          "davana",
+          "manteiga de cacau",
+          "baunilha",
+          "patchouli",
+          "fava-tonka tostada",
+          "mirra"
+        ],
+        "fundo": []
+      },
+      "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/oud-cadenza (lista 'Key raw materials', sem pirâmide)",
+      "foto_recortada": "/fotos/crivelli/oud-cadenza.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/OC_FACE.png",
+      "a_revisar": [
+        "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+        "perfumista não confirmado: a página não traz 'in collaboration with'; 'Jordi Fernandez' aparece só como etiqueta (tag) do produto"
+      ]
+    },
+    {
+      "nome": "Patchouli Magnetik",
+      "slug": "patchouli-magnetik",
+      "campeao": false,
+      "historia": "Extrait de parfum de Quentin Bisch, inspirado num passeio de moto por plantações de patchouli durante uma tempestade tropical. O patchouli escuro e amadeirado é 'eletrizado' por um duo leitoso e luminoso de sândalo e gardênia; 'magnetik' remete a essa faceta elétrica.",
+      "fonte_historia": "https://maisoncrivelli.com/en-gb/products/patchouli-magnetik",
+      "piramide": {
+        "topo": [],
+        "coracao": [
+          "acorde de gardênia",
+          "acorde de pêssego branco",
+          "patchouli",
+          "sândalo",
+          "baunilha",
+          "benjoim",
+          "acorde de couro"
+        ],
+        "fundo": []
+      },
+      "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/patchouli-magnetik (lista 'Key raw materials', sem pirâmide)",
+      "foto_recortada": "/fotos/crivelli/patchouli-magnetik.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/PK_FACE.png",
+      "a_revisar": [
+        "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
+      ]
+    }
+  ]
+}

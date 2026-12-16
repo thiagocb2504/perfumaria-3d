@@ -1,0 +1,397 @@
+{
+  "marca": "Amouage",
+  "slug": "amouage",
+  "site_oficial": "https://amouage.com",
+  "historia_marca": "A Amouage foi fundada em 1983 no Sultanato de Omã pela família Albusaidi, com a proposta de ser \"o presente dos reis\". A casa reinterpreta a tradição árabe da perfumaria com um olhar moderno, unindo Oriente e Ocidente e celebrando Omã, antigo centro do comércio de incenso e mirra. Os perfumes são compostos por perfumistas renomados em cidades como Paris, Grasse, Genebra e Nova York, e a manufatura, aberta a visitantes, fica em Mascate. Clássicos como Gold, Jubilation, Reflection, Honour e Interlude ajudaram a construir a fama da marca.",
+  "fonte_historia_marca": "https://amouage.com/pages/our-story",
+  "perfumes": [
+    {
+      "nome": "Jubilation 40 Man",
+      "slug": "jubilation-40",
+      "campeao": true,
+      "historia": "É a versão \"Exceptional Extrait\" do Jubilation XXV, com 40% de concentração de óleos perfumados. Depois de mais de dois meses de envelhecimento, a fórmula fica mais rica e cheia de camadas, celebrando uma masculinidade nobre que une Oriente e Ocidente.",
+      "fonte_historia": "https://amouage.com/products/new-jubilation-40-man-exceptional-extrait",
+      "piramide": {
+        "topo": [
+          "amora",
+          "cassis",
+          "alecrim",
+          "ládano",
+          "laranja",
+          "davana"
+        ],
+        "coracao": [
+          "giesta",
+          "olíbano",
+          "canela",
+          "cravo-da-índia",
+          "louro",
+          "rosa",
+          "semente de aipo"
+        ],
+        "fundo": [
+          "patchouli",
+          "cisto",
+          "opopânax",
+          "mirra",
+          "cedro",
+          "guaiaco",
+          "almíscar",
+          "musgo",
+          "âmbar-cinzento",
+          "oud"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://amouage.com/products/new-jubilation-40-man-exceptional-extrait",
+      "foto_recortada": "/fotos/amouage/jubilation-40.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/JUBILATION40.jpg?v=1703140272",
+      "a_revisar": [
+        "Nome oficial no site é \"Jubilation 40 Man\" (Exceptional Extrait); usei esse nome.",
+        "O site oficial cita 10 semanas de envelhecimento num trecho e 11 semanas (8 de maceração + 3 de maturação) em outro; na história escrevi \"mais de dois meses\".",
+        "\"Bay St Thomas\" traduzido como \"louro\" (é a folha de Pimenta racemosa, não o louro comum); confirmar o termo.",
+        "Foto oficial tem fundo creme com sombra (não é branco nem transparente); pode precisar de recorte."
+      ]
+    },
+    {
+      "nome": "Guidance",
+      "slug": "guidance",
+      "campeao": false,
+      "historia": "Guidance é uma releitura do trio clássico da casa: rosa, olíbano e âmbar-cinzento. Assinado por Quentin Bisch, a marca o descreve como um perfume com algo de poema e de abraço. Em 2024 recebeu prêmios como o de melhor perfume de nicho da French Fragrance Foundation.",
+      "fonte_historia": "https://amouage.com/products/100ml-guidance",
+      "piramide": {
+        "topo": [
+          "pera",
+          "olíbano",
+          "avelã"
+        ],
+        "coracao": [
+          "açafrão",
+          "rosa",
+          "jasmim-sambac",
+          "osmanthus"
+        ],
+        "fundo": [
+          "cisto",
+          "sândalo",
+          "Akigalawood",
+          "âmbar-cinzento",
+          "baunilha"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://amouage.com/products/100ml-guidance",
+      "foto_recortada": "/fotos/amouage/guidance.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/GUIDANCE_100_ML.jpg?v=1758540475",
+      "a_revisar": [
+        "Foto oficial tem fundo creme com sombra (não é branco nem transparente); pode precisar de recorte."
+      ]
+    },
+    {
+      "nome": "Guidance 46",
+      "slug": "guidance-46",
+      "campeao": false,
+      "historia": "Versão \"Exceptional Extrait\" do Guidance, com 46% de concentração de óleos, o que dá mais projeção e rastro. A marca o apresenta como um estudo de contrastes: luz e sombra, fragilidade e força, discrição e exuberância. A composição é de Quentin Bisch.",
+      "fonte_historia": "https://amouage.com/products/new-guidance-46",
+      "piramide": {
+        "topo": [
+          "pera",
+          "olíbano",
+          "avelã",
+          "água de rosas",
+          "pimenta-rosa",
+          "amêndoa amarga"
+        ],
+        "coracao": [
+          "açafrão",
+          "rosa",
+          "jasmim-sambac",
+          "osmanthus"
+        ],
+        "fundo": [
+          "cisto",
+          "sândalo",
+          "Akigalawood",
+          "âmbar-cinzento",
+          "baunilha",
+          "ambreta",
+          "Georgywood",
+          "cipriol"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://amouage.com/products/new-guidance-46",
+      "foto_recortada": "/fotos/amouage/guidance-46.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/Amouage_CS_Photo_Bottle_Guidance46.jpg?v=1770722238",
+      "a_revisar": [
+        "Foto oficial tem fundo creme com sombra (não é branco nem transparente); pode precisar de recorte."
+      ]
+    },
+    {
+      "nome": "Reflection Man",
+      "slug": "reflection-man",
+      "campeao": false,
+      "historia": "Reflection Man é apresentado como um perfume refinado, marcante e masculino, de apelo atemporal. Foi criado por Lucas Sieuzac, terceira geração de uma família de perfumistas e aluno de Jean-Claude Ellena, conhecido por um estilo delicado e transparente.",
+      "fonte_historia": "https://amouage.com/products/reflection-man-100ml",
+      "piramide": {
+        "topo": [
+          "alecrim",
+          "pimenta-vermelha",
+          "folha de laranja-amarga"
+        ],
+        "coracao": [
+          "neroli",
+          "íris",
+          "jasmim",
+          "ylang-ylang"
+        ],
+        "fundo": [
+          "vetiver",
+          "patchouli",
+          "sândalo",
+          "cedro"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://amouage.com/products/reflection-man-100ml",
+      "foto_recortada": "/fotos/amouage/reflection-man.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/REFLECTION_100_ML.jpg?v=1758803038",
+      "a_revisar": [
+        "No site oficial o coração aparece como \"Orris Jasmine\" sem vírgula; interpretei como duas notas (íris e jasmim).",
+        "Foto oficial tem fundo creme com sombra (não é branco nem transparente); pode precisar de recorte."
+      ]
+    },
+    {
+      "nome": "Reflection 45 Man",
+      "slug": "reflection-45",
+      "campeao": false,
+      "historia": "Versão \"Exceptional Extrait\" do Reflection Man, com 45% de concentração de óleos. Reinterpreta a assinatura amadeirada, floral e almiscarada da casa com um topo especiado e flores mais texturizadas, num resultado mais rico e potente.",
+      "fonte_historia": "https://amouage.com/products/reflection45-man",
+      "piramide": {
+        "topo": [
+          "benjoim",
+          "pimenta-rosa",
+          "sálvia-esclareia",
+          "lavanda",
+          "cardamomo",
+          "zimbro"
+        ],
+        "coracao": [
+          "neroli",
+          "íris",
+          "jasmim",
+          "angélica",
+          "fava-tonka",
+          "baunilha"
+        ],
+        "fundo": [
+          "vetiver",
+          "patchouli",
+          "sândalo",
+          "cedro",
+          "mirra",
+          "olíbano",
+          "opopânax"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://amouage.com/products/reflection45-man",
+      "foto_recortada": "/fotos/amouage/reflection-45.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/Amouage_Extraits_CS_Reflection45_Photo_1_2048x2048px.png?v=1780301992",
+      "a_revisar": [
+        "Nome oficial no site é \"Reflection 45 Man\"; usei esse nome.",
+        "Foto oficial tem fundo creme com sombra (não é branco nem transparente); pode precisar de recorte."
+      ]
+    },
+    {
+      "nome": "Interlude Man",
+      "slug": "interlude-man",
+      "campeao": false,
+      "historia": "Interlude Man nasceu da ideia de caos e desordem: é um perfume especiado e amadeirado que esconde, no coração, um momento de harmonia. A composição é de Pierre Negrin, perfumista conhecido por trabalhar bálsamos e absolutos densos.",
+      "fonte_historia": "https://amouage.com/products/interlude-man-100ml",
+      "piramide": {
+        "topo": [
+          "bergamota",
+          "pimenta-da-jamaica",
+          "orégano"
+        ],
+        "coracao": [
+          "âmbar",
+          "cisto",
+          "olíbano",
+          "baunilha",
+          "opopânax"
+        ],
+        "fundo": [
+          "oud",
+          "couro",
+          "patchouli",
+          "sândalo"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://amouage.com/products/interlude-man-100ml",
+      "foto_recortada": "/fotos/amouage/interlude-man.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/INTERLUDE_MAN_100_ML.jpg?v=1758794506",
+      "a_revisar": [
+        "Foto oficial tem fundo creme com sombra (não é branco nem transparente); pode precisar de recorte."
+      ]
+    },
+    {
+      "nome": "Jubilation XXV Man",
+      "slug": "jubilation-xxv",
+      "campeao": false,
+      "historia": "Jubilation XXV Man foi criado para um homem enigmático, que leva sua filosofia e sua sofisticação por todas as épocas e culturas. A marca o cita entre as obras-primas que construíram sua fama.",
+      "fonte_historia": "https://amouage.com/products/jubilation-xxv-man",
+      "piramide": {
+        "topo": [
+          "ládano",
+          "coentro",
+          "laranja",
+          "davana",
+          "olíbano",
+          "amora"
+        ],
+        "coracao": [
+          "mel",
+          "louro",
+          "canela",
+          "orquídea",
+          "rosa",
+          "cravo-da-índia",
+          "semente de aipo",
+          "guaiaco"
+        ],
+        "fundo": [
+          "patchouli",
+          "opopânax",
+          "mirra",
+          "cedro",
+          "almíscar",
+          "musgo",
+          "âmbar-cinzento",
+          "oud",
+          "imortelle"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://amouage.com/products/jubilation-xxv-man",
+      "foto_recortada": "/fotos/amouage/jubilation-xxv.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/JUBILATION_MAN_100_ML.jpg?v=1759211804",
+      "a_revisar": [
+        "Nome oficial no site é \"Jubilation XXV Man\"; usei esse nome.",
+        "O site oficial traz só uma frase de descrição, sem perfumista nem ano; história ficou curta.",
+        "Foto oficial tem fundo creme com sombra (não é branco nem transparente); pode precisar de recorte."
+      ]
+    },
+    {
+      "nome": "Honour Woman",
+      "slug": "honour-woman",
+      "campeao": false,
+      "historia": "Honour Woman é um floral branco inspirado no destino trágico de Madame Butterfly. O perfume é uma homenagem à verdade e à beleza, ecoando o amor poético e a tristeza da personagem.",
+      "fonte_historia": "https://amouage.com/products/honour-woman-100ml",
+      "piramide": {
+        "topo": [
+          "ruibarbo",
+          "coentro",
+          "pimenta-preta"
+        ],
+        "coracao": [
+          "gardênia",
+          "lírio-do-vale",
+          "jasmim",
+          "cravo",
+          "tuberosa"
+        ],
+        "fundo": [
+          "âmbar",
+          "opopânax",
+          "couro",
+          "olíbano"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://amouage.com/products/honour-woman-100ml",
+      "foto_recortada": "/fotos/amouage/honour-woman.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/HONOUR_WOMAN_100_ML.jpg?v=1758540357",
+      "a_revisar": [
+        "O site oficial não informa perfumista nem ano.",
+        "Foto oficial tem fundo creme com sombra (não é branco nem transparente); pode precisar de recorte."
+      ]
+    },
+    {
+      "nome": "Outlands",
+      "slug": "outlands",
+      "campeao": false,
+      "historia": "Outlands faz parte da linha The Essences, feita com dupla infusão em sândalo e em barris artesanais de carvalho. A proposta é uma viagem rumo ao desconhecido: abre leve, com cítricos e limão, mergulha num patchouli quente e úmido e termina num acorde de âmbar com bálsamos e resinas. A composição é de Cécile Zarokian.",
+      "fonte_historia": "https://amouage.com/products/new-outlands",
+      "piramide": {
+        "topo": [
+          "cardamomo",
+          "bergamota",
+          "limão",
+          "pimenta-de-sichuan",
+          "elemi",
+          "olíbano"
+        ],
+        "coracao": [
+          "patchouli",
+          "rosa",
+          "flor de laranjeira",
+          "cominho",
+          "gerânio",
+          "davana",
+          "açafrão",
+          "anis",
+          "coentro"
+        ],
+        "fundo": [
+          "benjoim",
+          "ládano",
+          "âmbar",
+          "âmbar-cinzento",
+          "olíbano",
+          "opopânax",
+          "baunilha",
+          "bétula",
+          "almíscar",
+          "oud"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://amouage.com/products/new-outlands",
+      "foto_recortada": "/fotos/amouage/outlands.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/Amouage_Essences_CS_Photo_Outlands_1.jpg?v=1770724567",
+      "a_revisar": [
+        "No site oficial atual, Outlands aparece como \"Essence\" (linha The Essences), com frasco diferente dos demais; confirmar se é essa a versão desejada.",
+        "Foto oficial tem fundo creme com sombra (não é branco nem transparente); pode precisar de recorte."
+      ]
+    },
+    {
+      "nome": "Purpose",
+      "slug": "purpose",
+      "campeao": false,
+      "historia": "Purpose é descrito como um totem vertical de madeiras minerais pontuado por faíscas de especiarias. A ideia é um despertar quase xamânico: a sensação de estar em paz, de reencontrar as próprias raízes e de se sentir completo. A composição é de Quentin Bisch.",
+      "fonte_historia": "https://amouage.com/products/100ml-purpose",
+      "piramide": {
+        "topo": [
+          "bergamota",
+          "pimenta-rosa",
+          "olíbano",
+          "pimenta-da-jamaica"
+        ],
+        "coracao": [
+          "rosa",
+          "vetiver",
+          "sândalo",
+          "papiro"
+        ],
+        "fundo": [
+          "açafrão",
+          "camurça",
+          "Mystikal",
+          "Akigalawood"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://amouage.com/products/100ml-purpose",
+      "foto_recortada": "/fotos/amouage/purpose.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/PURPOSE_100_ML.jpg?v=1758540575",
+      "a_revisar": [
+        "Existe também o \"Purpose 50\" (extrait) no site; usei o Purpose Eau de Parfum.",
+        "\"Sand Vetiver\" traduzido só como \"vetiver\".",
+        "Foto oficial tem fundo creme com sombra (não é branco nem transparente); pode precisar de recorte."
+      ]
+    }
+  ]
+}

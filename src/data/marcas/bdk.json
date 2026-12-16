@@ -1,0 +1,179 @@
+{
+  "marca": "BDK Parfums",
+  "slug": "bdk",
+  "site_oficial": "https://bdkparfums.com",
+  "historia_marca": "A BDK Parfums é uma casa parisiense independente, instalada no bairro do Palais-Royal e criada em 2016 por David Benedek. Ele cresceu cercado por perfumes: seus avós, exilados da Transilvânia, estavam entre os primeiros distribuidores de grandes maisons em Paris nos anos 1950 e abriram uma loja na esquina da rue Royale com a rue Saint-Honoré. Cada criação da marca parte da escolha de uma matéria-prima e conta uma história ligada a momentos e lugares, muitas vezes a própria Paris. Os concentrados são produzidos na região de Grasse, e frasco, tampa, rótulo e caixa são todos feitos na França.",
+  "fonte_historia_marca": "https://bdkparfums.com/en/pages/maison-bdk",
+  "perfumes": [
+    {
+      "nome": "Gris Charnel",
+      "slug": "gris-charnel",
+      "campeao": true,
+      "historia": "Amadeirado e atalcado, Gris Charnel é uma ode a Paris: as noites às margens do Sena, os abraços que se prolongam e os infinitos tons de cinza do céu da cidade. A perfumista Mathilde Bijaoui contrapõe a clareza atalcada da íris a uma esteira cremosa de sândalo, vetiver e fava-tonka.",
+      "fonte_historia": "https://bdkparfums.com/en/products/gris-charnel",
+      "piramide": {
+        "topo": ["figo", "chá preto", "cardamomo"],
+        "coracao": ["íris", "vetiver"],
+        "fundo": ["sândalo", "fava-tonka"]
+      },
+      "fonte_notas": "Site oficial: https://bdkparfums.com/en/products/gris-charnel",
+      "foto_recortada": "/fotos/bdk/gris-charnel.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0727/5813/3020/files/Parfums-GrisCharnel_1-Packshot-Nom_copie.png?v=1776093340",
+      "a_revisar": [
+        "O texto da perfumista no site cita óleo de cisto, mas o cisto não aparece na lista oficial de notas; deixei fora da pirâmide."
+      ]
+    },
+    {
+      "nome": "Gris Charnel Extrait",
+      "slug": "gris-charnel-extrait",
+      "campeao": false,
+      "historia": "Versão extrato do Gris Charnel, com 30% de concentração, que intensifica a assinatura original num âmbar amadeirado mais rico. Ganha patchouli e baunilha na base, enquanto cardamomo e figo iluminam a abertura. Mathilde Bijaoui diz que, se fosse criar um perfume para si mesma, seria o Gris Charnel.",
+      "fonte_historia": "https://bdkparfums.com/en/products/gris-charnel-extrait",
+      "piramide": {
+        "topo": ["cardamomo", "chá preto", "figo"],
+        "coracao": ["íris", "cisto", "vetiver"],
+        "fundo": ["patchouli", "baunilha", "sândalo", "cedro", "fava-tonka"]
+      },
+      "fonte_notas": "Site oficial: https://bdkparfums.com/en/products/gris-charnel-extrait",
+      "foto_recortada": "/fotos/bdk/gris-charnel-extrait.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0727/5813/3020/files/Parfums-GrisCharnelExtrait_1-Packshot-Nom_copie_2.png?v=1776093742",
+      "a_revisar": []
+    },
+    {
+      "nome": "Rouge Smoking",
+      "slug": "rouge-smoking",
+      "campeao": false,
+      "historia": "Frutado e ambarado, Rouge Smoking se inspira na energia livre de Pigalle, em Paris, com seus neons vermelhos e noites em que tudo parece possível. A perfumista Amélie Bourgeois o define como um oriental contemporâneo, em que almíscares, baunilha e fava-tonka fazem o papel de seda, o ládano o de couro, e a cereja com pimenta revela o lado vermelho.",
+      "fonte_historia": "https://bdkparfums.com/en/products/rouge-smoking",
+      "piramide": {
+        "topo": ["bergamota", "cereja", "pimenta-rosa"],
+        "coracao": ["baunilha", "heliotrópio"],
+        "fundo": ["Ambroxan", "Cashmeran", "fava-tonka", "ládano", "almíscar"]
+      },
+      "fonte_notas": "Site oficial: https://bdkparfums.com/en/products/rouge-smoking",
+      "foto_recortada": "/fotos/bdk/rouge-smoking.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0727/5813/3020/files/Parfums-RougeSmoking_1-Packshot-Nom.png?v=1688466968",
+      "a_revisar": [
+        "\"Pink berries\" traduzido como \"pimenta-rosa\" e \"black vanilla\" como \"baunilha\"."
+      ]
+    },
+    {
+      "nome": "Pas ce Soir",
+      "slug": "pas-ce-soir",
+      "campeao": false,
+      "historia": "Chipre frutado, Pas ce Soir evoca uma noite parisiense misteriosa e ousada, com uma silhueta que atravessa a cidade deixando um rastro de alta-costura. A perfumista Violaine Collas combinou especiarias vibrantes, flores brancas e um chutney de marmelo sobre uma base chipre amadeirada.",
+      "fonte_historia": "https://bdkparfums.com/en/products/pas-ce-soir",
+      "piramide": {
+        "topo": ["pimenta-preta", "gengibre", "tangerina", "pera"],
+        "coracao": ["jasmim", "marmelo", "flor de laranjeira"],
+        "fundo": ["Cashmeran", "patchouli", "madeira ambarada"]
+      },
+      "fonte_notas": "Site oficial: https://bdkparfums.com/en/products/pas-ce-soir",
+      "foto_recortada": "/fotos/bdk/pas-ce-soir.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0727/5813/3020/files/Parfums-PasCeSoir_1-Packshot-Nom.png?v=1686514247",
+      "a_revisar": [
+        "\"Quince chutney\" simplificado como \"marmelo\" e \"Amber wood\" como \"madeira ambarada\"."
+      ]
+    },
+    {
+      "nome": "Pas ce Soir Extrait",
+      "slug": "pas-ce-soir-extrait",
+      "campeao": false,
+      "historia": "Versão extrato do Pas ce Soir, com 30% de concentração, mais gourmand e viciante. O cacau se junta à pimenta-preta e ao gengibre, e o patchouli com a baunilha dá mais potência e profundidade à base. Violaine Collas buscou uma assinatura ainda mais carnal e enigmática.",
+      "fonte_historia": "https://bdkparfums.com/en/products/pas-ce-soir-extrait",
+      "piramide": {
+        "topo": ["pimenta-preta", "gengibre", "cacau", "pera", "tangerina"],
+        "coracao": ["jasmim", "marmelo", "flor de laranjeira"],
+        "fundo": ["patchouli", "benjoim", "Cashmeran", "baunilha", "Ambroxan"]
+      },
+      "fonte_notas": "Site oficial: https://bdkparfums.com/en/products/pas-ce-soir-extrait",
+      "foto_recortada": "/fotos/bdk/pas-ce-soir-extrait.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0727/5813/3020/files/Parfums-PasCeSoirExtrait_1-Packshot-Nom.png?v=1688563856",
+      "a_revisar": [
+        "O texto oficial menciona pêssego, mas ele não aparece na lista de notas; deixei fora da pirâmide."
+      ]
+    },
+    {
+      "nome": "Tabac Rose",
+      "slug": "tabac-rose",
+      "campeao": false,
+      "historia": "Chipre floral, Tabac Rose envolve o absoluto de rosa turca num tabaco com facetas de pralinê e mel, ao mesmo tempo macio e potente. O perfumista Julien Rasquinet o vê como unissex e direto, contrastando matérias-primas nobres com outras mais cruas, como o tabaco dos Bálcãs, o ládano e o patchouli da base.",
+      "fonte_historia": "https://bdkparfums.com/en/products/tabac-rose",
+      "piramide": {
+        "topo": ["pimenta-rosa", "ameixa", "limão"],
+        "coracao": ["rosa", "canela", "chocolate"],
+        "fundo": ["tabaco", "patchouli", "ládano"]
+      },
+      "fonte_notas": "Site oficial: https://bdkparfums.com/en/products/tabac-rose",
+      "foto_recortada": "/fotos/bdk/tabac-rose.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0727/5813/3020/files/SITE_NEW_ETIQUETTE_01.png?v=1776768930",
+      "a_revisar": []
+    },
+    {
+      "nome": "Crème de Cuir",
+      "slug": "creme-de-cuir",
+      "campeao": false,
+      "historia": "Crème de Cuir reinventa o couro sem nenhuma nota animal, como uma camurça branca, macia e aveludada sobre a pele. A inspiração vem dos monocromos bege e brancos do pintor Mark Rothko. A perfumista Violaine Collas abre com cítricos e abacaxi e chega a uma base cremosa de baunilha e almíscar.",
+      "fonte_historia": "https://bdkparfums.com/en/products/creme-de-cuir",
+      "piramide": {
+        "topo": ["tangerina", "bergamota", "abacaxi"],
+        "coracao": ["pimenta-rosa", "acorde solar", "camurça", "sândalo"],
+        "fundo": ["baunilha", "bétula", "almíscar"]
+      },
+      "fonte_notas": "Site oficial: https://bdkparfums.com/en/products/creme-de-cuir",
+      "foto_recortada": "/fotos/bdk/creme-de-cuir.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0727/5813/3020/files/site9.png?v=1765466720",
+      "a_revisar": [
+        "O site cita só \"Rothko\"; completei como Mark Rothko."
+      ]
+    },
+    {
+      "nome": "Bouquet de Hongrie",
+      "slug": "bouquet-de-hongrie",
+      "campeao": false,
+      "historia": "Floral, verde e almiscarado, Bouquet de Hongrie é uma homenagem a Edith Benedek, avó do fundador, de origem austro-húngara, que ajudou a levar grandes perfumes à Paris do século XX. O buquê fica entre dois jardins: o do Palais-Royal e um jardim suspenso que lembra a Romênia e a Hungria de meados do século. O perfumista Serge Majoullier somou cassis e pera à rosa e ao jasmim, sobre um fundo de almíscar e âmbar.",
+      "fonte_historia": "https://bdkparfums.com/en/products/bouquet-de-hongrie",
+      "piramide": {
+        "topo": ["pera", "cassis", "morango"],
+        "coracao": ["rosa", "jasmim-sambac", "Lorenox"],
+        "fundo": ["almíscar", "cedro", "âmbar"]
+      },
+      "fonte_notas": "Site oficial: https://bdkparfums.com/en/products/bouquet-de-hongrie",
+      "foto_recortada": "/fotos/bdk/bouquet-de-hongrie.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0727/5813/3020/files/Parfums-BouquetDeHongrie_1-Packshot-Nom_ac6de4b0-9da9-4e53-b0a7-b6abbc17866f.png?v=1688727582",
+      "a_revisar": []
+    },
+    {
+      "nome": "Villa Néroli",
+      "slug": "villa-neroli",
+      "campeao": false,
+      "historia": "Floral e ambarado, Villa Néroli leva à ilha de Capri ao pôr do sol, num jardim de laranjeiras com vista para os rochedos Faraglioni, em clima de dolce vita. A perfumista Alexandra Carlin juntou neroli, petitgrain e limão no topo e uma flor de laranjeira adocicada pela baunilha no fundo.",
+      "fonte_historia": "https://bdkparfums.com/en/products/villa-neroli",
+      "piramide": {
+        "topo": ["limão", "neroli", "petitgrain"],
+        "coracao": ["flor de laranjeira", "rosa"],
+        "fundo": ["baunilha", "vetiver", "patchouli", "ládano"]
+      },
+      "fonte_notas": "Site oficial: https://bdkparfums.com/en/products/villa-neroli",
+      "foto_recortada": "/fotos/bdk/villa-neroli.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0727/5813/3020/files/Parfums-VillaNeroli_1-Packshot-Nom.png?v=1749825604",
+      "a_revisar": []
+    },
+    {
+      "nome": "Sel d'Argent",
+      "slug": "sel-dargent",
+      "campeao": false,
+      "historia": "Salgado e almiscarado, Sel d'Argent lembra a pele aquecida pelo sol depois de um mergulho no fim da tarde, entre as rochas e o maquis da Córsega. A perfumista Anne-Sophie Behaghel o descreve como uma colônia salgada, com cítricos, notas marinhas e almíscares brancos.",
+      "fonte_historia": "https://bdkparfums.com/en/products/sel-dargent",
+      "piramide": {
+        "topo": ["bergamota", "toranja", "acorde salgado"],
+        "coracao": ["flor de laranjeira", "ylang-ylang", "gálbano"],
+        "fundo": ["Ambroxan", "Cashmeran", "Timbersilk", "almíscar"]
+      },
+      "fonte_notas": "Site oficial: https://bdkparfums.com/en/products/sel-dargent",
+      "foto_recortada": "/fotos/bdk/sel-dargent.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0727/5813/3020/files/Parfums-SeldArgent_1-Packshot-Nom.png?v=1749825750",
+      "a_revisar": []
+    }
+  ]
+}

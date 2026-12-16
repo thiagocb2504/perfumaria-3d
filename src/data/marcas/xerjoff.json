@@ -1,0 +1,264 @@
+{
+  "marca": "Xerjoff",
+  "slug": "xerjoff",
+  "site_oficial": "https://www.xerjoff.com",
+  "historia_marca": "A Xerjoff foi fundada oficialmente em 2007, em Turim, por Sergio Momo e Dominique Salvo, mas começou antes, quando Momo criou um perfume dentro de um frasco de quartzo lapidado à mão que conquistou um cliente em Moscou. As primeiras coleções, 17/17 Stone Label (2007) e Shooting Stars (2009), levavam pedras semipreciosas e fragmentos de meteorito, e a tampa característica foi inspirada na coroa vermelha dos faraós vista no Museu Egípcio de Turim. Em 2009 a casa reviveu a histórica Casamorati, de Bolonha, e em 2010 abriu sua primeira butique, no Dubai Mall. Hoje a marca soma mais de 180 criações vendidas em mais de 125 países.",
+  "fonte_historia_marca": "https://www.xerjoff.com/blogs/our-world/the-story-of-xerjoff",
+  "perfumes": [
+    {
+      "nome": "Erba Pura",
+      "slug": "erba-pura",
+      "campeao": true,
+      "historia": "Da coleção Vibe, Erba Pura evoca um passeio pelas ruelas de uma cidade antiga do Mediterrâneo na hora dourada, entre sol e sombra de ruínas milenares. Abre com laranja siciliana e bergamota da Calábria, tem coração de frutas da região e segue sereno noite adentro.",
+      "fonte_historia": "https://www.xerjoff.com/products/erba-pura-eau-de-parfum",
+      "piramide": {
+        "topo": [
+          "limão-siciliano",
+          "bergamota",
+          "laranja"
+        ],
+        "coracao": [
+          "frutas mediterrâneas"
+        ],
+        "fundo": [
+          "âmbar",
+          "baunilha",
+          "almíscar branco"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://www.xerjoff.com/products/erba-pura-eau-de-parfum",
+      "foto_recortada": "/fotos/xerjoff/erba-pura.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-erbapura-eau-de-parfum.png?v=1791375533",
+      "a_revisar": []
+    },
+    {
+      "nome": "Naxos",
+      "slug": "naxos",
+      "campeao": false,
+      "historia": "Parte da coleção 1861, que celebra a unificação da Itália, Naxos é uma homenagem à Sicília, ilha de beleza natural e de muitas civilizações sobrepostas. É um perfume rico e ornamentado que tenta reunir o calor do sol, a arquitetura variada da ilha e o azul intenso do mar.",
+      "fonte_historia": "https://www.xerjoff.com/products/naxos-eau-de-parfum",
+      "piramide": {
+        "topo": [
+          "limão-siciliano",
+          "bergamota",
+          "lavanda",
+          "olíbano"
+        ],
+        "coracao": [
+          "jasmim-sambac",
+          "mel",
+          "canela",
+          "cashmere"
+        ],
+        "fundo": [
+          "baunilha",
+          "folha de tabaco",
+          "fava tonka"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://www.xerjoff.com/products/naxos-eau-de-parfum",
+      "foto_recortada": "/fotos/xerjoff/naxos.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-naxos-eau-de-parfum-100ml.png?v=1745399063",
+      "a_revisar": [
+        "O site lista \"Cashmere\" no coração; deixei como \"cashmere\" (provável acorde amadeirado tipo Cashmeran), conferir a tradução."
+      ]
+    },
+    {
+      "nome": "Torino21",
+      "slug": "torino21",
+      "campeao": false,
+      "historia": "Da coleção Join the Club, Torino21 se inspira no tênis profissional e no clima elétrico antes de uma partida de alto nível: concentração dos rivais e expectativa da torcida. É um perfume fresco e revigorante que une perfumaria e emoção esportiva.",
+      "fonte_historia": "https://www.xerjoff.com/products/torino21-eau-de-parfum",
+      "piramide": {
+        "topo": [],
+        "coracao": [],
+        "fundo": []
+      },
+      "fonte_notas": "a revisar",
+      "foto_recortada": "/fotos/xerjoff/torino21.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-torino21-eau-de-parfum-50ml.png?v=1746189336",
+      "a_revisar": [
+        "Notas: a Xerjoff mantém em segredo as notas da coleção Join the Club (dito no site oficial). As etiquetas da página citam lavanda, limão e menta, mas não há pirâmide.",
+        "Fragrantica e Parfumo bloquearam o acesso automatizado (403); pirâmide não conferida."
+      ]
+    },
+    {
+      "nome": "Alexandria II",
+      "slug": "alexandria-ii",
+      "campeao": false,
+      "historia": "Da coleção Oud Stars, Alexandria II se inspira na antiga arte árabe da perfumaria e na cidade de Alexandria, encruzilhada de culturas, história e comércio. Como a cidade, mistura tradição e novidade, com elegância atemporal e um toque vivo.",
+      "fonte_historia": "https://www.xerjoff.com/products/alexandria-ll-parfum",
+      "piramide": {
+        "topo": [
+          "maçã",
+          "canela",
+          "lavanda",
+          "pau-rosa"
+        ],
+        "coracao": [
+          "cedro",
+          "lírio-do-vale",
+          "rosa búlgara"
+        ],
+        "fundo": [
+          "âmbar",
+          "oud",
+          "almíscar",
+          "sândalo",
+          "baunilha"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://www.xerjoff.com/products/alexandria-ll-parfum",
+      "foto_recortada": "/fotos/xerjoff/alexandria-ii.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-alexandriaII-eau-de-parfum-50ml.png?v=1749808459",
+      "a_revisar": []
+    },
+    {
+      "nome": "40 Knots",
+      "slug": "40-knots",
+      "campeao": false,
+      "historia": "Da coleção Join the Club, 40 Knots se inspira no estilo de vida dos clubes de iate e leva a bordo de um veleiro cruzando o Mediterrâneo. O perfume tenta captar a maresia, o sol sobre a água turquesa e a sensação de liberdade em alto-mar.",
+      "fonte_historia": "https://www.xerjoff.com/products/40-knots-eau-de-parfum",
+      "piramide": {
+        "topo": [],
+        "coracao": [],
+        "fundo": []
+      },
+      "fonte_notas": "a revisar",
+      "foto_recortada": "/fotos/xerjoff/40-knots.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-40knots-eau-de-parfum-50ml.png?v=1747723894",
+      "a_revisar": [
+        "Notas: a Xerjoff mantém em segredo as notas da coleção Join the Club (dito no site oficial); a página só indica perfil amadeirado/oriental e etiquetas aromático e marinho.",
+        "Fragrantica e Parfumo bloquearam o acesso automatizado (403); pirâmide não conferida."
+      ]
+    },
+    {
+      "nome": "Renaissance",
+      "slug": "renaissance",
+      "campeao": false,
+      "historia": "Da coleção 1861, Renaissance tira nome e inspiração do Renascimento, período em que se quis resgatar e superar as grandes ideias do passado. É uma celebração da arte italiana e dos artistas que mudaram a história com seu talento.",
+      "fonte_historia": "https://www.xerjoff.com/products/renaissance-eau-de-parfum",
+      "piramide": {
+        "topo": [
+          "tangerina",
+          "limão-siciliano",
+          "bergamota",
+          "laranja amarga",
+          "petitgrain"
+        ],
+        "coracao": [
+          "menta",
+          "lírio-do-vale",
+          "rosa búlgara"
+        ],
+        "fundo": [
+          "almíscar",
+          "cedro",
+          "âmbar",
+          "patchouli"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://www.xerjoff.com/products/renaissance-eau-de-parfum",
+      "foto_recortada": "/fotos/xerjoff/renaissance.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-renaissance-eau-de-parfum-100ml.png?v=1745396416",
+      "a_revisar": []
+    },
+    {
+      "nome": "Uden",
+      "slug": "uden",
+      "campeao": false,
+      "historia": "Da coleção Shooting Stars, Uden leva o nome do meteorito que caiu na Holanda em 1840. O perfume lembra uma caminhada pela costa do Mar do Norte, com vento salgado e mineral e o sol aquecendo a pele.",
+      "fonte_historia": "https://www.xerjoff.com/products/uden-parfum",
+      "piramide": {
+        "topo": [
+          "limão-siciliano",
+          "toranja"
+        ],
+        "coracao": [
+          "guaiaco",
+          "rosa",
+          "rum",
+          "sândalo"
+        ],
+        "fundo": [
+          "café",
+          "baunilha",
+          "almíscar"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://www.xerjoff.com/products/uden-parfum",
+      "foto_recortada": "/fotos/xerjoff/uden.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-uden-eau-de-parfum-50ml.png?v=1748945402",
+      "a_revisar": []
+    },
+    {
+      "nome": "Accento",
+      "slug": "accento",
+      "campeao": false,
+      "historia": "Da coleção Vibe, Accento tem um ar elegante e despretensioso, inspirado nas fachadas em tons pastel da cidade velha de Nice sob o sol, com palmeiras e mar turquesa. A marca compara o perfume a uma trilha sonora que transforma um bom momento em lembrança inesquecível.",
+      "fonte_historia": "https://www.xerjoff.com/products/accento-eau-de-parfum",
+      "piramide": {
+        "topo": [
+          "abacaxi",
+          "jacinto"
+        ],
+        "coracao": [
+          "íris",
+          "jasmim",
+          "pimenta-rosa"
+        ],
+        "fundo": [
+          "âmbar",
+          "almíscar",
+          "baunilha",
+          "patchouli",
+          "vetiver"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://www.xerjoff.com/products/accento-eau-de-parfum",
+      "foto_recortada": "/fotos/xerjoff/accento.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-accento-eau-de-parfum-50ml.png?v=1745830598",
+      "a_revisar": [
+        "A Sospiro vende o \"Accento Viola\", com a mesma pirâmide; o nome aparece nas duas marcas. Aqui está a versão Xerjoff (coleção Vibe)."
+      ]
+    },
+    {
+      "nome": "Ivory Route",
+      "slug": "ivory-route",
+      "campeao": false,
+      "historia": "Da coleção Join the Club, Ivory Route nasce da vontade de descobrir que todo viajante carrega. É um perfume para aventuras sem destino certo, pensado para quem prefere o caminho menos percorrido e acha que a variedade é o tempero da vida.",
+      "fonte_historia": "https://www.xerjoff.com/products/ivory-route-eau-de-parfum",
+      "piramide": {
+        "topo": [],
+        "coracao": [],
+        "fundo": []
+      },
+      "fonte_notas": "a revisar",
+      "foto_recortada": "/fotos/xerjoff/ivory-route.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-ivoryroute-eau-de-parfum-50ml.png?v=1747736919",
+      "a_revisar": [
+        "Notas: a Xerjoff mantém em segredo as notas da coleção Join the Club (dito no site oficial); a página só indica perfil oriental, amadeirado e especiado.",
+        "Fragrantica e Parfumo bloquearam o acesso automatizado (403); pirâmide não conferida."
+      ]
+    },
+    {
+      "nome": "More Than Words",
+      "slug": "more-than-words",
+      "campeao": false,
+      "historia": "Da coleção Join the Club, More Than Words imagina uma sociedade secreta de escritores e poetas que usam a palavra para dar vazão à criatividade. Como um bom livro, o perfume quer transportar quem o usa para outro tempo e lugar.",
+      "fonte_historia": "https://www.xerjoff.com/products/more-than-words-eau-de-parfum",
+      "piramide": {
+        "topo": [],
+        "coracao": [],
+        "fundo": []
+      },
+      "fonte_notas": "a revisar",
+      "foto_recortada": "/fotos/xerjoff/more-than-words.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-morethanwords-eau-de-parfum-50ml.png?v=1747738061",
+      "a_revisar": [
+        "Notas: a Xerjoff mantém em segredo as notas da coleção Join the Club (dito no site oficial); a página só indica perfil amadeirado/floral e etiqueta de rosa.",
+        "Fragrantica e Parfumo bloquearam o acesso automatizado (403); pirâmide não conferida."
+      ]
+    }
+  ]
+}

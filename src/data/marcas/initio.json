@@ -1,0 +1,273 @@
+{
+  "marca": "Initio Parfums Privés",
+  "slug": "initio",
+  "site_oficial": "https://www.initioparfums.com",
+  "historia_marca": "A Initio Parfums Privés é uma casa de perfumaria francesa que se apresenta como pioneira dos 'perfumes funcionais' desde 2015. A proposta da marca é que uma fragrância não serve só para perfumar, mas também para mexer com as emoções e o bem-estar de quem a usa. Todos os seus perfumes são unissex e fabricados na França, organizados em coleções como Black Gold Project, The Carnal Blends, Hedonist e The Absolutes. Dez anos após a fundação, a marca firmou parceria com a dsm-firmenich para desenvolver acordes exclusivos e medir cientificamente a resposta emocional às suas criações.",
+  "fonte_historia_marca": "https://initioparfums.com/pages/power-of-science | https://initioparfums.com/pages/sound-of-scent",
+  "perfumes": [
+    {
+      "nome": "Oud for Greatness",
+      "slug": "oud-for-greatness",
+      "campeao": true,
+      "historia": "Peça da coleção Black Gold Project, trata o oud de forma majestosa e crua, suavizado por patchouli e almíscar. A lavanda traz frescor enquanto noz-moscada e açafrão aquecem a composição; a marca o apresenta como um convite a sonhar alto e buscar a grandeza.",
+      "fonte_historia": "https://initioparfums.com/products/oud-for-greatness",
+      "piramide": {
+        "topo": [],
+        "coracao": [
+          "oud",
+          "óleo de agarwood",
+          "lavanda",
+          "açafrão",
+          "patchouli",
+          "almíscar",
+          "noz-moscada"
+        ],
+        "fundo": []
+      },
+      "fonte_notas": "Site oficial: https://initioparfums.com/products/oud-for-greatness (lista 'Main Notes', sem pirâmide)",
+      "foto_recortada": "/fotos/initio/oud-for-greatness.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/OUDFORGREATNESS_MasterProductPackshot_22edba13-5137-48ea-b47b-49f8bb94f161.png",
+      "a_revisar": [
+        "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+        "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
+      ]
+    },
+    {
+      "nome": "Side Effect",
+      "slug": "side-effect",
+      "campeao": false,
+      "historia": "Da coleção The Carnal Blends, é descrito como um perfume noturno de sedução magnética. Combina tabaco, baunilha, rum e canela, realçados por Hedione, revelando lados amadeirados, de couro e animálicos da fava de baunilha.",
+      "fonte_historia": "https://initioparfums.com/products/side-effect",
+      "piramide": {
+        "topo": [],
+        "coracao": [
+          "canela",
+          "rum",
+          "tabaco",
+          "açafrão",
+          "sândalo",
+          "Hedione"
+        ],
+        "fundo": []
+      },
+      "fonte_notas": "Site oficial: https://initioparfums.com/products/side-effect (lista 'Main Notes', sem pirâmide)",
+      "foto_recortada": "/fotos/initio/side-effect.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/SIDEEFFECT_MasterProductPackshot_edaaf8fd-d04c-4345-8b48-a5c92aed0ae8.png",
+      "a_revisar": [
+        "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+        "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
+      ]
+    },
+    {
+      "nome": "Musk Therapy",
+      "slug": "musk-therapy",
+      "campeao": false,
+      "historia": "Integrante da coleção Hedonist, propõe uma espécie de 'terapia olfativa' voltada ao relaxamento e ao bem-estar. Sândalo branco cremoso se une a almíscares branco e rosa, com magnólia branca e um toque vibrante de cassis.",
+      "fonte_historia": "https://initioparfums.com/products/musk-therapy",
+      "piramide": {
+        "topo": [],
+        "coracao": [
+          "bergamota",
+          "tangerina",
+          "magnólia branca",
+          "cassis",
+          "sândalo branco",
+          "almíscar branco",
+          "almíscar rosa"
+        ],
+        "fundo": []
+      },
+      "fonte_notas": "Site oficial: https://initioparfums.com/products/musk-therapy (lista 'Main Notes', sem pirâmide)",
+      "foto_recortada": "/fotos/initio/musk-therapy.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/MUSKTHERAPY_MasterProductPackshot_8466ab71-7c78-4c41-804a-186817f5fec2.png",
+      "a_revisar": [
+        "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+        "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
+      ]
+    },
+    {
+      "nome": "Rehab",
+      "slug": "rehab",
+      "campeao": false,
+      "historia": "Também da coleção Hedonist, é apresentado como um refúgio sensorial para 'reiniciar' o corpo. Bergamota e pimenta-preta brilham sobre lavanda calmante e um toque especiado, apoiados em sândalo cremoso e almíscar aveludado.",
+      "fonte_historia": "https://initioparfums.com/products/rehab",
+      "piramide": {
+        "topo": [],
+        "coracao": [
+          "bergamota",
+          "lavanda",
+          "cedro",
+          "patchouli",
+          "sândalo",
+          "Hedione",
+          "almíscar"
+        ],
+        "fundo": []
+      },
+      "fonte_notas": "Site oficial: https://initioparfums.com/products/rehab (lista 'Main Notes', sem pirâmide)",
+      "foto_recortada": "/fotos/initio/rehab.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/REHAB_MasterProductPackshot_9f388441-9b6b-46c4-b64a-0f619342d822.png",
+      "a_revisar": [
+        "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+        "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
+      ]
+    },
+    {
+      "nome": "Paragon",
+      "slug": "paragon",
+      "campeao": false,
+      "historia": "Da coleção Hedonist, gira em torno do palo santo e da sálvia-branca, plantas tidas como protetoras e purificadoras em rituais ligados a xamãs incas, segundo a marca. Bergamota e lavanda acalmam, enquanto a pimenta-preta dá energia à composição.",
+      "fonte_historia": "https://initioparfums.com/products/paragon",
+      "piramide": {
+        "topo": [],
+        "coracao": [
+          "bergamota",
+          "sálvia-branca",
+          "lavanda",
+          "palo santo",
+          "pimenta-preta",
+          "sândalo",
+          "oud (agarwood)"
+        ],
+        "fundo": []
+      },
+      "fonte_notas": "Site oficial: https://initioparfums.com/products/paragon (lista 'Main Notes', sem pirâmide)",
+      "foto_recortada": "/fotos/initio/paragon.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/PARAGON_MasterProductPackshot_81cd70d3-6a9a-4271-9faa-80edad20e071.png",
+      "a_revisar": [
+        "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+        "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
+      ]
+    },
+    {
+      "nome": "Atomic Rose",
+      "slug": "atomic-rose",
+      "campeao": false,
+      "historia": "Da coleção The Carnal Blends, é uma rosa intensa e 'despida', mal vestida de jasmim e fava de baunilha. A marca descreve uma sedução floral que começa tímida e cresce até dominar o rastro, como uma declaração de amor explosiva.",
+      "fonte_historia": "https://initioparfums.com/products/atomic-rose",
+      "piramide": {
+        "topo": [],
+        "coracao": [
+          "bergamota",
+          "rosa turca",
+          "rosa búlgara",
+          "jasmim",
+          "baunilha",
+          "Hedione"
+        ],
+        "fundo": []
+      },
+      "fonte_notas": "Site oficial: https://initioparfums.com/products/atomic-rose (lista 'Main Notes', sem pirâmide)",
+      "foto_recortada": "/fotos/initio/atomic-rose.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/ATOMICROSE_MasterProductPackshot_0_f241bb2c-4f20-4aa8-a372-34e0959ccfbc.png",
+      "a_revisar": [
+        "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+        "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
+      ]
+    },
+    {
+      "nome": "Absolute Aphrodisiac",
+      "slug": "absolute-aphrodisiac",
+      "campeao": false,
+      "historia": "Da coleção The Absolutes, nasce da ideia de que cada pessoa tem um instinto primordial a ser despertado. Baunilha, almíscar e castóreo formam o núcleo afrodisíaco, enquanto flores brancas e âmbar aquecem a composição.",
+      "fonte_historia": "https://initioparfums.com/products/absolute-aphrodisiac",
+      "piramide": {
+        "topo": [],
+        "coracao": [
+          "flores brancas",
+          "âmbar",
+          "baunilha",
+          "almíscar",
+          "castóreo"
+        ],
+        "fundo": []
+      },
+      "fonte_notas": "Site oficial: https://initioparfums.com/products/absolute-aphrodisiac (lista 'Main Notes', sem pirâmide)",
+      "foto_recortada": "/fotos/initio/absolute-aphrodisiac.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/ABSOLUTEAPHRODISIAC_MasterProductPackshot_0_d249252b-f9f9-4c18-aee2-2368739bc42a.png",
+      "a_revisar": [
+        "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+        "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
+      ]
+    },
+    {
+      "nome": "Blessed Baraka",
+      "slug": "blessed-baraka",
+      "campeao": false,
+      "historia": "Também da coleção The Absolutes, é inspirado na ideia de 'baraka', bênção e conexão com o divino. Une a pureza das flores brancas, a base de sândalo e a aura mística do almíscar para criar uma sensação de proteção.",
+      "fonte_historia": "https://initioparfums.com/products/blessed-baraka",
+      "piramide": {
+        "topo": [],
+        "coracao": [
+          "flores brancas",
+          "âmbar",
+          "sândalo",
+          "baunilha",
+          "almíscar"
+        ],
+        "fundo": []
+      },
+      "fonte_notas": "Site oficial: https://initioparfums.com/products/blessed-baraka (lista 'Main Notes', sem pirâmide)",
+      "foto_recortada": "/fotos/initio/blessed-baraka.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/BLESSEDBARAKA_MasterProductPackshot_BlessedBaraka_36174be3-b6a9-4151-b6a2-f71df965b9cb.png",
+      "a_revisar": [
+        "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+        "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
+      ]
+    },
+    {
+      "nome": "Narcotic Delight",
+      "slug": "narcotic-delight",
+      "campeao": false,
+      "historia": "Da coleção The Carnal Blends, é uma provocação gourmand e sensual. A fava de baunilha é eletrizada por pimenta-rosa, banhada em conhaque e envolta em fumaça de charuto, com um toque suculento de cereja.",
+      "fonte_historia": "https://initioparfums.com/products/narcotic-delight",
+      "piramide": {
+        "topo": [],
+        "coracao": [
+          "cereja",
+          "conhaque",
+          "baunilha",
+          "pimenta-preta",
+          "pimenta-rosa",
+          "tabaco",
+          "Hedione"
+        ],
+        "fundo": []
+      },
+      "fonte_notas": "Site oficial: https://initioparfums.com/products/narcotic-delight (lista 'Main Notes', sem pirâmide)",
+      "foto_recortada": "/fotos/initio/narcotic-delight.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/NARCOTICDELIGHT_MasterProductPackshot_dd8c5e71-6725-4868-a26c-4b8225df9607.png",
+      "a_revisar": [
+        "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+        "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
+      ]
+    },
+    {
+      "nome": "High Frequency",
+      "slug": "high-frequency",
+      "campeao": false,
+      "historia": "Da coleção The Carnal Blends, une magnólia e amêndoa com Hedione numa composição que a marca compara a uma onda sonora de amor. O efeito começa suave e vai 'subindo de volume' na pele, num clima de sedução.",
+      "fonte_historia": "https://initioparfums.com/products/high-frequency",
+      "piramide": {
+        "topo": [],
+        "coracao": [
+          "magnólia",
+          "jasmim",
+          "baunilha",
+          "amêndoa",
+          "sândalo",
+          "heliotrópio",
+          "Hedione"
+        ],
+        "fundo": []
+      },
+      "fonte_notas": "Site oficial: https://initioparfums.com/products/high-frequency (lista 'Main Notes', sem pirâmide)",
+      "foto_recortada": "/fotos/initio/high-frequency.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/HIGHFREQUENCY_MasterProductPackshot_c479e0f8-93e8-4b8c-8772-a2765b764803.png",
+      "a_revisar": [
+        "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+        "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
+      ]
+    }
+  ]
+}

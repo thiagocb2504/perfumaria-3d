@@ -1,0 +1,204 @@
+{
+  "marca": "Maison Francis Kurkdjian",
+  "slug": "mfk",
+  "site_oficial": "https://www.franciskurkdjian.com",
+  "historia_marca": "A Maison Francis Kurkdjian surgiu em Paris em 2009, do encontro entre o perfumista Francis Kurkdjian e o empresário Marc Chaya, que tinha sido sócio da consultoria Ernst & Young. Antes de abrir a própria casa, Kurkdjian já era conhecido por ter criado o Le Male, de Jean Paul Gaultier. Em 2017 o grupo LVMH comprou a participação majoritária da marca, e os dois fundadores continuaram no comando, Chaya como presidente e Kurkdjian como diretor criativo.",
+  "fonte_historia_marca": "https://www.lvmh.com/en/our-maisons/perfumes-cosmetics/maison-francis-kurkdjian | https://www.lvmh.com/en/publications/maison-francis-kurkdjian-rejoint-le-groupe-lvmh | https://in.fashionnetwork.com/news/Podcast-marc-chaya-on-the-perfumery-since-its-merger-with-lvmh,1473579.html",
+  "perfumes": [
+    {
+      "nome": "Baccarat Rouge 540",
+      "slug": "baccarat-rouge-540",
+      "campeao": true,
+      "historia": "Francis Kurkdjian criou o perfume para os 250 anos da cristaleria francesa Baccarat, inspirado no momento em que o cristal fundido com ouro, a 540 °C, ganha um vermelho intenso. É um floral ambarado luminoso e aéreo, que lembra açúcar caramelizado, e virou uma das assinaturas mais reconhecíveis da casa.",
+      "fonte_historia": "https://mecca.com/en-nz/maison-francis-kurkdjian/baccarat-rouge-540-eau-de-parfum-V-023388",
+      "piramide": {
+        "topo": [],
+        "coracao": ["jasmim", "açafrão", "Hedione", "cedro", "etil maltol", "Ambroxan"],
+        "fundo": []
+      },
+      "fonte_notas": "Loja (Mecca): https://mecca.com/en-nz/maison-francis-kurkdjian/baccarat-rouge-540-eau-de-parfum-V-023388 | a revisar",
+      "foto_recortada": "/fotos/mfk/baccarat-rouge-540.webp",
+      "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-023388-I-023388-M1-MaisonFrancisKurkdjian-BaccaratRouge540EDP-Rj9UZFsLQY0vLcXAMksQ.jpg",
+      "a_revisar": [
+        "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
+        "Site oficial (franciskurkdjian.com) bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca. Conferir no site oficial.",
+        "Na busca, a Harrods aparece com pirâmide topo jasmim + açafrão / coração cedro / fundo acorde de âmbar-gris, mas não consegui abrir a página para confirmar."
+      ]
+    },
+    {
+      "nome": "Baccarat Rouge 540 Extrait",
+      "slug": "baccarat-rouge-540-extrait",
+      "campeao": false,
+      "historia": "Versão mais profunda e intensa do Baccarat Rouge 540, também inspirada na alquimia da fabricação do cristal Baccarat. Gira em torno do jasmim grandiflorum, em contraste com almíscar ambarado, madeiras cremosas e açafrão, e vem num frasco vermelho cor de rubi.",
+      "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/baccarat-rouge-extrait-de-parfum-70ml-I-030120/",
+      "piramide": {
+        "topo": [],
+        "coracao": ["cashmeran", "Ambroxan", "jasmim", "açafrão", "almíscar", "cedro", "amêndoa"],
+        "fundo": []
+      },
+      "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/baccarat-rouge-extrait-de-parfum-70ml-I-030120/ | a revisar",
+      "foto_recortada": "/fotos/mfk/baccarat-rouge-540-extrait.webp",
+      "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-030120-I-030120-M1-MaisonFrancisKurkdjian-BaccaratRouge540Extrait-94y1qkJTIKjnExF06ofbg.jpg",
+      "a_revisar": [
+        "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
+        "Nome oficial completo: 'Baccarat Rouge 540 Extrait de parfum'.",
+        "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
+      ]
+    },
+    {
+      "nome": "Gentle Fluidity Gold",
+      "slug": "gentle-fluidity-gold",
+      "campeao": false,
+      "historia": "Forma um par com a versão Silver: os dois usam os mesmos ingredientes em dosagens diferentes, o que dá a cada um uma personalidade própria. O Gold é o lado quente, luminoso e floral, quase gourmand, em que se destacam a baunilha cremosa e o âmbar amadeirado.",
+      "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/gentle-fluidity-gold-eau-de-parfum-70ml-I-065127/",
+      "piramide": {
+        "topo": [],
+        "coracao": ["baunilha", "âmbar", "almíscar", "zimbro", "noz-moscada", "coentro"],
+        "fundo": []
+      },
+      "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/gentle-fluidity-gold-eau-de-parfum-70ml-I-065127/ | a revisar",
+      "foto_recortada": "/fotos/mfk/gentle-fluidity-gold.webp",
+      "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-065127-I-065127-M1-MaisonFrancisKurkdjian-GentleFluidityEDP-5prQRHgASHyK228vM7qow.jpg",
+      "a_revisar": [
+        "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
+        "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
+      ]
+    },
+    {
+      "nome": "Gentle Fluidity Silver",
+      "slug": "gentle-fluidity-silver",
+      "campeao": false,
+      "historia": "É a metade mais fresca do par Gentle Fluidity, feita com os mesmos ingredientes da versão Gold em proporções diferentes. Viva, aromática e fresca, coloca em primeiro plano o tempero da noz-moscada e o brilho do zimbro.",
+      "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/gentle-fluidity-silver-eau-de-parfum-70ml-I-035673/",
+      "piramide": {
+        "topo": [],
+        "coracao": ["baunilha", "âmbar", "almíscar", "zimbro", "noz-moscada", "coentro"],
+        "fundo": []
+      },
+      "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/gentle-fluidity-silver-eau-de-parfum-70ml-I-035673/ | a revisar",
+      "foto_recortada": "/fotos/mfk/gentle-fluidity-silver.webp",
+      "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-035673-I-035673-M1-MaisonFrancisKurkdjian-GentleFluiditySilver-rcd1WA2ETO6jNrgPIcCUbA.jpg",
+      "a_revisar": [
+        "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
+        "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
+      ]
+    },
+    {
+      "nome": "Grand Soir",
+      "slug": "grand-soir",
+      "campeao": false,
+      "historia": "Pensado como um perfume da noite que evoca Paris, a Cidade Luz, é quente, radiante e romântico. Funciona como o par noturno do Petit Matin, a criação da casa voltada para o dia.",
+      "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/grand-soir-eau-de-parfum-70ml-I-057494/",
+      "piramide": {
+        "topo": [],
+        "coracao": ["labdano", "fava tonka", "baunilha", "âmbar", "benjoim"],
+        "fundo": []
+      },
+      "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/grand-soir-eau-de-parfum-70ml-I-057494/ | a revisar",
+      "foto_recortada": "/fotos/mfk/grand-soir.webp",
+      "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-057494-I-057494-M1-MaisonFrancisKurkdjian-GrandSoirEDP-2MRKPlOTuyG3JoeNnbATw.jpg",
+      "a_revisar": [
+        "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
+        "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
+      ]
+    },
+    {
+      "nome": "Oud Satin Mood",
+      "slug": "oud-satin-mood",
+      "campeao": false,
+      "historia": "Uma interpretação livre da madeira de oud, matéria-prima rara e preciosa, pensada para ser usada sobre a pele como um tecido acetinado. Um acorde de violeta conduz ao oud, que se mistura à rosa damascena, e tudo pousa numa base rica de baunilha e âmbar.",
+      "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/oud-satin-mood-eau-de-parfum-70ml-I-027555/",
+      "piramide": {
+        "topo": [],
+        "coracao": ["violeta", "oud", "rosa damascena", "baunilha", "âmbar", "benjoim"],
+        "fundo": []
+      },
+      "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/oud-satin-mood-eau-de-parfum-70ml-I-027555/ | a revisar",
+      "foto_recortada": "/fotos/mfk/oud-satin-mood.webp",
+      "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-027555-I-027555-M1-MaisonFrancisKurkdjian-OudSatinMoodEDP-OJo3cUyNSOvcGvlIhAYSA.jpg",
+      "a_revisar": [
+        "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'. A loja lista 'acorde de baunilha e âmbar' como uma nota só; aqui ficou separado em baunilha e âmbar.",
+        "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
+      ]
+    },
+    {
+      "nome": "Oud Silk Mood",
+      "slug": "oud-silk-mood",
+      "campeao": false,
+      "historia": "A descrição o compara a uma seda crua multicolorida: é um oud leve e arejado. A madeira de oud se junta ao absoluto de rosa e à bergamota num floral amadeirado de rastro fresco, que equilibra influências do Oriente e do Ocidente.",
+      "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/oud-silk-mood-eau-de-parfum-V-851244",
+      "piramide": {
+        "topo": [],
+        "coracao": ["oud", "bergamota", "camomila", "rosa", "Hedione", "guaiaco", "papiro"],
+        "fundo": []
+      },
+      "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/oud-silk-mood-eau-de-parfum-V-851244 | a revisar",
+      "foto_recortada": "/fotos/mfk/oud-silk-mood.webp",
+      "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-031098-I-031098-M1-MaisonFrancisKurkdjian-OudSilkMoodEDP-WcqQ7rArQ4qoPFmXcrFGcg.jpg",
+      "a_revisar": [
+        "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
+        "As notas divergem entre lojas (pela busca, Harrods e Cult Beauty citam também açafrão e patchouli, com pirâmides diferentes entre si).",
+        "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
+      ]
+    },
+    {
+      "nome": "Amyris Homme",
+      "slug": "amyris-homme",
+      "campeao": false,
+      "historia": "Versão masculina do par construído em torno da amyris e da essência de íris. Fresco e amadeirado, combina tangerina e alecrim aromáticos, aquecidos por um absoluto de fava tonka.",
+      "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/amyris-homme-eau-de-toilette-70ml-I-058084/",
+      "piramide": {
+        "topo": [],
+        "coracao": ["alecrim", "tangerina", "coco", "café", "íris", "chocolate", "fava tonka", "oud"],
+        "fundo": []
+      },
+      "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/amyris-homme-eau-de-toilette-70ml-I-058084/ | a revisar",
+      "foto_recortada": "/fotos/mfk/amyris-homme.webp",
+      "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-058084-I-058084-M1-MaisonFrancisKurkdjian-AmyrisHommeEDT-Toi8julTS4KXKddVuklcqg.jpg",
+      "a_revisar": [
+        "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
+        "A lista da Mecca para o Eau de Toilette inclui coco, café, chocolate e oud, que destoam da descrição (talvez sejam de outra versão, como o Extrait). Conferir antes de publicar.",
+        "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
+      ]
+    },
+    {
+      "nome": "Aqua Universalis",
+      "slug": "aqua-universalis",
+      "campeao": false,
+      "historia": "Traduz a ideia de pureza e frescor elegante e foi pensado para usos variados: na pele, por homens e mulheres, e também em roupas, roupa de cama e ambientes. Delicado e revigorante, é descrito como o equivalente perfumado de uma camisa branca impecável.",
+      "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/aqua-universalis-eau-de-toilette-200ml-I-057491/",
+      "piramide": {
+        "topo": [],
+        "coracao": ["lírio-do-vale", "bergamota", "limão", "laranja", "almíscar", "flor de laranjeira"],
+        "fundo": []
+      },
+      "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/aqua-universalis-eau-de-toilette-200ml-I-057491/ | a revisar",
+      "foto_recortada": "/fotos/mfk/aqua-universalis.webp",
+      "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-057491-I-057491-M1-MaisonFrancisKurkdijan-AquaUniversalis200ml-WLvXO24lfk29af2WOLL25Q.jpg",
+      "a_revisar": [
+        "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
+        "A foto é do frasco de 200 ml (mais alto e estreito que os de 70 ml dos outros).",
+        "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
+      ]
+    },
+    {
+      "nome": "Masculin Pluriel",
+      "slug": "masculin-pluriel",
+      "campeao": false,
+      "historia": "Perfume masculino macio e sensual, que quer escapar das modas passageiras. Parte do acorde fougère, clássico da perfumaria masculina, numa leitura atemporal: absoluto de lavanda e um couro suave, apoiados por cedro, patchouli e vetiver.",
+      "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/masculin-pluriel-eau-de-toilette-I-061094/",
+      "piramide": {
+        "topo": [],
+        "coracao": ["patchouli", "vetiver", "couro", "cedro", "lavanda", "toranja"],
+        "fundo": []
+      },
+      "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/masculin-pluriel-eau-de-toilette-I-061094/ | a revisar",
+      "foto_recortada": "/fotos/mfk/masculin-pluriel.webp",
+      "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-061094-I-061094-M1-MaisonFrancisKurkdjian-MasculinPluriel-RyoBLDQzTan3mLV3TCzRw.jpg",
+      "a_revisar": [
+        "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
+        "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
+      ]
+    }
+  ]
+}

@@ -2,8 +2,7 @@ import { useMemo, useRef } from 'react'
 import * as THREE from 'three'
 import { useFrame } from '@react-three/fiber'
 import { useGLTF } from '@react-three/drei'
-import { FRASCOS } from '../frascos.js'
-import { rolagem } from '../rolagem.js'
+import { rolagem as rolagemAbertura } from '../rolagem.js'
 import Borrifada from './Borrifada.jsx'
 
 // Os modelos vêm do Blender em tamanho real (metros), cada um com uma altura.
@@ -60,7 +59,13 @@ function medir(scene) {
   }
 }
 
-export default function Frasco({ url, corNevoa }) {
+/**
+ * url, corNevoa: frasco e cor da borrifada.
+ * rolagem: objeto { s } atualizado pela rolagem (abertura ou seção da marca).
+ * deslocamento: quanto o frasco anda para a direita no começo da sequência (só na abertura).
+ * posicao: [x, y] do frasco dentro da janela 3D.
+ */
+export default function Frasco({ url, corNevoa, rolagem = rolagemAbertura, deslocamento = DESLOCAMENTO, posicao = [0, 0], gotas, afastaTampa = 0.95, tamanho = 1, jatoY = 0 }) {
   const { scene } = useGLTF(url)
 
   // cópia própria (a tampa é tirada do frasco e anda sozinha)
@@ -86,7 +91,7 @@ export default function Frasco({ url, corNevoa }) {
     const s = rolagem.s
     const S = SEQUENCIA
 
-    balanco.current.position.x = DESLOCAMENTO * rampa(s, S.desloca)
+    balanco.current.position.x = deslocamento * rampa(s, S.desloca)
 
     // fora da sequência o frasco balança de leve; durante ela fica de frente
     const emCena = rampa(s, [0.2, 0.8]) * (1 - rampa(s, [9.3, 9.9]))
@@ -101,7 +106,7 @@ export default function Frasco({ url, corNevoa }) {
       const sobe = rampa(s, S.tampaSobe) * (1 - rampa(s, S.tampaEncaixa))
       const lado = rampa(s, S.tampaLado) * (1 - rampa(s, S.tampaVolta))
       tampa.position.set(
-        base.x + m.centro[0] + lado * m.largura * 0.95,
+        base.x + m.centro[0] + lado * m.largura * afastaTampa,
         base.y + m.centro[1] + sobe * SUBIDA_TAMPA - lado * m.alt * 0.42,
         base.z + m.centro[2],
       )
@@ -112,7 +117,7 @@ export default function Frasco({ url, corNevoa }) {
     if (bocal) {
       bocal.getWorldPosition(controle.current.origem)
       bocal.getWorldQuaternion(q)
-      controle.current.direcao.set(-1, 0, 0.12).applyQuaternion(q).normalize()
+      controle.current.direcao.set(-1, jatoY, 0.12).applyQuaternion(q).normalize()
     }
     // registra cada apertada quando a sequência passa pelo instante dela
     // (só rolando para baixo; ao trocar de marca no meio da página não dispara sozinho)
@@ -126,7 +131,8 @@ export default function Frasco({ url, corNevoa }) {
 
   return (
     <>
-      <group ref={balanco} position={[0, BASE_Y, 0]} scale={m.escala}>
+    <group position={[posicao[0], posicao[1], 0]}>
+      <group ref={balanco} position={[0, BASE_Y * tamanho, 0]} scale={m.escala * tamanho}>
         <group ref={pivo} position={[0, pivoY, 0]}>
           <group position={[0, -pivoY, 0]}>
             <primitive object={modelo} position={m.centro} />
@@ -134,11 +140,10 @@ export default function Frasco({ url, corNevoa }) {
         </group>
         {tampa && <primitive object={tampa} />}
       </group>
-      {bocal && <Borrifada cor={corNevoa} controle={controle} />}
+    </group>
+    {/* fora do grupo do frasco: as gotículas já são calculadas na posição do mundo */}
+    {bocal && <Borrifada cor={corNevoa} controle={controle} quantidade={gotas} />}
     </>
   )
 }
 
-
-// baixa todos os frascos em segundo plano, para a troca ser imediata
-FRASCOS.forEach((f) => useGLTF.preload(f.url))

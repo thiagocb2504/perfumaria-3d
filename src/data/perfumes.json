@@ -1,0 +1,3359 @@
+{
+  "marcas": [
+    {
+      "marca": "Amouage",
+      "slug": "amouage",
+      "site_oficial": "https://amouage.com",
+      "historia_marca": "A Amouage foi fundada em 1983 no Sultanato de Omã pela família Albusaidi, com a proposta de ser \"o presente dos reis\". A casa reinterpreta a tradição árabe da perfumaria com um olhar moderno, unindo Oriente e Ocidente e celebrando Omã, antigo centro do comércio de incenso e mirra. Os perfumes são compostos por perfumistas renomados em cidades como Paris, Grasse, Genebra e Nova York, e a manufatura, aberta a visitantes, fica em Mascate. Clássicos como Gold, Jubilation, Reflection, Honour e Interlude ajudaram a construir a fama da marca.",
+      "fonte_historia_marca": "https://amouage.com/pages/our-story",
+      "perfumes": [
+        {
+          "nome": "Jubilation 40 Man",
+          "slug": "jubilation-40",
+          "campeao": true,
+          "historia": "É a versão \"Exceptional Extrait\" do Jubilation XXV, com 40% de concentração de óleos perfumados. Depois de mais de dois meses de envelhecimento, a fórmula fica mais rica e cheia de camadas, celebrando uma masculinidade nobre que une Oriente e Ocidente.",
+          "fonte_historia": "https://amouage.com/products/new-jubilation-40-man-exceptional-extrait",
+          "piramide": {
+            "topo": [
+              "amora",
+              "cassis",
+              "alecrim",
+              "ládano",
+              "laranja",
+              "davana"
+            ],
+            "coracao": [
+              "giesta",
+              "olíbano",
+              "canela",
+              "cravo-da-índia",
+              "louro",
+              "rosa",
+              "semente de aipo"
+            ],
+            "fundo": [
+              "patchouli",
+              "cisto",
+              "opopânax",
+              "mirra",
+              "cedro",
+              "guaiaco",
+              "almíscar",
+              "musgo",
+              "âmbar-cinzento",
+              "oud"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://amouage.com/products/new-jubilation-40-man-exceptional-extrait",
+          "foto_recortada": "/fotos/amouage/jubilation-40.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/JUBILATION40.jpg?v=1703140272",
+          "a_revisar": [
+            "Nome oficial no site é \"Jubilation 40 Man\" (Exceptional Extrait); usei esse nome.",
+            "O site oficial cita 10 semanas de envelhecimento num trecho e 11 semanas (8 de maceração + 3 de maturação) em outro; na história escrevi \"mais de dois meses\".",
+            "\"Bay St Thomas\" traduzido como \"louro\" (é a folha de Pimenta racemosa, não o louro comum); confirmar o termo.",
+            "Foto oficial tem fundo creme com sombra (não é branco nem transparente); pode precisar de recorte."
+          ]
+        },
+        {
+          "nome": "Guidance",
+          "slug": "guidance",
+          "campeao": false,
+          "historia": "Guidance é uma releitura do trio clássico da casa: rosa, olíbano e âmbar-cinzento. Assinado por Quentin Bisch, a marca o descreve como um perfume com algo de poema e de abraço. Em 2024 recebeu prêmios como o de melhor perfume de nicho da French Fragrance Foundation.",
+          "fonte_historia": "https://amouage.com/products/100ml-guidance",
+          "piramide": {
+            "topo": [
+              "pera",
+              "olíbano",
+              "avelã"
+            ],
+            "coracao": [
+              "açafrão",
+              "rosa",
+              "jasmim-sambac",
+              "osmanthus"
+            ],
+            "fundo": [
+              "cisto",
+              "sândalo",
+              "akigalawood",
+              "âmbar-cinzento",
+              "baunilha"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://amouage.com/products/100ml-guidance",
+          "foto_recortada": "/fotos/amouage/guidance.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/GUIDANCE_100_ML.jpg?v=1758540475",
+          "a_revisar": [
+            "Foto oficial tem fundo creme com sombra (não é branco nem transparente); pode precisar de recorte."
+          ]
+        },
+        {
+          "nome": "Guidance 46",
+          "slug": "guidance-46",
+          "campeao": false,
+          "historia": "Versão \"Exceptional Extrait\" do Guidance, com 46% de concentração de óleos, o que dá mais projeção e rastro. A marca o apresenta como um estudo de contrastes: luz e sombra, fragilidade e força, discrição e exuberância. A composição é de Quentin Bisch.",
+          "fonte_historia": "https://amouage.com/products/new-guidance-46",
+          "piramide": {
+            "topo": [
+              "pera",
+              "olíbano",
+              "avelã",
+              "água de rosas",
+              "pimenta-rosa",
+              "amêndoa amarga"
+            ],
+            "coracao": [
+              "açafrão",
+              "rosa",
+              "jasmim-sambac",
+              "osmanthus"
+            ],
+            "fundo": [
+              "cisto",
+              "sândalo",
+              "akigalawood",
+              "âmbar-cinzento",
+              "baunilha",
+              "ambreta",
+              "georgywood",
+              "cipriol"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://amouage.com/products/new-guidance-46",
+          "foto_recortada": "/fotos/amouage/guidance-46.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/Amouage_CS_Photo_Bottle_Guidance46.jpg?v=1770722238",
+          "a_revisar": [
+            "Foto oficial tem fundo creme com sombra (não é branco nem transparente); pode precisar de recorte."
+          ]
+        },
+        {
+          "nome": "Reflection Man",
+          "slug": "reflection-man",
+          "campeao": false,
+          "historia": "Reflection Man é apresentado como um perfume refinado, marcante e masculino, de apelo atemporal. Foi criado por Lucas Sieuzac, terceira geração de uma família de perfumistas e aluno de Jean-Claude Ellena, conhecido por um estilo delicado e transparente.",
+          "fonte_historia": "https://amouage.com/products/reflection-man-100ml",
+          "piramide": {
+            "topo": [
+              "alecrim",
+              "pimenta-vermelha",
+              "folha de laranja-amarga"
+            ],
+            "coracao": [
+              "neroli",
+              "íris",
+              "jasmim",
+              "ylang-ylang"
+            ],
+            "fundo": [
+              "vetiver",
+              "patchouli",
+              "sândalo",
+              "cedro"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://amouage.com/products/reflection-man-100ml",
+          "foto_recortada": "/fotos/amouage/reflection-man.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/REFLECTION_100_ML.jpg?v=1758803038",
+          "a_revisar": [
+            "No site oficial o coração aparece como \"Orris Jasmine\" sem vírgula; interpretei como duas notas (íris e jasmim).",
+            "Foto oficial tem fundo creme com sombra (não é branco nem transparente); pode precisar de recorte."
+          ]
+        },
+        {
+          "nome": "Reflection 45 Man",
+          "slug": "reflection-45",
+          "campeao": false,
+          "historia": "Versão \"Exceptional Extrait\" do Reflection Man, com 45% de concentração de óleos. Reinterpreta a assinatura amadeirada, floral e almiscarada da casa com um topo especiado e flores mais texturizadas, num resultado mais rico e potente.",
+          "fonte_historia": "https://amouage.com/products/reflection45-man",
+          "piramide": {
+            "topo": [
+              "benjoim",
+              "pimenta-rosa",
+              "sálvia-esclareia",
+              "lavanda",
+              "cardamomo",
+              "zimbro"
+            ],
+            "coracao": [
+              "neroli",
+              "íris",
+              "jasmim",
+              "angélica",
+              "fava tonka",
+              "baunilha"
+            ],
+            "fundo": [
+              "vetiver",
+              "patchouli",
+              "sândalo",
+              "cedro",
+              "mirra",
+              "olíbano",
+              "opopânax"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://amouage.com/products/reflection45-man",
+          "foto_recortada": "/fotos/amouage/reflection-45.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/Amouage_Extraits_CS_Reflection45_Photo_1_2048x2048px.png?v=1780301992",
+          "a_revisar": [
+            "Nome oficial no site é \"Reflection 45 Man\"; usei esse nome.",
+            "Foto oficial tem fundo creme com sombra (não é branco nem transparente); pode precisar de recorte."
+          ]
+        },
+        {
+          "nome": "Interlude Man",
+          "slug": "interlude-man",
+          "campeao": false,
+          "historia": "Interlude Man nasceu da ideia de caos e desordem: é um perfume especiado e amadeirado que esconde, no coração, um momento de harmonia. A composição é de Pierre Negrin, perfumista conhecido por trabalhar bálsamos e absolutos densos.",
+          "fonte_historia": "https://amouage.com/products/interlude-man-100ml",
+          "piramide": {
+            "topo": [
+              "bergamota",
+              "pimenta-da-jamaica",
+              "orégano"
+            ],
+            "coracao": [
+              "âmbar",
+              "cisto",
+              "olíbano",
+              "baunilha",
+              "opopânax"
+            ],
+            "fundo": [
+              "oud",
+              "couro",
+              "patchouli",
+              "sândalo"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://amouage.com/products/interlude-man-100ml",
+          "foto_recortada": "/fotos/amouage/interlude-man.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/INTERLUDE_MAN_100_ML.jpg?v=1758794506",
+          "a_revisar": [
+            "Foto oficial tem fundo creme com sombra (não é branco nem transparente); pode precisar de recorte."
+          ]
+        },
+        {
+          "nome": "Jubilation XXV Man",
+          "slug": "jubilation-xxv",
+          "campeao": false,
+          "historia": "Jubilation XXV Man foi criado para um homem enigmático, que leva sua filosofia e sua sofisticação por todas as épocas e culturas. A marca o cita entre as obras-primas que construíram sua fama.",
+          "fonte_historia": "https://amouage.com/products/jubilation-xxv-man",
+          "piramide": {
+            "topo": [
+              "ládano",
+              "coentro",
+              "laranja",
+              "davana",
+              "olíbano",
+              "amora"
+            ],
+            "coracao": [
+              "mel",
+              "louro",
+              "canela",
+              "orquídea",
+              "rosa",
+              "cravo-da-índia",
+              "semente de aipo",
+              "guaiaco"
+            ],
+            "fundo": [
+              "patchouli",
+              "opopânax",
+              "mirra",
+              "cedro",
+              "almíscar",
+              "musgo",
+              "âmbar-cinzento",
+              "oud",
+              "imortelle"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://amouage.com/products/jubilation-xxv-man",
+          "foto_recortada": "/fotos/amouage/jubilation-xxv.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/JUBILATION_MAN_100_ML.jpg?v=1759211804",
+          "a_revisar": [
+            "Nome oficial no site é \"Jubilation XXV Man\"; usei esse nome.",
+            "O site oficial traz só uma frase de descrição, sem perfumista nem ano; história ficou curta.",
+            "Foto oficial tem fundo creme com sombra (não é branco nem transparente); pode precisar de recorte."
+          ]
+        },
+        {
+          "nome": "Honour Woman",
+          "slug": "honour-woman",
+          "campeao": false,
+          "historia": "Honour Woman é um floral branco inspirado no destino trágico de Madame Butterfly. O perfume é uma homenagem à verdade e à beleza, ecoando o amor poético e a tristeza da personagem.",
+          "fonte_historia": "https://amouage.com/products/honour-woman-100ml",
+          "piramide": {
+            "topo": [
+              "ruibarbo",
+              "coentro",
+              "pimenta-preta"
+            ],
+            "coracao": [
+              "gardênia",
+              "lírio-do-vale",
+              "jasmim",
+              "cravo",
+              "tuberosa"
+            ],
+            "fundo": [
+              "âmbar",
+              "opopânax",
+              "couro",
+              "olíbano"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://amouage.com/products/honour-woman-100ml",
+          "foto_recortada": "/fotos/amouage/honour-woman.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/HONOUR_WOMAN_100_ML.jpg?v=1758540357",
+          "a_revisar": [
+            "O site oficial não informa perfumista nem ano.",
+            "Foto oficial tem fundo creme com sombra (não é branco nem transparente); pode precisar de recorte."
+          ]
+        },
+        {
+          "nome": "Outlands",
+          "slug": "outlands",
+          "campeao": false,
+          "historia": "Outlands faz parte da linha The Essences, feita com dupla infusão em sândalo e em barris artesanais de carvalho. A proposta é uma viagem rumo ao desconhecido: abre leve, com cítricos e limão, mergulha num patchouli quente e úmido e termina num acorde de âmbar com bálsamos e resinas. A composição é de Cécile Zarokian.",
+          "fonte_historia": "https://amouage.com/products/new-outlands",
+          "piramide": {
+            "topo": [
+              "cardamomo",
+              "bergamota",
+              "limão",
+              "pimenta de sichuan",
+              "elemi",
+              "olíbano"
+            ],
+            "coracao": [
+              "patchouli",
+              "rosa",
+              "flor de laranjeira",
+              "cominho",
+              "gerânio",
+              "davana",
+              "açafrão",
+              "anis",
+              "coentro"
+            ],
+            "fundo": [
+              "benjoim",
+              "ládano",
+              "âmbar",
+              "âmbar-cinzento",
+              "olíbano",
+              "opopânax",
+              "baunilha",
+              "bétula",
+              "almíscar",
+              "oud"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://amouage.com/products/new-outlands",
+          "foto_recortada": "/fotos/amouage/outlands.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/Amouage_Essences_CS_Photo_Outlands_1.jpg?v=1770724567",
+          "a_revisar": [
+            "No site oficial atual, Outlands aparece como \"Essence\" (linha The Essences), com frasco diferente dos demais; confirmar se é essa a versão desejada.",
+            "Foto oficial tem fundo creme com sombra (não é branco nem transparente); pode precisar de recorte."
+          ]
+        },
+        {
+          "nome": "Purpose",
+          "slug": "purpose",
+          "campeao": false,
+          "historia": "Purpose é descrito como um totem vertical de madeiras minerais pontuado por faíscas de especiarias. A ideia é um despertar quase xamânico: a sensação de estar em paz, de reencontrar as próprias raízes e de se sentir completo. A composição é de Quentin Bisch.",
+          "fonte_historia": "https://amouage.com/products/100ml-purpose",
+          "piramide": {
+            "topo": [
+              "bergamota",
+              "pimenta-rosa",
+              "olíbano",
+              "pimenta-da-jamaica"
+            ],
+            "coracao": [
+              "rosa",
+              "vetiver",
+              "sândalo",
+              "papiro"
+            ],
+            "fundo": [
+              "açafrão",
+              "camurça",
+              "mystikal",
+              "akigalawood"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://amouage.com/products/100ml-purpose",
+          "foto_recortada": "/fotos/amouage/purpose.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/PURPOSE_100_ML.jpg?v=1758540575",
+          "a_revisar": [
+            "Existe também o \"Purpose 50\" (extrait) no site; usei o Purpose Eau de Parfum.",
+            "\"Sand Vetiver\" traduzido só como \"vetiver\".",
+            "Foto oficial tem fundo creme com sombra (não é branco nem transparente); pode precisar de recorte."
+          ]
+        }
+      ],
+      "frasco": "/models/amouage_jubilation40.glb",
+      "cor_nevoa": "#e3c27a"
+    },
+    {
+      "marca": "BDK Parfums",
+      "slug": "bdk",
+      "site_oficial": "https://bdkparfums.com",
+      "historia_marca": "A BDK Parfums é uma casa parisiense independente, instalada no bairro do Palais-Royal e criada em 2016 por David Benedek. Ele cresceu cercado por perfumes: seus avós, exilados da Transilvânia, estavam entre os primeiros distribuidores de grandes maisons em Paris nos anos 1950 e abriram uma loja na esquina da rue Royale com a rue Saint-Honoré. Cada criação da marca parte da escolha de uma matéria-prima e conta uma história ligada a momentos e lugares, muitas vezes a própria Paris. Os concentrados são produzidos na região de Grasse, e frasco, tampa, rótulo e caixa são todos feitos na França.",
+      "fonte_historia_marca": "https://bdkparfums.com/en/pages/maison-bdk",
+      "perfumes": [
+        {
+          "nome": "Gris Charnel",
+          "slug": "gris-charnel",
+          "campeao": true,
+          "historia": "Amadeirado e atalcado, Gris Charnel é uma ode a Paris: as noites às margens do Sena, os abraços que se prolongam e os infinitos tons de cinza do céu da cidade. A perfumista Mathilde Bijaoui contrapõe a clareza atalcada da íris a uma esteira cremosa de sândalo, vetiver e fava-tonka.",
+          "fonte_historia": "https://bdkparfums.com/en/products/gris-charnel",
+          "piramide": {
+            "topo": [
+              "figo",
+              "chá preto",
+              "cardamomo"
+            ],
+            "coracao": [
+              "íris",
+              "vetiver"
+            ],
+            "fundo": [
+              "sândalo",
+              "fava tonka"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://bdkparfums.com/en/products/gris-charnel",
+          "foto_recortada": "/fotos/bdk/gris-charnel.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0727/5813/3020/files/Parfums-GrisCharnel_1-Packshot-Nom_copie.png?v=1776093340",
+          "a_revisar": [
+            "O texto da perfumista no site cita óleo de cisto, mas o cisto não aparece na lista oficial de notas; deixei fora da pirâmide."
+          ]
+        },
+        {
+          "nome": "Gris Charnel Extrait",
+          "slug": "gris-charnel-extrait",
+          "campeao": false,
+          "historia": "Versão extrato do Gris Charnel, com 30% de concentração, que intensifica a assinatura original num âmbar amadeirado mais rico. Ganha patchouli e baunilha na base, enquanto cardamomo e figo iluminam a abertura. Mathilde Bijaoui diz que, se fosse criar um perfume para si mesma, seria o Gris Charnel.",
+          "fonte_historia": "https://bdkparfums.com/en/products/gris-charnel-extrait",
+          "piramide": {
+            "topo": [
+              "cardamomo",
+              "chá preto",
+              "figo"
+            ],
+            "coracao": [
+              "íris",
+              "cisto",
+              "vetiver"
+            ],
+            "fundo": [
+              "patchouli",
+              "baunilha",
+              "sândalo",
+              "cedro",
+              "fava tonka"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://bdkparfums.com/en/products/gris-charnel-extrait",
+          "foto_recortada": "/fotos/bdk/gris-charnel-extrait.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0727/5813/3020/files/Parfums-GrisCharnelExtrait_1-Packshot-Nom_copie_2.png?v=1776093742",
+          "a_revisar": []
+        },
+        {
+          "nome": "Rouge Smoking",
+          "slug": "rouge-smoking",
+          "campeao": false,
+          "historia": "Frutado e ambarado, Rouge Smoking se inspira na energia livre de Pigalle, em Paris, com seus neons vermelhos e noites em que tudo parece possível. A perfumista Amélie Bourgeois o define como um oriental contemporâneo, em que almíscares, baunilha e fava-tonka fazem o papel de seda, o ládano o de couro, e a cereja com pimenta revela o lado vermelho.",
+          "fonte_historia": "https://bdkparfums.com/en/products/rouge-smoking",
+          "piramide": {
+            "topo": [
+              "bergamota",
+              "cereja",
+              "pimenta-rosa"
+            ],
+            "coracao": [
+              "baunilha",
+              "heliotrópio"
+            ],
+            "fundo": [
+              "ambroxan",
+              "cashmeran",
+              "fava tonka",
+              "ládano",
+              "almíscar"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://bdkparfums.com/en/products/rouge-smoking",
+          "foto_recortada": "/fotos/bdk/rouge-smoking.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0727/5813/3020/files/Parfums-RougeSmoking_1-Packshot-Nom.png?v=1688466968",
+          "a_revisar": [
+            "\"Pink berries\" traduzido como \"pimenta-rosa\" e \"black vanilla\" como \"baunilha\"."
+          ]
+        },
+        {
+          "nome": "Pas ce Soir",
+          "slug": "pas-ce-soir",
+          "campeao": false,
+          "historia": "Chipre frutado, Pas ce Soir evoca uma noite parisiense misteriosa e ousada, com uma silhueta que atravessa a cidade deixando um rastro de alta-costura. A perfumista Violaine Collas combinou especiarias vibrantes, flores brancas e um chutney de marmelo sobre uma base chipre amadeirada.",
+          "fonte_historia": "https://bdkparfums.com/en/products/pas-ce-soir",
+          "piramide": {
+            "topo": [
+              "pimenta-preta",
+              "gengibre",
+              "tangerina",
+              "pera"
+            ],
+            "coracao": [
+              "jasmim",
+              "marmelo",
+              "flor de laranjeira"
+            ],
+            "fundo": [
+              "cashmeran",
+              "patchouli",
+              "madeira ambarada"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://bdkparfums.com/en/products/pas-ce-soir",
+          "foto_recortada": "/fotos/bdk/pas-ce-soir.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0727/5813/3020/files/Parfums-PasCeSoir_1-Packshot-Nom.png?v=1686514247",
+          "a_revisar": [
+            "\"Quince chutney\" simplificado como \"marmelo\" e \"Amber wood\" como \"madeira ambarada\"."
+          ]
+        },
+        {
+          "nome": "Pas ce Soir Extrait",
+          "slug": "pas-ce-soir-extrait",
+          "campeao": false,
+          "historia": "Versão extrato do Pas ce Soir, com 30% de concentração, mais gourmand e viciante. O cacau se junta à pimenta-preta e ao gengibre, e o patchouli com a baunilha dá mais potência e profundidade à base. Violaine Collas buscou uma assinatura ainda mais carnal e enigmática.",
+          "fonte_historia": "https://bdkparfums.com/en/products/pas-ce-soir-extrait",
+          "piramide": {
+            "topo": [
+              "pimenta-preta",
+              "gengibre",
+              "cacau",
+              "pera",
+              "tangerina"
+            ],
+            "coracao": [
+              "jasmim",
+              "marmelo",
+              "flor de laranjeira"
+            ],
+            "fundo": [
+              "patchouli",
+              "benjoim",
+              "cashmeran",
+              "baunilha",
+              "ambroxan"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://bdkparfums.com/en/products/pas-ce-soir-extrait",
+          "foto_recortada": "/fotos/bdk/pas-ce-soir-extrait.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0727/5813/3020/files/Parfums-PasCeSoirExtrait_1-Packshot-Nom.png?v=1688563856",
+          "a_revisar": [
+            "O texto oficial menciona pêssego, mas ele não aparece na lista de notas; deixei fora da pirâmide."
+          ]
+        },
+        {
+          "nome": "Tabac Rose",
+          "slug": "tabac-rose",
+          "campeao": false,
+          "historia": "Chipre floral, Tabac Rose envolve o absoluto de rosa turca num tabaco com facetas de pralinê e mel, ao mesmo tempo macio e potente. O perfumista Julien Rasquinet o vê como unissex e direto, contrastando matérias-primas nobres com outras mais cruas, como o tabaco dos Bálcãs, o ládano e o patchouli da base.",
+          "fonte_historia": "https://bdkparfums.com/en/products/tabac-rose",
+          "piramide": {
+            "topo": [
+              "pimenta-rosa",
+              "ameixa",
+              "limão"
+            ],
+            "coracao": [
+              "rosa",
+              "canela",
+              "chocolate"
+            ],
+            "fundo": [
+              "tabaco",
+              "patchouli",
+              "ládano"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://bdkparfums.com/en/products/tabac-rose",
+          "foto_recortada": "/fotos/bdk/tabac-rose.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0727/5813/3020/files/SITE_NEW_ETIQUETTE_01.png?v=1776768930",
+          "a_revisar": []
+        },
+        {
+          "nome": "Crème de Cuir",
+          "slug": "creme-de-cuir",
+          "campeao": false,
+          "historia": "Crème de Cuir reinventa o couro sem nenhuma nota animal, como uma camurça branca, macia e aveludada sobre a pele. A inspiração vem dos monocromos bege e brancos do pintor Mark Rothko. A perfumista Violaine Collas abre com cítricos e abacaxi e chega a uma base cremosa de baunilha e almíscar.",
+          "fonte_historia": "https://bdkparfums.com/en/products/creme-de-cuir",
+          "piramide": {
+            "topo": [
+              "tangerina",
+              "bergamota",
+              "abacaxi"
+            ],
+            "coracao": [
+              "pimenta-rosa",
+              "acorde solar",
+              "camurça",
+              "sândalo"
+            ],
+            "fundo": [
+              "baunilha",
+              "bétula",
+              "almíscar"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://bdkparfums.com/en/products/creme-de-cuir",
+          "foto_recortada": "/fotos/bdk/creme-de-cuir.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0727/5813/3020/files/site9.png?v=1765466720",
+          "a_revisar": [
+            "O site cita só \"Rothko\"; completei como Mark Rothko."
+          ]
+        },
+        {
+          "nome": "Bouquet de Hongrie",
+          "slug": "bouquet-de-hongrie",
+          "campeao": false,
+          "historia": "Floral, verde e almiscarado, Bouquet de Hongrie é uma homenagem a Edith Benedek, avó do fundador, de origem austro-húngara, que ajudou a levar grandes perfumes à Paris do século XX. O buquê fica entre dois jardins: o do Palais-Royal e um jardim suspenso que lembra a Romênia e a Hungria de meados do século. O perfumista Serge Majoullier somou cassis e pera à rosa e ao jasmim, sobre um fundo de almíscar e âmbar.",
+          "fonte_historia": "https://bdkparfums.com/en/products/bouquet-de-hongrie",
+          "piramide": {
+            "topo": [
+              "pera",
+              "cassis",
+              "morango"
+            ],
+            "coracao": [
+              "rosa",
+              "jasmim-sambac",
+              "lorenox"
+            ],
+            "fundo": [
+              "almíscar",
+              "cedro",
+              "âmbar"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://bdkparfums.com/en/products/bouquet-de-hongrie",
+          "foto_recortada": "/fotos/bdk/bouquet-de-hongrie.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0727/5813/3020/files/Parfums-BouquetDeHongrie_1-Packshot-Nom_ac6de4b0-9da9-4e53-b0a7-b6abbc17866f.png?v=1688727582",
+          "a_revisar": []
+        },
+        {
+          "nome": "Villa Néroli",
+          "slug": "villa-neroli",
+          "campeao": false,
+          "historia": "Floral e ambarado, Villa Néroli leva à ilha de Capri ao pôr do sol, num jardim de laranjeiras com vista para os rochedos Faraglioni, em clima de dolce vita. A perfumista Alexandra Carlin juntou neroli, petitgrain e limão no topo e uma flor de laranjeira adocicada pela baunilha no fundo.",
+          "fonte_historia": "https://bdkparfums.com/en/products/villa-neroli",
+          "piramide": {
+            "topo": [
+              "limão",
+              "neroli",
+              "petitgrain"
+            ],
+            "coracao": [
+              "flor de laranjeira",
+              "rosa"
+            ],
+            "fundo": [
+              "baunilha",
+              "vetiver",
+              "patchouli",
+              "ládano"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://bdkparfums.com/en/products/villa-neroli",
+          "foto_recortada": "/fotos/bdk/villa-neroli.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0727/5813/3020/files/Parfums-VillaNeroli_1-Packshot-Nom.png?v=1749825604",
+          "a_revisar": []
+        },
+        {
+          "nome": "Sel d'Argent",
+          "slug": "sel-dargent",
+          "campeao": false,
+          "historia": "Salgado e almiscarado, Sel d'Argent lembra a pele aquecida pelo sol depois de um mergulho no fim da tarde, entre as rochas e o maquis da Córsega. A perfumista Anne-Sophie Behaghel o descreve como uma colônia salgada, com cítricos, notas marinhas e almíscares brancos.",
+          "fonte_historia": "https://bdkparfums.com/en/products/sel-dargent",
+          "piramide": {
+            "topo": [
+              "bergamota",
+              "toranja",
+              "acorde salgado"
+            ],
+            "coracao": [
+              "flor de laranjeira",
+              "ylang-ylang",
+              "gálbano"
+            ],
+            "fundo": [
+              "ambroxan",
+              "cashmeran",
+              "timbersilk",
+              "almíscar"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://bdkparfums.com/en/products/sel-dargent",
+          "foto_recortada": "/fotos/bdk/sel-dargent.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0727/5813/3020/files/Parfums-SeldArgent_1-Packshot-Nom.png?v=1749825750",
+          "a_revisar": []
+        }
+      ],
+      "frasco": "/models/bdk_grischarnel.glb",
+      "cor_nevoa": "#e8d0ca"
+    },
+    {
+      "marca": "Byredo",
+      "slug": "byredo",
+      "site_oficial": "https://www.byredo.com",
+      "historia_marca": "A Byredo foi fundada em Estocolmo, em 2006, por Ben Gorham, com a vontade de transformar memórias e emoções em objetos e experiências. Além de perfumes, a marca atua em maquiagem, casa e acessórios, sempre com muita atenção às matérias-primas, à forma e à narrativa. Seu estilo equilibra o minimalismo escandinavo com uma expressão artística ousada, construindo uma espécie de biblioteca de memórias coletivas. Hoje está presente em mais de 40 países.",
+      "fonte_historia_marca": "https://www.byredo.com/eu_en/about",
+      "perfumes": [
+        {
+          "nome": "Rose of No Man's Land",
+          "slug": "rose-of-no-mans-land",
+          "campeao": true,
+          "historia": "Rose of No Man's Land homenageia a compaixão e a força de quem dedica a vida a ajudar os outros, como uma rosa que floresce onde ninguém ousa pisar. A pimenta-rosa abre caminho para um coração de rosa e flor de framboesa, e a base de âmbar e papiro dá um acabamento limpo, como um bálsamo.",
+          "fonte_historia": "https://www.byredo.com/eu_en/rose-of-no-mans-land-eau-de-parfum-50ml",
+          "piramide": {
+            "topo": [
+              "pimenta-rosa",
+              "pétalas de rosa"
+            ],
+            "coracao": [
+              "flor de framboesa",
+              "rosa"
+            ],
+            "fundo": [
+              "âmbar",
+              "papiro"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://www.byredo.com/eu_en/rose-of-no-mans-land-eau-de-parfum-50ml",
+          "foto_recortada": "/fotos/byredo/rose-of-no-mans-land.webp",
+          "fonte_foto": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/y/byr_ecom_26_fragrance_edp_50ml_ronml_front_13544_1.jpg",
+          "a_revisar": []
+        },
+        {
+          "nome": "Bal d'Afrique",
+          "slug": "bal-dafrique",
+          "campeao": false,
+          "historia": "Bal d'Afrique homenageia a influência cultural da África sobre a dança, a arte e a música. Segundo a marca, o perfume também traduz em cheiro os diários de viagem que o pai de Ben Gorham escreveu durante seu tempo no continente. Bergamota, tagete e cassis abrem com energia, seguidos de violeta e cíclame sobre uma base de cedro e vetiver.",
+          "fonte_historia": "https://www.byredo.com/eu_en/bal-dafrique-eau-de-parfum-50ml | https://www.byredo.com/eu_en/c/perfume/best-sellers/bal-d-afrique",
+          "piramide": {
+            "topo": [
+              "buchu",
+              "tagete",
+              "bergamota",
+              "cassis"
+            ],
+            "coracao": [
+              "cíclame",
+              "jasmim",
+              "violeta"
+            ],
+            "fundo": [
+              "fava tonka",
+              "cedro",
+              "almíscar",
+              "vetiver"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://www.byredo.com/eu_en/bal-dafrique-eau-de-parfum-50ml",
+          "foto_recortada": "/fotos/byredo/bal-dafrique.webp",
+          "fonte_foto": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/y/byr_ecom_26_fragrance_edp_50ml_bda_front_0037.jpg",
+          "a_revisar": [
+            "\"African marigold\" traduzido como \"tagete\"."
+          ]
+        },
+        {
+          "nome": "Gypsy Water",
+          "slug": "gypsy-water",
+          "campeao": false,
+          "historia": "Gypsy Water traduz o espírito de liberdade e de uma vida boêmia e nômade. Cítricos e zimbro com um toque de pimenta trazem a energia de explorar ao ar livre, o incenso e as agulhas de pinheiro lembram noites ao redor da fogueira sob as estrelas, e a base de âmbar, sândalo e baunilha aquece o conjunto.",
+          "fonte_historia": "https://www.byredo.com/eu_en/gypsy-water-eau-de-parfum-50ml",
+          "piramide": {
+            "topo": [
+              "bergamota",
+              "zimbro",
+              "limão",
+              "pimenta"
+            ],
+            "coracao": [
+              "incenso",
+              "íris",
+              "agulhas de pinheiro"
+            ],
+            "fundo": [
+              "âmbar",
+              "sândalo",
+              "baunilha"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://www.byredo.com/eu_en/gypsy-water-eau-de-parfum-50ml",
+          "foto_recortada": "/fotos/byredo/gypsy-water.webp",
+          "fonte_foto": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/8/0/806014_1_full_no.jpg",
+          "a_revisar": []
+        },
+        {
+          "nome": "Mojave Ghost",
+          "slug": "mojave-ghost",
+          "campeao": false,
+          "historia": "Mojave Ghost é uma ode ao deserto de Mojave, onde só as flores mais resistentes conseguem desabrochar. A magnólia e o sândalo se unem à violeta atalcada e ao cedro, e a base de almíscar e vetiver deixa uma impressão de elegância e resiliência.",
+          "fonte_historia": "https://www.byredo.com/eu_en/mojave-ghost-eau-de-parfum-100ml",
+          "piramide": {
+            "topo": [
+              "ambreta",
+              "sapoti"
+            ],
+            "coracao": [
+              "magnólia",
+              "sândalo",
+              "violeta"
+            ],
+            "fundo": [
+              "cedro",
+              "almíscar",
+              "vetiver"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://www.byredo.com/us_en/mojave-ghost-eau-de-parfum-100ml",
+          "foto_recortada": "/fotos/byredo/mojave-ghost.webp",
+          "fonte_foto": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/y/byr_ecom_25_fragrance_edp_100ml_mojave_ghost_front.jpg",
+          "a_revisar": [
+            "A página europeia lista só as notas de topo; coração e fundo vieram da página americana do site oficial (us_en).",
+            "\"Naseberry\" traduzido como \"sapoti\"."
+          ]
+        },
+        {
+          "nome": "Blanche",
+          "slug": "blanche",
+          "campeao": false,
+          "historia": "Blanche celebra o contraste entre pureza e intimidade. Aldeídos e rosa evocam a sensação de roupa de cama limpa e tecido recém-lavado, enquanto peônia, violeta, sândalo e almíscar lembram uma camisa branca fresca contra a pele.",
+          "fonte_historia": "https://www.byredo.com/eu_en/blanche-eau-de-parfum-50ml",
+          "piramide": {
+            "topo": [
+              "aldeídos",
+              "rosa"
+            ],
+            "coracao": [
+              "peônia",
+              "violeta"
+            ],
+            "fundo": [
+              "almíscar",
+              "sândalo"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://www.byredo.com/eu_en/blanche-eau-de-parfum-50ml",
+          "foto_recortada": "/fotos/byredo/blanche.webp",
+          "fonte_foto": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/0/10000051_1_full_no.jpg",
+          "a_revisar": []
+        },
+        {
+          "nome": "Bibliothèque",
+          "slug": "bibliotheque",
+          "campeao": false,
+          "historia": "Bibliothèque recria a atmosfera de um mundo suspenso no tempo: livros antigos e páginas encadernadas em couro em estantes de madeira escura. Era a vela mais popular da Byredo e, segundo Ben Gorham, virou Eau de Parfum por causa dos pedidos insistentes do público.",
+          "fonte_historia": "https://www.byredo.com/eu_en/bibliotheque-eau-de-parfum-50ml",
+          "piramide": {
+            "topo": [
+              "ameixa",
+              "canela"
+            ],
+            "coracao": [
+              "couro",
+              "violeta"
+            ],
+            "fundo": [
+              "bétula",
+              "patchouli",
+              "baunilha"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://www.byredo.com/eu_en/bibliotheque-eau-de-parfum-50ml",
+          "foto_recortada": "/fotos/byredo/bibliotheque.webp",
+          "fonte_foto": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/0/100219_1_full_no.jpg",
+          "a_revisar": []
+        },
+        {
+          "nome": "Black Saffron",
+          "slug": "black-saffron",
+          "campeao": false,
+          "historia": "Na Índia, o açafrão é associado ao fogo e considerado a cor mais auspiciosa, usada por monges e sábios hindus como símbolo de desapego. Essa cor, cheiro e sabor fizeram parte da criação indiana do fundador da Byredo, e o perfume nasce dessa ideia de união e inclusão.",
+          "fonte_historia": "https://www.byredo.com/eu_en/black-saffron-eau-de-parfum-50ml",
+          "piramide": {
+            "topo": [
+              "zimbro",
+              "pomelo",
+              "açafrão"
+            ],
+            "coracao": [
+              "violeta",
+              "rosa",
+              "couro"
+            ],
+            "fundo": [
+              "madeiras claras",
+              "framboesa",
+              "vetiver"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://www.byredo.com/eu_en/black-saffron-eau-de-parfum-50ml",
+          "foto_recortada": "/fotos/byredo/black-saffron.webp",
+          "fonte_foto": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/0/10000040_1_full_no.jpg",
+          "a_revisar": [
+            "\"Black Violet\", \"Cristal Rose\" e \"Accord Cuir\" simplificados como \"violeta\", \"rosa\" e \"couro\"; \"Blonde Woods\" como \"madeiras claras\"."
+          ]
+        },
+        {
+          "nome": "Super Cedar",
+          "slug": "super-cedar",
+          "campeao": false,
+          "historia": "Super Cedar é um perfume moderno, reduzido ao essencial. As notas amadeiradas do cedro trazem energia, calor e verticalidade, e lembram lascas de lápis apontado, com uma nostalgia dos tempos de escola.",
+          "fonte_historia": "https://www.byredo.com/eu_en/super-cedar-eau-de-parfum-50ml",
+          "piramide": {
+            "topo": [
+              "pétalas de rosa"
+            ],
+            "coracao": [
+              "cedro"
+            ],
+            "fundo": [
+              "vetiver",
+              "almíscar"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://www.byredo.com/eu_en/super-cedar-eau-de-parfum-50ml",
+          "foto_recortada": "/fotos/byredo/super-cedar.webp",
+          "fonte_foto": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/0/100134_1_full_no.jpg",
+          "a_revisar": []
+        },
+        {
+          "nome": "La Tulipe",
+          "slug": "la-tulipe",
+          "campeao": false,
+          "historia": "La Tulipe celebra o momento em que as tulipas florescem e anunciam a chegada da primavera, enchendo os jardins de cores fortes e formas limpas depois do inverno. A marca lembra que, embora não sejam as primeiras flores associadas a perfume, várias tulipas têm um cheiro doce.",
+          "fonte_historia": "https://www.byredo.com/eu_en/la-tulipe-eau-de-parfum-50ml",
+          "piramide": {
+            "topo": [
+              "cíclame",
+              "frésia",
+              "ruibarbo"
+            ],
+            "coracao": [
+              "tulipa"
+            ],
+            "fundo": [
+              "madeiras claras",
+              "vetiver"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://www.byredo.com/eu_en/la-tulipe-eau-de-parfum-50ml",
+          "foto_recortada": "/fotos/byredo/la-tulipe.webp",
+          "fonte_foto": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/y/byr_ecom_26_fragrance_edp_50ml_front_13544_la_tulipe_1.jpg",
+          "a_revisar": []
+        },
+        {
+          "nome": "Mixed Emotions",
+          "slug": "mixed-emotions",
+          "campeao": false,
+          "historia": "Mixed Emotions reflete a natureza turbulenta dos nossos tempos e a complexidade das emoções coletivas. O conforto do mate e a doçura ácida do cassis contrastam com o chá preto, a folha de violeta traz um toque de ruptura, e uma base discreta de madeiras dá firmeza ao conjunto, numa tensão agridoce.",
+          "fonte_historia": "https://www.byredo.com/eu_en/mixed-emotion-eau-de-parfum-50-ml",
+          "piramide": {
+            "topo": [
+              "cassis",
+              "mate"
+            ],
+            "coracao": [
+              "folha de violeta",
+              "chá preto"
+            ],
+            "fundo": [
+              "bétula",
+              "papiro"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://www.byredo.com/eu_en/mixed-emotion-eau-de-parfum-50-ml",
+          "foto_recortada": "/fotos/byredo/mixed-emotions.webp",
+          "fonte_foto": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/0/100269_1_full_no.jpg",
+          "a_revisar": []
+        }
+      ],
+      "frasco": "/models/byredo_rose.glb",
+      "cor_nevoa": "#f0e2bd"
+    },
+    {
+      "marca": "Creed",
+      "slug": "creed",
+      "site_oficial": "https://www.creedboutique.com",
+      "historia_marca": "A Creed nasceu em 1760, na Conduit Street, em Londres, fundada por James Henry Creed como uma casa de alfaiataria que atendia a realeza e a aristocracia britânicas. Ao longo de mais de 250 anos e sete gerações, a marca levou o rigor e a precisão da alfaiataria inglesa para a alta perfumaria francesa. Seus perfumes seguem a chamada 'arte do Millésime': matérias-primas naturais raras são pesadas à mão e maturadas nas instalações da casa perto do Château de Fontainebleau, na França.",
+      "fonte_historia_marca": "https://creedboutique.com/pages/about-us",
+      "perfumes": [
+        {
+          "nome": "Aventus Cologne",
+          "slug": "aventus-cologne",
+          "campeao": true,
+          "historia": "Releitura mais leve e fresca da assinatura Aventus, pensada para transmitir uma confiança descontraída. Abre com bergamota cítrica, ganha energia aromática com o gengibre no coração e assenta num fundo limpo de almíscar, com rastro leve mas marcante.",
+          "fonte_historia": "https://creedboutique.com/products/aventus-cologne",
+          "piramide": {
+            "topo": [
+              "bergamota",
+              "tangerina",
+              "acorde marinho salgado"
+            ],
+            "coracao": [
+              "gengibre",
+              "acorde de abacaxi",
+              "pimenta-rosa"
+            ],
+            "fundo": [
+              "acorde de almíscar",
+              "patchouli",
+              "bétula"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://creedboutique.com/products/aventus-cologne",
+          "foto_recortada": "/fotos/creed/aventus-cologne.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0271/3298/5441/files/Aventus_Cologne_100ml_Mobile_1_90e98ed6-228f-4d34-8ce3-a62573884d26.jpg",
+          "a_revisar": [
+            "foto oficial com fundo cinza-claro (não é branco puro nem transparente)"
+          ]
+        },
+        {
+          "nome": "Aventus",
+          "slug": "aventus",
+          "campeao": false,
+          "historia": "É o perfume mais emblemático da casa, apresentado como uma expressão ousada de confiança que atravessa o tempo. A abertura une bergamota e o famoso acorde de abacaxi; depois, a bétula defumada e com toque de couro dá estrutura e profundidade ao conjunto.",
+          "fonte_historia": "https://creedboutique.com/products/aventus",
+          "piramide": {
+            "topo": [
+              "bergamota",
+              "limão-siciliano",
+              "acorde de folha de cassis"
+            ],
+            "coracao": [
+              "acorde de abacaxi",
+              "pimenta-rosa",
+              "acorde de jasmim"
+            ],
+            "fundo": [
+              "bétula",
+              "patchouli",
+              "acorde de almíscar"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://creedboutique.com/products/aventus",
+          "foto_recortada": "/fotos/creed/aventus.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0271/3298/5441/files/Aventus_100ml_Mobile_1_0e7694fb-2806-484a-83ca-197c61011d63.jpg",
+          "a_revisar": [
+            "foto oficial com fundo cinza-claro (não é branco puro nem transparente)"
+          ]
+        },
+        {
+          "nome": "Aventus for Her",
+          "slug": "aventus-for-her",
+          "campeao": false,
+          "historia": "Versão feminina da linha Aventus, descrita pela marca como radiante e cheia de individualidade. Começa luminosa com limão-siciliano, revela uma rosa búlgara no coração e termina num fundo amadeirado de patchouli que fica na pele.",
+          "fonte_historia": "https://creedboutique.com/products/aventus-for-her",
+          "piramide": {
+            "topo": [
+              "limão-siciliano",
+              "bergamota",
+              "acorde de maçã verde"
+            ],
+            "coracao": [
+              "rosa búlgara",
+              "pimenta-rosa",
+              "acorde de abacaxi"
+            ],
+            "fundo": [
+              "patchouli",
+              "bétula",
+              "acorde de almíscar"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://creedboutique.com/products/aventus-for-her",
+          "foto_recortada": "/fotos/creed/aventus-for-her.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0271/3298/5441/files/Aventus_For_Her_75ml_Mobile_1_c31833de-2281-4dfc-ad07-5f228f524e95.jpg",
+          "a_revisar": [
+            "foto oficial com fundo cinza-claro (não é branco puro nem transparente)"
+          ]
+        },
+        {
+          "nome": "Silver Mountain Water",
+          "slug": "silver-mountain-water",
+          "campeao": false,
+          "historia": "Inspirado nos Alpes suíços, é um clássico limpo e contemporâneo feito para quem gosta de minimalismo. A saída de bergamota e cassis lembra uma lufada de ar da montanha, seguida de chá e um acorde ozônico, com sândalo e almíscar no fundo.",
+          "fonte_historia": "https://creedboutique.com/products/silver-mountain-water",
+          "piramide": {
+            "topo": [
+              "bergamota",
+              "cassis",
+              "gálbano",
+              "laranja"
+            ],
+            "coracao": [
+              "chá",
+              "acorde ozônico"
+            ],
+            "fundo": [
+              "almíscar",
+              "sândalo"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://creedboutique.com/products/silver-mountain-water",
+          "foto_recortada": "/fotos/creed/silver-mountain-water.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0271/3298/5441/files/Silver_Mountain_Water_100ml_Mobile_1_c7bc2a96-089e-4ab9-b177-d495d800351f.jpg",
+          "a_revisar": [
+            "foto oficial com fundo cinza-claro (não é branco puro nem transparente)"
+          ]
+        },
+        {
+          "nome": "Green Irish Tweed",
+          "slug": "green-irish-tweed",
+          "campeao": false,
+          "historia": "Um fougère que remete à herança de alfaiataria da Creed, comparado pela marca a um terno bem cortado. Evoca paisagens verdes: abre com limão, bergamota e hortelã-pimenta, passa por gerânio e lavanda e fecha com musgo de carvalho e madeiras.",
+          "fonte_historia": "https://creedboutique.com/products/green-irish-tweed",
+          "piramide": {
+            "topo": [
+              "hortelã-pimenta",
+              "verbena",
+              "limão",
+              "bergamota",
+              "gálbano"
+            ],
+            "coracao": [
+              "gerânio",
+              "lavanda",
+              "violeta"
+            ],
+            "fundo": [
+              "sândalo",
+              "cedro",
+              "ambroxan",
+              "musgo de carvalho"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://creedboutique.com/products/green-irish-tweed",
+          "foto_recortada": "/fotos/creed/green-irish-tweed.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0271/3298/5441/files/Green_Irish_Tweed_100ml_Mobile_1_4f5c7edc-a867-40d3-9d76-c2911288b0bb.jpg",
+          "a_revisar": [
+            "foto oficial com fundo cinza-claro (não é branco puro nem transparente)"
+          ]
+        },
+        {
+          "nome": "Millésime Impérial",
+          "slug": "millesime-imperial",
+          "campeao": false,
+          "historia": "Perfume fresco e luminoso, vestido num frasco dourado que a marca trata como símbolo máximo de luxo. Bergamota, cassis e folhas de violeta dão lugar a um acorde marinho e à íris no coração, sobre um fundo quente de cedro, sândalo e almíscar.",
+          "fonte_historia": "https://creedboutique.com/products/millesime-imperial",
+          "piramide": {
+            "topo": [
+              "bergamota",
+              "cassis",
+              "folha de violeta"
+            ],
+            "coracao": [
+              "íris",
+              "acorde marinho salgado"
+            ],
+            "fundo": [
+              "cedro",
+              "almíscar",
+              "sândalo"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://creedboutique.com/products/millesime-imperial",
+          "foto_recortada": "/fotos/creed/millesime-imperial.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0271/3298/5441/files/Millesime_Imperial_100ml_Mobile_1_4c847f31-e0f0-42ae-a9b4-5184c35e4706.jpg",
+          "a_revisar": [
+            "foto oficial com fundo cinza-claro (não é branco puro nem transparente)"
+          ]
+        },
+        {
+          "nome": "Viking",
+          "slug": "viking",
+          "campeao": false,
+          "historia": "Criado para celebrar um espírito destemido e intenso, segundo a própria Creed. Abre com cítricos de bergamota e limão temperados pela pimenta-rosa e se apoia num fundo de sândalo e vetiver que transmite força.",
+          "fonte_historia": "https://creedboutique.com/products/viking",
+          "piramide": {
+            "topo": [
+              "bergamota",
+              "limão",
+              "laranja",
+              "hortelã-pimenta",
+              "pimenta-rosa",
+              "absinto"
+            ],
+            "coracao": [
+              "pimenta-da-jamaica",
+              "cravo",
+              "jasmim",
+              "lavanda",
+              "manteiga de íris",
+              "rosa búlgara"
+            ],
+            "fundo": [
+              "cedro",
+              "fava tonka",
+              "vetiver",
+              "almíscar branco"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://creedboutique.com/products/viking",
+          "foto_recortada": "/fotos/creed/viking.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0271/3298/5441/files/Viking_100ml_Mobile_1.jpg",
+          "a_revisar": [
+            "foto oficial com fundo cinza-claro (não é branco puro nem transparente)"
+          ]
+        },
+        {
+          "nome": "Original Santal",
+          "slug": "original-santal",
+          "campeao": false,
+          "historia": "Inspirado na opulência da Índia, com seus aromas e paisagens, é um perfume especiado e sensual. Gengibre e coentro evoluem para um coração de sândalo e terminam num fundo cremoso de fava-tonka e musgo de carvalho.",
+          "fonte_historia": "https://creedboutique.com/products/original-santal",
+          "piramide": {
+            "topo": [
+              "gengibre",
+              "bagas de zimbro",
+              "bergamota",
+              "alecrim",
+              "coentro",
+              "tangerina"
+            ],
+            "coracao": [
+              "lavanda",
+              "gerânio",
+              "flor de laranjeira",
+              "sândalo"
+            ],
+            "fundo": [
+              "musgo de carvalho",
+              "almíscar",
+              "fava tonka",
+              "cedro"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://creedboutique.com/products/original-santal",
+          "foto_recortada": "/fotos/creed/original-santal.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0271/3298/5441/files/Original_Santal_100ml_Mobile_1_1_c1ef8448-faba-45ce-ac1a-7e1b8a36c3d1.jpg",
+          "a_revisar": [
+            "foto oficial com fundo cinza-claro (não é branco puro nem transparente)"
+          ]
+        },
+        {
+          "nome": "Virgin Island Water",
+          "slug": "virgin-island-water",
+          "campeao": false,
+          "historia": "Pensado como um 'paraíso no frasco', captura o clima ensolarado do Caribe. Limão-taiti e bergamota lembram um drinque de verão, o coco cremoso envolve flores brancas e o fundo de fava-tonka e almíscar branco deixa uma sensação tranquila.",
+          "fonte_historia": "https://creedboutique.com/products/virgin-island-water",
+          "piramide": {
+            "topo": [
+              "limão-taiti",
+              "bergamota",
+              "frutas tropicais"
+            ],
+            "coracao": [
+              "leite de coco",
+              "jasmim",
+              "flores brancas"
+            ],
+            "fundo": [
+              "fava tonka",
+              "almíscar branco",
+              "patchouli"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://creedboutique.com/products/virgin-island-water",
+          "foto_recortada": "/fotos/creed/virgin-island-water.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0271/3298/5441/files/Virgin_Island_Water_100ml_Mobile_1_1.jpg",
+          "a_revisar": [
+            "foto oficial com fundo cinza-claro (não é branco puro nem transparente)"
+          ]
+        },
+        {
+          "nome": "Himalaya",
+          "slug": "himalaya",
+          "campeao": false,
+          "historia": "Um fougère de espírito aventureiro, inspirado nas paisagens acidentadas das montanhas do Himalaia. Cítricos abrem a fragrância, uma inusitada nota de pólvora com zimbro e pimenta dá ousadia ao coração e madeiras quentes fecham o conjunto.",
+          "fonte_historia": "https://creedboutique.com/products/himalaya",
+          "piramide": {
+            "topo": [
+              "limão",
+              "tangerina",
+              "bergamota"
+            ],
+            "coracao": [
+              "pólvora",
+              "bagas de zimbro",
+              "noz-moscada",
+              "pimenta",
+              "lavanda",
+              "jasmim"
+            ],
+            "fundo": [
+              "sândalo",
+              "vetiver",
+              "cedro"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://creedboutique.com/products/himalaya",
+          "foto_recortada": "/fotos/creed/himalaya.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0271/3298/5441/files/Himalaya_100ml_Mobile_1_1.jpg",
+          "a_revisar": [
+            "foto oficial com fundo cinza-claro (não é branco puro nem transparente)"
+          ]
+        }
+      ],
+      "frasco": "/models/creed_aventuscologne.glb",
+      "cor_nevoa": "#d5dcd8"
+    },
+    {
+      "marca": "Initio Parfums Privés",
+      "slug": "initio",
+      "site_oficial": "https://www.initioparfums.com",
+      "historia_marca": "A Initio Parfums Privés é uma casa de perfumaria francesa que se apresenta como pioneira dos 'perfumes funcionais' desde 2015. A proposta da marca é que uma fragrância não serve só para perfumar, mas também para mexer com as emoções e o bem-estar de quem a usa. Todos os seus perfumes são unissex e fabricados na França, organizados em coleções como Black Gold Project, The Carnal Blends, Hedonist e The Absolutes. Dez anos após a fundação, a marca firmou parceria com a dsm-firmenich para desenvolver acordes exclusivos e medir cientificamente a resposta emocional às suas criações.",
+      "fonte_historia_marca": "https://initioparfums.com/pages/power-of-science | https://initioparfums.com/pages/sound-of-scent",
+      "perfumes": [
+        {
+          "nome": "Oud for Greatness",
+          "slug": "oud-for-greatness",
+          "campeao": true,
+          "historia": "Peça da coleção Black Gold Project, trata o oud de forma majestosa e crua, suavizado por patchouli e almíscar. A lavanda traz frescor enquanto noz-moscada e açafrão aquecem a composição; a marca o apresenta como um convite a sonhar alto e buscar a grandeza.",
+          "fonte_historia": "https://initioparfums.com/products/oud-for-greatness",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "oud",
+              "lavanda",
+              "açafrão",
+              "patchouli",
+              "almíscar",
+              "noz-moscada"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Site oficial: https://initioparfums.com/products/oud-for-greatness (lista 'Main Notes', sem pirâmide)",
+          "foto_recortada": "/fotos/initio/oud-for-greatness.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/OUDFORGREATNESS_MasterProductPackshot_22edba13-5137-48ea-b47b-49f8bb94f161.png",
+          "a_revisar": [
+            "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+            "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
+          ]
+        },
+        {
+          "nome": "Side Effect",
+          "slug": "side-effect",
+          "campeao": false,
+          "historia": "Da coleção The Carnal Blends, é descrito como um perfume noturno de sedução magnética. Combina tabaco, baunilha, rum e canela, realçados por Hedione, revelando lados amadeirados, de couro e animálicos da fava de baunilha.",
+          "fonte_historia": "https://initioparfums.com/products/side-effect",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "canela",
+              "rum",
+              "tabaco",
+              "açafrão",
+              "sândalo",
+              "hedione"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Site oficial: https://initioparfums.com/products/side-effect (lista 'Main Notes', sem pirâmide)",
+          "foto_recortada": "/fotos/initio/side-effect.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/SIDEEFFECT_MasterProductPackshot_edaaf8fd-d04c-4345-8b48-a5c92aed0ae8.png",
+          "a_revisar": [
+            "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+            "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
+          ]
+        },
+        {
+          "nome": "Musk Therapy",
+          "slug": "musk-therapy",
+          "campeao": false,
+          "historia": "Integrante da coleção Hedonist, propõe uma espécie de 'terapia olfativa' voltada ao relaxamento e ao bem-estar. Sândalo branco cremoso se une a almíscares branco e rosa, com magnólia branca e um toque vibrante de cassis.",
+          "fonte_historia": "https://initioparfums.com/products/musk-therapy",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "bergamota",
+              "tangerina",
+              "magnólia branca",
+              "cassis",
+              "sândalo branco",
+              "almíscar branco",
+              "almíscar rosa"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Site oficial: https://initioparfums.com/products/musk-therapy (lista 'Main Notes', sem pirâmide)",
+          "foto_recortada": "/fotos/initio/musk-therapy.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/MUSKTHERAPY_MasterProductPackshot_8466ab71-7c78-4c41-804a-186817f5fec2.png",
+          "a_revisar": [
+            "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+            "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
+          ]
+        },
+        {
+          "nome": "Rehab",
+          "slug": "rehab",
+          "campeao": false,
+          "historia": "Também da coleção Hedonist, é apresentado como um refúgio sensorial para 'reiniciar' o corpo. Bergamota e pimenta-preta brilham sobre lavanda calmante e um toque especiado, apoiados em sândalo cremoso e almíscar aveludado.",
+          "fonte_historia": "https://initioparfums.com/products/rehab",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "bergamota",
+              "lavanda",
+              "cedro",
+              "patchouli",
+              "sândalo",
+              "hedione",
+              "almíscar"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Site oficial: https://initioparfums.com/products/rehab (lista 'Main Notes', sem pirâmide)",
+          "foto_recortada": "/fotos/initio/rehab.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/REHAB_MasterProductPackshot_9f388441-9b6b-46c4-b64a-0f619342d822.png",
+          "a_revisar": [
+            "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+            "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
+          ]
+        },
+        {
+          "nome": "Paragon",
+          "slug": "paragon",
+          "campeao": false,
+          "historia": "Da coleção Hedonist, gira em torno do palo santo e da sálvia-branca, plantas tidas como protetoras e purificadoras em rituais ligados a xamãs incas, segundo a marca. Bergamota e lavanda acalmam, enquanto a pimenta-preta dá energia à composição.",
+          "fonte_historia": "https://initioparfums.com/products/paragon",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "bergamota",
+              "sálvia-branca",
+              "lavanda",
+              "palo santo",
+              "pimenta-preta",
+              "sândalo",
+              "oud"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Site oficial: https://initioparfums.com/products/paragon (lista 'Main Notes', sem pirâmide)",
+          "foto_recortada": "/fotos/initio/paragon.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/PARAGON_MasterProductPackshot_81cd70d3-6a9a-4271-9faa-80edad20e071.png",
+          "a_revisar": [
+            "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+            "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
+          ]
+        },
+        {
+          "nome": "Atomic Rose",
+          "slug": "atomic-rose",
+          "campeao": false,
+          "historia": "Da coleção The Carnal Blends, é uma rosa intensa e 'despida', mal vestida de jasmim e fava de baunilha. A marca descreve uma sedução floral que começa tímida e cresce até dominar o rastro, como uma declaração de amor explosiva.",
+          "fonte_historia": "https://initioparfums.com/products/atomic-rose",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "bergamota",
+              "rosa turca",
+              "rosa búlgara",
+              "jasmim",
+              "baunilha",
+              "hedione"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Site oficial: https://initioparfums.com/products/atomic-rose (lista 'Main Notes', sem pirâmide)",
+          "foto_recortada": "/fotos/initio/atomic-rose.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/ATOMICROSE_MasterProductPackshot_0_f241bb2c-4f20-4aa8-a372-34e0959ccfbc.png",
+          "a_revisar": [
+            "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+            "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
+          ]
+        },
+        {
+          "nome": "Absolute Aphrodisiac",
+          "slug": "absolute-aphrodisiac",
+          "campeao": false,
+          "historia": "Da coleção The Absolutes, nasce da ideia de que cada pessoa tem um instinto primordial a ser despertado. Baunilha, almíscar e castóreo formam o núcleo afrodisíaco, enquanto flores brancas e âmbar aquecem a composição.",
+          "fonte_historia": "https://initioparfums.com/products/absolute-aphrodisiac",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "flores brancas",
+              "âmbar",
+              "baunilha",
+              "almíscar",
+              "castóreo"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Site oficial: https://initioparfums.com/products/absolute-aphrodisiac (lista 'Main Notes', sem pirâmide)",
+          "foto_recortada": "/fotos/initio/absolute-aphrodisiac.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/ABSOLUTEAPHRODISIAC_MasterProductPackshot_0_d249252b-f9f9-4c18-aee2-2368739bc42a.png",
+          "a_revisar": [
+            "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+            "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
+          ]
+        },
+        {
+          "nome": "Blessed Baraka",
+          "slug": "blessed-baraka",
+          "campeao": false,
+          "historia": "Também da coleção The Absolutes, é inspirado na ideia de 'baraka', bênção e conexão com o divino. Une a pureza das flores brancas, a base de sândalo e a aura mística do almíscar para criar uma sensação de proteção.",
+          "fonte_historia": "https://initioparfums.com/products/blessed-baraka",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "flores brancas",
+              "âmbar",
+              "sândalo",
+              "baunilha",
+              "almíscar"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Site oficial: https://initioparfums.com/products/blessed-baraka (lista 'Main Notes', sem pirâmide)",
+          "foto_recortada": "/fotos/initio/blessed-baraka.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/BLESSEDBARAKA_MasterProductPackshot_BlessedBaraka_36174be3-b6a9-4151-b6a2-f71df965b9cb.png",
+          "a_revisar": [
+            "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+            "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
+          ]
+        },
+        {
+          "nome": "Narcotic Delight",
+          "slug": "narcotic-delight",
+          "campeao": false,
+          "historia": "Da coleção The Carnal Blends, é uma provocação gourmand e sensual. A fava de baunilha é eletrizada por pimenta-rosa, banhada em conhaque e envolta em fumaça de charuto, com um toque suculento de cereja.",
+          "fonte_historia": "https://initioparfums.com/products/narcotic-delight",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "cereja",
+              "conhaque",
+              "baunilha",
+              "pimenta-preta",
+              "pimenta-rosa",
+              "tabaco",
+              "hedione"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Site oficial: https://initioparfums.com/products/narcotic-delight (lista 'Main Notes', sem pirâmide)",
+          "foto_recortada": "/fotos/initio/narcotic-delight.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/NARCOTICDELIGHT_MasterProductPackshot_dd8c5e71-6725-4868-a26c-4b8225df9607.png",
+          "a_revisar": [
+            "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+            "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
+          ]
+        },
+        {
+          "nome": "High Frequency",
+          "slug": "high-frequency",
+          "campeao": false,
+          "historia": "Da coleção The Carnal Blends, une magnólia e amêndoa com Hedione numa composição que a marca compara a uma onda sonora de amor. O efeito começa suave e vai 'subindo de volume' na pele, num clima de sedução.",
+          "fonte_historia": "https://initioparfums.com/products/high-frequency",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "magnólia",
+              "jasmim",
+              "baunilha",
+              "amêndoa",
+              "sândalo",
+              "heliotrópio",
+              "hedione"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Site oficial: https://initioparfums.com/products/high-frequency (lista 'Main Notes', sem pirâmide)",
+          "foto_recortada": "/fotos/initio/high-frequency.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/HIGHFREQUENCY_MasterProductPackshot_c479e0f8-93e8-4b8c-8772-a2765b764803.png",
+          "a_revisar": [
+            "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+            "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
+          ]
+        }
+      ],
+      "frasco": "/models/initio_oudforgreatness.glb",
+      "cor_nevoa": "#d9b56a"
+    },
+    {
+      "marca": "Maison Crivelli",
+      "slug": "crivelli",
+      "site_oficial": "https://maisoncrivelli.com",
+      "historia_marca": "A Maison Crivelli é uma casa de perfumes parisiense fundada por Thibaud Crivelli, que nasceu em Paris e, a partir de 2006, viveu mais de dez anos em países da Ásia, onde conheceu de perto plantações de matérias-primas da perfumaria. Cada criação parte de uma lembrança de descoberta inesperada e intensa de um ingrediente, como provar maracujá numa floresta de oud ou tomar chá de hibisco num mercado de pedras preciosas. Os perfumistas convidados recebem um painel multissensorial com imagens, palavras e sons, e cada projeto é desenvolvido sem pressa, podendo levar de alguns meses até dois anos. A marca resume sua assinatura como 'a arte do inesperado', apostando em contrastes entre ingredientes.",
+      "fonte_historia_marca": "https://maisoncrivelli.com/en-gb/pages/le-fondateur | https://maisoncrivelli.com/en-gb/pages/philosophie",
+      "perfumes": [
+        {
+          "nome": "Oud Maracujá",
+          "slug": "oud-maracuja",
+          "campeao": true,
+          "historia": "Extrait de parfum criado com o perfumista Jordi Fernandez, nasce da lembrança de provar maracujá no meio de uma floresta de oud. O contraste entre o frescor suculento da fruta e o calor tropical do oud, com rosa turca e açafrão no coração, é inédito segundo a marca; foi eleito Melhor Perfume de Nicho de 2024 pelos leitores da Fragrantica.",
+          "fonte_historia": "https://maisoncrivelli.com/en-gb/products/oud-maracuja",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "acorde de maracujá",
+              "açafrão",
+              "rosa turca",
+              "acorde de oud",
+              "benjoim",
+              "cisto",
+              "acorde de couro",
+              "patchouli",
+              "baunilha",
+              "akigalawood"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/oud-maracuja (lista 'Key raw materials', sem pirâmide)",
+          "foto_recortada": "/fotos/crivelli/oud-maracuja.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/OM_FACE.png",
+          "a_revisar": [
+            "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
+          ]
+        },
+        {
+          "nome": "Hibiscus Mahajád",
+          "slug": "hibiscus-mahajad",
+          "campeao": false,
+          "historia": "Extrait de parfum assinado por Quentin Bisch, recria a memória de tomar chá de hibisco num mercado de pedras preciosas. O duo vibrante de hibisco e rosa contrasta com fava de baunilha, couro e almíscar; o nome junta 'maha' (nobre, em sânscrito) e a pedra jade.",
+          "fonte_historia": "https://maisoncrivelli.com/en-gb/products/hibiscus-mahajad",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "rosa damascena",
+              "baunilha",
+              "couro",
+              "hortelã",
+              "cassis",
+              "semente de ambreta",
+              "canela"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/hibiscus-mahajad (lista 'Key raw materials', sem pirâmide)",
+          "foto_recortada": "/fotos/crivelli/hibiscus-mahajad.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/HM_FACE.png",
+          "a_revisar": [
+            "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
+          ]
+        },
+        {
+          "nome": "Iris Malikhân",
+          "slug": "iris-malikhan",
+          "campeao": false,
+          "historia": "Eau de parfum feito com Marc Zini, inspirado na descoberta de campos de íris floridos à beira de um deserto, ao pôr do sol. A íris verde e atalcada contrasta com baunilha e couro; o nome une 'malik' (rei, em árabe) e 'khân'.",
+          "fonte_historia": "https://maisoncrivelli.com/en-gb/products/iris-malikhan",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "cipreste",
+              "lentisco",
+              "gálbano",
+              "manteiga de íris",
+              "mimosa",
+              "baunilha",
+              "acorde de couro",
+              "âmbar",
+              "almíscar"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/iris-malikhan (lista 'Key raw materials', sem pirâmide)",
+          "foto_recortada": "/fotos/crivelli/iris-malikhan.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/IM_FACE.png",
+          "a_revisar": [
+            "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
+          ]
+        },
+        {
+          "nome": "Papyrus Moléculaire",
+          "slug": "papyrus-moleculaire",
+          "campeao": false,
+          "historia": "Eau de parfum criado com Leslie Girard, nasce do encontro com mulheres tatuadas que fumavam cigarrilhas enquanto teciam folhas de papiro. O papiro, leitoso, amadeirado e atalcado, contrasta com um tabaco profundo; 'moléculaire' remete à faceta atalcada.",
+          "fonte_historia": "https://maisoncrivelli.com/en-gb/products/papyrus-moleculaire",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "coentro",
+              "papiro",
+              "sândalo",
+              "pimenta-preta",
+              "fava tonka",
+              "tabaco",
+              "acorde de couro"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/papyrus-moleculaire (lista 'Key raw materials', sem pirâmide)",
+          "foto_recortada": "/fotos/crivelli/papyrus-moleculaire.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/PM_FACE.png",
+          "a_revisar": [
+            "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
+          ]
+        },
+        {
+          "nome": "Santal Volcanique",
+          "slug": "santal-volcanique",
+          "campeao": false,
+          "historia": "Eau de parfum feito com Richard Ibanez, evoca o cheiro de sândalo queimado nas encostas de um vulcão em erupção. O sândalo potente ganha brilho com um café especiado, e o nome faz referência ao vulcão que inspirou a criação.",
+          "fonte_historia": "https://maisoncrivelli.com/en-gb/products/santal-volcanique",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "gengibre",
+              "cardamomo",
+              "limão-taiti",
+              "sândalo",
+              "cedro",
+              "ylang-ylang",
+              "café",
+              "almíscar"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/santal-volcanique (lista 'Key raw materials', sem pirâmide)",
+          "foto_recortada": "/fotos/crivelli/santal-volcanique.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/SV_FACE.png",
+          "a_revisar": [
+            "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
+          ]
+        },
+        {
+          "nome": "Citrus Batikanga",
+          "slug": "citrus-batikanga",
+          "campeao": false,
+          "historia": "Eau de parfum assinado por Bertrand Duchaufour, leva ao caos de um mercado tropical sob tecidos coloridos, onde se bebe suco de cítricos com um toque de pimenta. A bergamota especiada contrasta com vetiver e mirra; o nome junta 'batik' (técnica de tingimento de Java) e 'kanga' (tecidos coloridos).",
+          "fonte_historia": "https://maisoncrivelli.com/en-gb/products/citrus-batikanga",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "bergamota",
+              "laranja amarga",
+              "pimenta-chili",
+              "vetiver",
+              "cedro",
+              "mirra"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/citrus-batikanga (lista 'Key raw materials', sem pirâmide)",
+          "foto_recortada": "/fotos/crivelli/citrus-batikanga.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/CB_FACE.png",
+          "a_revisar": [
+            "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
+          ]
+        },
+        {
+          "nome": "Rose Saltifolia",
+          "slug": "rose-saltifolia",
+          "campeao": false,
+          "historia": "Eau de parfum criado com Stéphanie Bakouche, inspirado num passeio à beira-mar entre campos de rosas balançados pelo vento. A rosa centifolia, cristalina, encontra uma alga marinha salgada; o nome mistura 'salt' (sal) e 'centifolia'.",
+          "fonte_historia": "https://maisoncrivelli.com/en-gb/products/rose-saltifolia",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "laranja sanguínea",
+              "pimenta-rosa",
+              "rosa centifolia",
+              "alga marinha",
+              "cashmeran"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/rose-saltifolia (lista 'Key raw materials', sem pirâmide)",
+          "foto_recortada": "/fotos/crivelli/rose-saltifolia.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/RS_FACE.png",
+          "a_revisar": [
+            "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
+          ]
+        },
+        {
+          "nome": "Tubéreuse Astrale",
+          "slug": "tubereuse-astrale",
+          "campeao": false,
+          "historia": "Extrait de parfum de Quentin Bisch, apontado pela marca como a criação mais pessoal de Thibaud Crivelli. Evoca uma noite de verão com tuberosas perfumando o ar sob a Via Láctea e estrelas cadentes, contrastando a tuberosa atalcada com a maciez de um couro tipo camurça.",
+          "fonte_historia": "https://maisoncrivelli.com/en-gb/products/tubereuse-astrale",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "canela",
+              "tuberosa",
+              "osmanthus",
+              "semente de cenoura",
+              "cisto",
+              "acorde de couro",
+              "almíscar"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/tubereuse-astrale (lista 'Key raw materials', sem pirâmide)",
+          "foto_recortada": "/fotos/crivelli/tubereuse-astrale.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/TA_FACE.png",
+          "a_revisar": [
+            "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
+          ]
+        },
+        {
+          "nome": "Oud Cadenza",
+          "slug": "oud-cadenza",
+          "campeao": false,
+          "historia": "Extrait de parfum que transporta para uma festa noturna num palmeiral distante, com percussão, tochas acesas e gente dançando. Combina a energia do açúcar de cana tostado, a maciez de tâmaras cristalizadas e a força do oud; 'cadenza' lembra o ritmo musical dessa celebração.",
+          "fonte_historia": "https://maisoncrivelli.com/en-gb/products/oud-cadenza",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "cardamomo",
+              "canela",
+              "açafrão",
+              "acorde de oud",
+              "davana",
+              "manteiga de cacau",
+              "baunilha",
+              "patchouli",
+              "fava tonka tostada",
+              "mirra"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/oud-cadenza (lista 'Key raw materials', sem pirâmide)",
+          "foto_recortada": "/fotos/crivelli/oud-cadenza.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/OC_FACE.png",
+          "a_revisar": [
+            "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
+            "perfumista não confirmado: a página não traz 'in collaboration with'; 'Jordi Fernandez' aparece só como etiqueta (tag) do produto"
+          ]
+        },
+        {
+          "nome": "Patchouli Magnetik",
+          "slug": "patchouli-magnetik",
+          "campeao": false,
+          "historia": "Extrait de parfum de Quentin Bisch, inspirado num passeio de moto por plantações de patchouli durante uma tempestade tropical. O patchouli escuro e amadeirado é 'eletrizado' por um duo leitoso e luminoso de sândalo e gardênia; 'magnetik' remete a essa faceta elétrica.",
+          "fonte_historia": "https://maisoncrivelli.com/en-gb/products/patchouli-magnetik",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "acorde de gardênia",
+              "acorde de pêssego branco",
+              "patchouli",
+              "sândalo",
+              "baunilha",
+              "benjoim",
+              "acorde de couro"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/patchouli-magnetik (lista 'Key raw materials', sem pirâmide)",
+          "foto_recortada": "/fotos/crivelli/patchouli-magnetik.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/PK_FACE.png",
+          "a_revisar": [
+            "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
+          ]
+        }
+      ],
+      "frasco": "/models/crivelli_oudmaracuja.glb",
+      "cor_nevoa": "#8fa8f0"
+    },
+    {
+      "marca": "Maison Francis Kurkdjian",
+      "slug": "mfk",
+      "site_oficial": "https://www.franciskurkdjian.com",
+      "historia_marca": "A Maison Francis Kurkdjian surgiu em Paris em 2009, do encontro entre o perfumista Francis Kurkdjian e o empresário Marc Chaya, que tinha sido sócio da consultoria Ernst & Young. Antes de abrir a própria casa, Kurkdjian já era conhecido por ter criado o Le Male, de Jean Paul Gaultier. Em 2017 o grupo LVMH comprou a participação majoritária da marca, e os dois fundadores continuaram no comando, Chaya como presidente e Kurkdjian como diretor criativo.",
+      "fonte_historia_marca": "https://www.lvmh.com/en/our-maisons/perfumes-cosmetics/maison-francis-kurkdjian | https://www.lvmh.com/en/publications/maison-francis-kurkdjian-rejoint-le-groupe-lvmh | https://in.fashionnetwork.com/news/Podcast-marc-chaya-on-the-perfumery-since-its-merger-with-lvmh,1473579.html",
+      "perfumes": [
+        {
+          "nome": "Baccarat Rouge 540",
+          "slug": "baccarat-rouge-540",
+          "campeao": true,
+          "historia": "Francis Kurkdjian criou o perfume para os 250 anos da cristaleria francesa Baccarat, inspirado no momento em que o cristal fundido com ouro, a 540 °C, ganha um vermelho intenso. É um floral ambarado luminoso e aéreo, que lembra açúcar caramelizado, e virou uma das assinaturas mais reconhecíveis da casa.",
+          "fonte_historia": "https://mecca.com/en-nz/maison-francis-kurkdjian/baccarat-rouge-540-eau-de-parfum-V-023388",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "jasmim",
+              "açafrão",
+              "hedione",
+              "cedro",
+              "etil maltol",
+              "ambroxan"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Loja (Mecca): https://mecca.com/en-nz/maison-francis-kurkdjian/baccarat-rouge-540-eau-de-parfum-V-023388 | a revisar",
+          "foto_recortada": "/fotos/mfk/baccarat-rouge-540.webp",
+          "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-023388-I-023388-M1-MaisonFrancisKurkdjian-BaccaratRouge540EDP-Rj9UZFsLQY0vLcXAMksQ.jpg",
+          "a_revisar": [
+            "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
+            "Site oficial (franciskurkdjian.com) bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca. Conferir no site oficial.",
+            "Na busca, a Harrods aparece com pirâmide topo jasmim + açafrão / coração cedro / fundo acorde de âmbar-gris, mas não consegui abrir a página para confirmar."
+          ]
+        },
+        {
+          "nome": "Baccarat Rouge 540 Extrait",
+          "slug": "baccarat-rouge-540-extrait",
+          "campeao": false,
+          "historia": "Versão mais profunda e intensa do Baccarat Rouge 540, também inspirada na alquimia da fabricação do cristal Baccarat. Gira em torno do jasmim grandiflorum, em contraste com almíscar ambarado, madeiras cremosas e açafrão, e vem num frasco vermelho cor de rubi.",
+          "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/baccarat-rouge-extrait-de-parfum-70ml-I-030120/",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "cashmeran",
+              "ambroxan",
+              "jasmim",
+              "açafrão",
+              "almíscar",
+              "cedro",
+              "amêndoa"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/baccarat-rouge-extrait-de-parfum-70ml-I-030120/ | a revisar",
+          "foto_recortada": "/fotos/mfk/baccarat-rouge-540-extrait.webp",
+          "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-030120-I-030120-M1-MaisonFrancisKurkdjian-BaccaratRouge540Extrait-94y1qkJTIKjnExF06ofbg.jpg",
+          "a_revisar": [
+            "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
+            "Nome oficial completo: 'Baccarat Rouge 540 Extrait de parfum'.",
+            "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
+          ]
+        },
+        {
+          "nome": "Gentle Fluidity Gold",
+          "slug": "gentle-fluidity-gold",
+          "campeao": false,
+          "historia": "Forma um par com a versão Silver: os dois usam os mesmos ingredientes em dosagens diferentes, o que dá a cada um uma personalidade própria. O Gold é o lado quente, luminoso e floral, quase gourmand, em que se destacam a baunilha cremosa e o âmbar amadeirado.",
+          "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/gentle-fluidity-gold-eau-de-parfum-70ml-I-065127/",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "baunilha",
+              "âmbar",
+              "almíscar",
+              "zimbro",
+              "noz-moscada",
+              "coentro"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/gentle-fluidity-gold-eau-de-parfum-70ml-I-065127/ | a revisar",
+          "foto_recortada": "/fotos/mfk/gentle-fluidity-gold.webp",
+          "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-065127-I-065127-M1-MaisonFrancisKurkdjian-GentleFluidityEDP-5prQRHgASHyK228vM7qow.jpg",
+          "a_revisar": [
+            "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
+            "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
+          ]
+        },
+        {
+          "nome": "Gentle Fluidity Silver",
+          "slug": "gentle-fluidity-silver",
+          "campeao": false,
+          "historia": "É a metade mais fresca do par Gentle Fluidity, feita com os mesmos ingredientes da versão Gold em proporções diferentes. Viva, aromática e fresca, coloca em primeiro plano o tempero da noz-moscada e o brilho do zimbro.",
+          "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/gentle-fluidity-silver-eau-de-parfum-70ml-I-035673/",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "baunilha",
+              "âmbar",
+              "almíscar",
+              "zimbro",
+              "noz-moscada",
+              "coentro"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/gentle-fluidity-silver-eau-de-parfum-70ml-I-035673/ | a revisar",
+          "foto_recortada": "/fotos/mfk/gentle-fluidity-silver.webp",
+          "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-035673-I-035673-M1-MaisonFrancisKurkdjian-GentleFluiditySilver-rcd1WA2ETO6jNrgPIcCUbA.jpg",
+          "a_revisar": [
+            "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
+            "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
+          ]
+        },
+        {
+          "nome": "Grand Soir",
+          "slug": "grand-soir",
+          "campeao": false,
+          "historia": "Pensado como um perfume da noite que evoca Paris, a Cidade Luz, é quente, radiante e romântico. Funciona como o par noturno do Petit Matin, a criação da casa voltada para o dia.",
+          "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/grand-soir-eau-de-parfum-70ml-I-057494/",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "ládano",
+              "fava tonka",
+              "baunilha",
+              "âmbar",
+              "benjoim"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/grand-soir-eau-de-parfum-70ml-I-057494/ | a revisar",
+          "foto_recortada": "/fotos/mfk/grand-soir.webp",
+          "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-057494-I-057494-M1-MaisonFrancisKurkdjian-GrandSoirEDP-2MRKPlOTuyG3JoeNnbATw.jpg",
+          "a_revisar": [
+            "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
+            "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
+          ]
+        },
+        {
+          "nome": "Oud Satin Mood",
+          "slug": "oud-satin-mood",
+          "campeao": false,
+          "historia": "Uma interpretação livre da madeira de oud, matéria-prima rara e preciosa, pensada para ser usada sobre a pele como um tecido acetinado. Um acorde de violeta conduz ao oud, que se mistura à rosa damascena, e tudo pousa numa base rica de baunilha e âmbar.",
+          "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/oud-satin-mood-eau-de-parfum-70ml-I-027555/",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "violeta",
+              "oud",
+              "rosa damascena",
+              "baunilha",
+              "âmbar",
+              "benjoim"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/oud-satin-mood-eau-de-parfum-70ml-I-027555/ | a revisar",
+          "foto_recortada": "/fotos/mfk/oud-satin-mood.webp",
+          "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-027555-I-027555-M1-MaisonFrancisKurkdjian-OudSatinMoodEDP-OJo3cUyNSOvcGvlIhAYSA.jpg",
+          "a_revisar": [
+            "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'. A loja lista 'acorde de baunilha e âmbar' como uma nota só; aqui ficou separado em baunilha e âmbar.",
+            "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
+          ]
+        },
+        {
+          "nome": "Oud Silk Mood",
+          "slug": "oud-silk-mood",
+          "campeao": false,
+          "historia": "A descrição o compara a uma seda crua multicolorida: é um oud leve e arejado. A madeira de oud se junta ao absoluto de rosa e à bergamota num floral amadeirado de rastro fresco, que equilibra influências do Oriente e do Ocidente.",
+          "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/oud-silk-mood-eau-de-parfum-V-851244",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "oud",
+              "bergamota",
+              "camomila",
+              "rosa",
+              "hedione",
+              "guaiaco",
+              "papiro"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/oud-silk-mood-eau-de-parfum-V-851244 | a revisar",
+          "foto_recortada": "/fotos/mfk/oud-silk-mood.webp",
+          "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-031098-I-031098-M1-MaisonFrancisKurkdjian-OudSilkMoodEDP-WcqQ7rArQ4qoPFmXcrFGcg.jpg",
+          "a_revisar": [
+            "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
+            "As notas divergem entre lojas (pela busca, Harrods e Cult Beauty citam também açafrão e patchouli, com pirâmides diferentes entre si).",
+            "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
+          ]
+        },
+        {
+          "nome": "Amyris Homme",
+          "slug": "amyris-homme",
+          "campeao": false,
+          "historia": "Versão masculina do par construído em torno da amyris e da essência de íris. Fresco e amadeirado, combina tangerina e alecrim aromáticos, aquecidos por um absoluto de fava tonka.",
+          "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/amyris-homme-eau-de-toilette-70ml-I-058084/",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "alecrim",
+              "tangerina",
+              "coco",
+              "café",
+              "íris",
+              "chocolate",
+              "fava tonka",
+              "oud"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/amyris-homme-eau-de-toilette-70ml-I-058084/ | a revisar",
+          "foto_recortada": "/fotos/mfk/amyris-homme.webp",
+          "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-058084-I-058084-M1-MaisonFrancisKurkdjian-AmyrisHommeEDT-Toi8julTS4KXKddVuklcqg.jpg",
+          "a_revisar": [
+            "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
+            "A lista da Mecca para o Eau de Toilette inclui coco, café, chocolate e oud, que destoam da descrição (talvez sejam de outra versão, como o Extrait). Conferir antes de publicar.",
+            "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
+          ]
+        },
+        {
+          "nome": "Aqua Universalis",
+          "slug": "aqua-universalis",
+          "campeao": false,
+          "historia": "Traduz a ideia de pureza e frescor elegante e foi pensado para usos variados: na pele, por homens e mulheres, e também em roupas, roupa de cama e ambientes. Delicado e revigorante, é descrito como o equivalente perfumado de uma camisa branca impecável.",
+          "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/aqua-universalis-eau-de-toilette-200ml-I-057491/",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "lírio-do-vale",
+              "bergamota",
+              "limão",
+              "laranja",
+              "almíscar",
+              "flor de laranjeira"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/aqua-universalis-eau-de-toilette-200ml-I-057491/ | a revisar",
+          "foto_recortada": "/fotos/mfk/aqua-universalis.webp",
+          "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-057491-I-057491-M1-MaisonFrancisKurkdijan-AquaUniversalis200ml-WLvXO24lfk29af2WOLL25Q.jpg",
+          "a_revisar": [
+            "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
+            "A foto é do frasco de 200 ml (mais alto e estreito que os de 70 ml dos outros).",
+            "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
+          ]
+        },
+        {
+          "nome": "Masculin Pluriel",
+          "slug": "masculin-pluriel",
+          "campeao": false,
+          "historia": "Perfume masculino macio e sensual, que quer escapar das modas passageiras. Parte do acorde fougère, clássico da perfumaria masculina, numa leitura atemporal: absoluto de lavanda e um couro suave, apoiados por cedro, patchouli e vetiver.",
+          "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/masculin-pluriel-eau-de-toilette-I-061094/",
+          "piramide": {
+            "topo": [],
+            "coracao": [
+              "patchouli",
+              "vetiver",
+              "couro",
+              "cedro",
+              "lavanda",
+              "toranja"
+            ],
+            "fundo": []
+          },
+          "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/masculin-pluriel-eau-de-toilette-I-061094/ | a revisar",
+          "foto_recortada": "/fotos/mfk/masculin-pluriel.webp",
+          "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-061094-I-061094-M1-MaisonFrancisKurkdjian-MasculinPluriel-RyoBLDQzTan3mLV3TCzRw.jpg",
+          "a_revisar": [
+            "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
+            "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
+          ]
+        }
+      ],
+      "frasco": "/models/mfk_baccaratrouge540.glb",
+      "cor_nevoa": "#f2c27a"
+    },
+    {
+      "marca": "Nishane",
+      "slug": "nishane",
+      "site_oficial": "https://nishane.com",
+      "historia_marca": "A Nishane nasceu em Istambul em 2012, fundada por Mert Güzel e Murat Katran, e se apresenta como a primeira casa de perfumaria de nicho da cidade. O nome é uma palavra turca que quer dizer marca, sinal ou símbolo. A casa trata o perfume como uma forma de arte para contar histórias, misturando as tradições de Istambul com seu lado moderno e cosmopolita. Suas coleções bebem de referências como os versos do poeta Rumi e o teatro de sombras turco de Karagöz e Hacivat.",
+      "fonte_historia_marca": "https://nishane.com/about/ | fundadores e ano: https://www.harrods.com/en-gb/designers/nishane",
+      "perfumes": [
+        {
+          "nome": "Hacivat",
+          "slug": "hacivat",
+          "campeao": true,
+          "historia": "Homenagem a Hacivat, personagem clássico do teatro de sombras turco, lembrado pela elegância e pela esperteza. A toranja traduz a vivacidade do personagem e o abacaxi, seu temperamento ensolarado, enquanto madeiras claras e modernas completam o retrato com uma energia contemporânea.",
+          "fonte_historia": "https://nishane.com/product/hacivat/",
+          "piramide": {
+            "topo": [
+              "bergamota",
+              "toranja",
+              "abacaxi"
+            ],
+            "coracao": [
+              "cedro",
+              "jasmim",
+              "patchouli"
+            ],
+            "fundo": [
+              "clearwood",
+              "dry timberwood",
+              "musgo de carvalho"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://nishane.com/product/hacivat/",
+          "foto_recortada": "/fotos/nishane/hacivat.webp",
+          "fonte_foto": "https://nishane.com/wp-content/uploads/2022/09/a-50ml-19-HACIVAT.jpg",
+          "a_revisar": []
+        },
+        {
+          "nome": "Ani",
+          "slug": "ani",
+          "campeao": false,
+          "historia": "Leva o nome da antiga cidade de Ani, cujas ruínas são Patrimônio Mundial da UNESCO, e tira dos tons dourados e avermelhados do lugar a sua inspiração. É a primeira criação da coleção No Boundaries, que celebra a herança cultural compartilhada para além das fronteiras, em especial entre turcos e armênios. O resultado é um âmbar quente e romântico.",
+          "fonte_historia": "https://nishane.com/product/ani/",
+          "piramide": {
+            "topo": [
+              "bergamota",
+              "gengibre azul",
+              "notas verdes",
+              "pimenta-rosa"
+            ],
+            "coracao": [
+              "botão de cassis",
+              "cardamomo",
+              "rosa turca"
+            ],
+            "fundo": [
+              "âmbar-cinzento",
+              "benjoim",
+              "cedro",
+              "almíscar",
+              "sândalo",
+              "baunilha"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://nishane.com/product/ani/",
+          "foto_recortada": "/fotos/nishane/ani.webp",
+          "fonte_foto": "https://nishane.com/wp-content/uploads/2022/09/a-50ml-24-ANI.jpg",
+          "a_revisar": [
+            "A própria página oficial é inconsistente: a seção 'Olfactive Notes' (usada aqui) traz almíscar e baunilha no fundo, mas a aba 'Description' cita patchouli no lugar deles."
+          ]
+        },
+        {
+          "nome": "Hundred Silent Ways",
+          "slug": "hundred-silent-ways",
+          "campeao": false,
+          "historia": "Faz parte da coleção Rumi e tira o nome de um verso do poeta sobre falar com alguém de cem maneiras silenciosas. É um floral cremoso e gourmand, com gardênia, tuberosa e íris envoltas em baunilha e sândalo, em que o pêssego suculento e o vetiver esfumaçado criam contraste, como uma declaração de amor sem palavras.",
+          "fonte_historia": "https://nishane.com/product/hundred-silent-ways/",
+          "piramide": {
+            "topo": [
+              "tangerina",
+              "pêssego",
+              "tuberosa"
+            ],
+            "coracao": [
+              "gardênia",
+              "jasmim",
+              "íris"
+            ],
+            "fundo": [
+              "sândalo",
+              "baunilha",
+              "vetiver"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://nishane.com/product/hundred-silent-ways/",
+          "foto_recortada": "/fotos/nishane/hundred-silent-ways.webp",
+          "fonte_foto": "https://nishane.com/wp-content/uploads/2022/09/a-50ml-18-HUNDRED-SILENT-WAYS.jpg",
+          "a_revisar": []
+        },
+        {
+          "nome": "Wūlóng Chá",
+          "slug": "wulong-cha",
+          "campeao": false,
+          "historia": "Inspirado nos terraços de chá cobertos de névoa de Yunnan, na China, evoca uma caminhada matinal pelas plantações. Cítricos luminosos abrem caminho para um coração de chá oolong macio e quase lácteo e para o figo mediterrâneo, num resultado fresco e elegante.",
+          "fonte_historia": "https://nishane.com/product/wulong-cha/",
+          "piramide": {
+            "topo": [
+              "bergamota",
+              "litsea cubeba",
+              "tangerina"
+            ],
+            "coracao": [
+              "noz-moscada",
+              "chá oolong"
+            ],
+            "fundo": [
+              "figo",
+              "almíscar branco"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://nishane.com/product/wulong-cha/",
+          "foto_recortada": "/fotos/nishane/wulong-cha.webp",
+          "fonte_foto": "https://nishane.com/wp-content/uploads/2022/09/a-50ml-01-WULONG-CHA-1.jpg",
+          "a_revisar": [
+            "Nome oficial no site é 'Wūlóng Chá' (com acentos); a lista pedia 'Wulong Cha'. Slug mantido sem acentos."
+          ]
+        },
+        {
+          "nome": "Fan Your Flames",
+          "slug": "fan-your-flames",
+          "campeao": false,
+          "historia": "Da coleção Rumi, leva o nome de um verso do poeta que convida a buscar quem alimenta a nossa chama. A inspiração é uma noite festiva entre amigos num terraço, com narguilé, rum e coco no ar, evocando uma vida satisfeita e a esperança de dias ainda melhores.",
+          "fonte_historia": "https://nishane.com/product/fan-your-flames/",
+          "piramide": {
+            "topo": [
+              "coco",
+              "rum"
+            ],
+            "coracao": [
+              "tabaco",
+              "fava tonka"
+            ],
+            "fundo": [
+              "cedro",
+              "musgo de carvalho"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://nishane.com/product/fan-your-flames/",
+          "foto_recortada": "/fotos/nishane/fan-your-flames.webp",
+          "fonte_foto": "https://nishane.com/wp-content/uploads/2022/09/a-50ml-17-FAN-YOUR-FLAMES.jpg",
+          "a_revisar": []
+        },
+        {
+          "nome": "Ani X",
+          "slug": "ani-x",
+          "campeao": false,
+          "historia": "Releitura do Ani original criada para comemorar os 10 anos da Nishane, dentro da Coleção X. Mais fresco e mineral que a versão de origem, ganha uma faceta aquática de melão e mel, um toque mineral de cashmeran e âmbar-gris, além de lavanda e sálvia que o deixam mais frio e masculino.",
+          "fonte_historia": "https://nishane.com/product/ani-x/",
+          "piramide": {
+            "topo": [
+              "bergamota",
+              "gengibre azul",
+              "melão"
+            ],
+            "coracao": [
+              "botão de cassis",
+              "lavanda",
+              "rosa turca"
+            ],
+            "fundo": [
+              "âmbar-cinzento",
+              "madeira de cashmere",
+              "baunilha"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://nishane.com/product/ani-x/",
+          "foto_recortada": "/fotos/nishane/ani-x.webp",
+          "fonte_foto": "https://nishane.com/wp-content/uploads/2023/04/ANI-X-Collection-Packshot.jpg",
+          "a_revisar": [
+            "A própria página oficial é inconsistente: a seção 'Olfactive Notes' (usada aqui) difere da aba 'Description', que lista notas a mais (ex.: cardamomo, sálvia, patchouli, sândalo)."
+          ]
+        },
+        {
+          "nome": "Nefs",
+          "slug": "nefs",
+          "campeao": false,
+          "historia": "Oriental opulento da coleção Prestige, inspirado no Bósforo, ponto de encontro entre as tradições de perfumaria da Europa e da Ásia. Une oud e cedro a doces típicos de Istambul feitos com leite, manteiga e açúcar, suavizados por figo, mel e baunilha, com rosa, osmanthus e especiarias quentes no acabamento.",
+          "fonte_historia": "https://nishane.com/product/nefs/",
+          "piramide": {
+            "topo": [
+              "mel",
+              "açafrão",
+              "violeta"
+            ],
+            "coracao": [
+              "jasmim",
+              "osmanthus",
+              "rosa"
+            ],
+            "fundo": [
+              "âmbar",
+              "oud",
+              "uísque"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://nishane.com/product/nefs/",
+          "foto_recortada": "/fotos/nishane/nefs.webp",
+          "fonte_foto": "https://nishane.com/wp-content/uploads/2022/09/a-50ml-16-NEFS.jpg",
+          "a_revisar": [
+            "A própria página oficial é inconsistente: a seção 'Olfactive Notes' (usada aqui) difere da aba 'Description', que cita outras notas (ex.: sálvia, figo, gerânio, noz-moscada, gurjum)."
+          ]
+        },
+        {
+          "nome": "Tero",
+          "slug": "tero",
+          "campeao": false,
+          "historia": "O nome significa 'Terra' em esperanto, e o perfume abre a coleção Time Capsule pensando a terra ao mesmo tempo como solo mineral e como o planeta que sustenta a vida. Um acorde de caramelo salgado com manteiga, sem açúcar, encontra uma base terrosa e mineral, com canela, vetiver haitiano, carvalho e pimentas preta e de Sichuan.",
+          "fonte_historia": "https://nishane.com/product/tero/",
+          "piramide": {
+            "topo": [
+              "pimenta-preta",
+              "caramelo salgado",
+              "pimenta de sichuan"
+            ],
+            "coracao": [
+              "canela",
+              "patchouli"
+            ],
+            "fundo": [
+              "âmbar",
+              "carvalho",
+              "vetiver"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://nishane.com/product/tero/",
+          "foto_recortada": "/fotos/nishane/tero.webp",
+          "fonte_foto": "https://nishane.com/wp-content/uploads/2022/08/Nisahane_Tro_50ml.jpg",
+          "a_revisar": []
+        },
+        {
+          "nome": "Ege / Αιγαίο",
+          "slug": "ege",
+          "campeao": false,
+          "historia": "Inspirado no ritual compartilhado do rakı turco e do ouzo grego, o perfume da coleção No Boundaries homenageia o Mar Egeu, que moldou a Grécia Antiga e liga a Europa à Ásia. Hortelã e manjericão atravessam a composição, o cardamomo perfuma uma nota de café e a folha de violeta lembra o azul profundo do mar, num aquático com clima de férias de verão.",
+          "fonte_historia": "https://nishane.com/product/ege/",
+          "piramide": {
+            "topo": [
+              "anis-estrelado",
+              "folha de violeta",
+              "yuzu"
+            ],
+            "coracao": [
+              "manjericão",
+              "cardamomo",
+              "hortelã"
+            ],
+            "fundo": [
+              "olíbano",
+              "alcaçuz"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://nishane.com/product/ege/",
+          "foto_recortada": "/fotos/nishane/ege.webp",
+          "fonte_foto": "https://nishane.com/wp-content/uploads/2022/09/a-50ml-41-EGE.jpg",
+          "a_revisar": [
+            "Nome oficial no site é 'Ege / Αιγαίο' (turco / grego); a lista pedia só 'Ege'."
+          ]
+        },
+        {
+          "nome": "Sultan Vetiver",
+          "slug": "sultan-vetiver",
+          "campeao": false,
+          "historia": "Extrait construído em torno do vetiver: abre com neroli reforçado por três vetiveres de origens diferentes, de Java, do Haiti e de Bourbon. Fava tonka e âmbar suavizam a aspereza da raiz, num perfil terroso e amadeirado com um toque amargo de absinto.",
+          "fonte_historia": "https://www.niche-beauty.com/en-gb/products/nishane-sultan-vetiver/673-003 | https://www.luckyscent.com/products/sultan-vetiver-by-nishane",
+          "piramide": {
+            "topo": [
+              "vetiver de java",
+              "absinto",
+              "pimenta-rosa",
+              "bergamota"
+            ],
+            "coracao": [
+              "vetiver bourbon",
+              "vetiver do haiti",
+              "neroli",
+              "fava tonka"
+            ],
+            "fundo": [
+              "amberwood",
+              "couro",
+              "vetiver do brasil"
+            ]
+          },
+          "fonte_notas": "Loja (Niche Beauty): https://www.niche-beauty.com/en-gb/products/nishane-sultan-vetiver/673-003 | a revisar",
+          "foto_recortada": "/fotos/nishane/sultan-vetiver.webp",
+          "fonte_foto": "https://media.niche-beauty.com/images/generated/det/39/33/nishane-sultan-vetiver.jpg",
+          "a_revisar": [
+            "Não achei página do Sultan Vetiver no site oficial (nishane.com/product/sultan-vetiver/ cai na listagem geral; talvez tenha saído do catálogo do site). História e notas vieram de lojas (Niche Beauty e Luckyscent); conferir com Fragrantica, que bloqueou acesso automatizado.",
+            "Na pirâmide da loja, 'Schinus Mole' foi traduzido como pimenta-rosa.",
+            "Foto de loja (Niche Beauty), não do site oficial, e pequena (500 px de altura)."
+          ]
+        }
+      ],
+      "frasco": "/models/nishane_hacivat.glb",
+      "cor_nevoa": "#f1e6cf"
+    },
+    {
+      "marca": "Parfums de Marly",
+      "slug": "pdm",
+      "site_oficial": "https://parfums-de-marly.com",
+      "historia_marca": "A Parfums de Marly foi fundada em Paris em 2009 por Julien Sprecher, um esteta apaixonado pelo século XVIII que buscou inspiração na era de ouro da perfumaria, o Iluminismo. O nome homenageia o Château de Marly, palácio privado reservado ao rei da França e ao seu círculo íntimo, onde ser convidado significava escapar da etiqueta rígida de Versalhes. Os cavalos em relevo nos frascos lembram as esculturas dos Cavalos de Marly, encomendadas por Luís XV ao escultor Guillaume Coustou em 1743. A casa diz criar perfumes para quebrar convenções e valorizar personalidades livres.",
+      "fonte_historia_marca": "https://parfums-de-marly.com/pages/vision | https://parfums-de-marly.com/pages/la-maison | ano de fundação: https://en.wikipedia.org/wiki/Parfums_de_Marly",
+      "perfumes": [
+        {
+          "nome": "Delina",
+          "slug": "delina",
+          "campeao": true,
+          "historia": "Homenagem às damas da corte, com seus vestidos deslizando pelos canteiros de flores, construída em torno de uma rosa damascena luminosa e alegre. Abre com lichia suculenta e doce e termina num rastro macio de almíscar e cashmeran, num perfil viciante e sensual.",
+          "fonte_historia": "https://parfums-de-marly.com/products/delina",
+          "piramide": {
+            "topo": [
+              "bergamota",
+              "lichia",
+              "ruibarbo"
+            ],
+            "coracao": [
+              "rosa damascena",
+              "noz-moscada"
+            ],
+            "fundo": [
+              "cashmeran",
+              "almíscar",
+              "vetiver"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://parfums-de-marly.com/products/delina",
+          "foto_recortada": "/fotos/pdm/delina.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0525/0239/7079/files/DELINA-PERFUME-75-PACK1-1X1_CENTERED_1_4a6d11a8-5b19-4ffb-950b-15dda6043b65.png?v=1759501486",
+          "a_revisar": []
+        },
+        {
+          "nome": "Layton",
+          "slug": "layton",
+          "campeao": false,
+          "historia": "Pensado como um aceno à elegância masculina, retrata um homem confiante, estiloso e charmoso, que aprecia os pequenos luxos da vida. Une o frescor da maçã à lavanda calmante, envoltos na profundidade terrosa do patchouli.",
+          "fonte_historia": "https://parfums-de-marly.com/products/layton",
+          "piramide": {
+            "topo": [
+              "maçã",
+              "bergamota",
+              "cardamomo"
+            ],
+            "coracao": [
+              "lavanda",
+              "violeta",
+              "gerânio"
+            ],
+            "fundo": [
+              "patchouli",
+              "baunilha",
+              "guaiaco",
+              "praliné"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://parfums-de-marly.com/products/layton",
+          "foto_recortada": "/fotos/pdm/layton.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0525/0239/7079/files/LAYTON-PERFUME-125-PACK1-1X1_CENTERED_3_ff589b84-1e01-491c-a2da-2b46bad5df52.png?v=1759501471",
+          "a_revisar": []
+        },
+        {
+          "nome": "Althaïr",
+          "slug": "althair",
+          "campeao": false,
+          "historia": "Explora uma baunilha majestosa e surpreendentemente fresca, que a casa descreve como elegante, generosa e carismática. A maciez da baunilha encontra a gulodice do praliné e o brilho da flor de laranjeira.",
+          "fonte_historia": "https://parfums-de-marly.com/products/althair",
+          "piramide": {
+            "topo": [
+              "bergamota",
+              "tangerina",
+              "elemi"
+            ],
+            "coracao": [
+              "flor de laranjeira",
+              "canela",
+              "cardamomo"
+            ],
+            "fundo": [
+              "baunilha bourbon",
+              "guaiaco",
+              "praliné"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://parfums-de-marly.com/products/althair",
+          "foto_recortada": "/fotos/pdm/althair.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0525/0239/7079/files/ALTHAIR-PERFUME-125-PACK1-1X1_CENTERED_1_bcd238cb-aba9-49a0-b846-7282708cf0ad.png?v=1759501405",
+          "a_revisar": []
+        },
+        {
+          "nome": "Herod",
+          "slug": "herod",
+          "campeao": false,
+          "historia": "Abre com a intensidade picante da canela, passa por um coração profundo de folhas de tabaco e assenta numa base quente de baunilha. A casa o define como prestigioso, gourmand e opulento.",
+          "fonte_historia": "https://parfums-de-marly.com/products/herod",
+          "piramide": {
+            "topo": [
+              "canela",
+              "pimenta"
+            ],
+            "coracao": [
+              "folha de tabaco",
+              "incenso",
+              "cisto",
+              "osmanthus"
+            ],
+            "fundo": [
+              "baunilha",
+              "almíscar",
+              "cedro"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://parfums-de-marly.com/products/herod",
+          "foto_recortada": "/fotos/pdm/herod.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0525/0239/7079/files/HEROD-PERFUME-125-PACK1-1X1_CENTERED_3e70cfc5-b970-4b93-b7dc-9142dd852943.png?v=1759501471",
+          "a_revisar": [
+            "O site oficial só traz uma descrição curta deste perfume (sem texto de inspiração); a história ficou mais enxuta."
+          ]
+        },
+        {
+          "nome": "Percival",
+          "slug": "percival",
+          "campeao": false,
+          "historia": "O fundador quis propor um novo tipo de frescor num perfume intenso e elegante, imaginado como o equivalente olfativo do azul-royal do frasco, a cor simbólica dos reis da França. Junta a vivacidade da bergamota à suavidade da lavanda e ao calor sensual da fava tonka.",
+          "fonte_historia": "https://parfums-de-marly.com/products/percival",
+          "piramide": {
+            "topo": [
+              "bergamota",
+              "tangerina",
+              "pimenta-rosa"
+            ],
+            "coracao": [
+              "lavanda",
+              "íris",
+              "cardamomo"
+            ],
+            "fundo": [
+              "bálsamo de abeto",
+              "fava tonka",
+              "ambroxan",
+              "almíscar branco"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://parfums-de-marly.com/products/percival",
+          "foto_recortada": "/fotos/pdm/percival.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0525/0239/7079/files/PERCIVAL-PERFUME-125-PACK1-1X1_CENTERED_1_5476f34c-058e-4eae-a180-3e4526067d70.png?v=1759501457",
+          "a_revisar": []
+        },
+        {
+          "nome": "Carlisle",
+          "slug": "carlisle",
+          "campeao": false,
+          "historia": "Abre com o frescor crocante da maçã misturado a nuances sedutoras de fava tonka, antes de assentar numa base quente e profunda de patchouli. A casa o descreve como explosivo, cativante e intenso.",
+          "fonte_historia": "https://parfums-de-marly.com/products/carlisle",
+          "piramide": {
+            "topo": [
+              "maçã verde",
+              "noz-moscada",
+              "açafrão"
+            ],
+            "coracao": [
+              "fava tonka",
+              "rosa",
+              "osmanthus",
+              "davana"
+            ],
+            "fundo": [
+              "baunilha",
+              "patchouli",
+              "opopânax"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://parfums-de-marly.com/products/carlisle",
+          "foto_recortada": "/fotos/pdm/carlisle.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0525/0239/7079/files/CARLISLE-PERFUME-125-PACK1-1X1-NO_SHADOW_CENTERED_836b2233-9be9-4901-92c2-acd58f853767.png?v=1759501490",
+          "a_revisar": [
+            "O site oficial só traz uma descrição curta deste perfume (sem texto de inspiração); a história ficou mais enxuta."
+          ]
+        },
+        {
+          "nome": "Haltane",
+          "slug": "haltane",
+          "campeao": false,
+          "historia": "Criado como um masculino excepcional para o cavalheiro de hoje, se inspira no estilo de vida elegante dos convidados do Château de Marly. Abre com bergamota e lavanda aromáticas, revela um coração gourmand de praliné e ganha profundidade com o oud, entre madeiras preciosas e couro macio.",
+          "fonte_historia": "https://parfums-de-marly.com/products/haltane",
+          "piramide": {
+            "topo": [
+              "bergamota",
+              "pimenta-rosa"
+            ],
+            "coracao": [
+              "açafrão",
+              "praliné",
+              "lavanda",
+              "sálvia-esclareia"
+            ],
+            "fundo": [
+              "oud",
+              "patchouli",
+              "vetiver",
+              "couro"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://parfums-de-marly.com/products/haltane",
+          "foto_recortada": "/fotos/pdm/haltane.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0525/0239/7079/files/HALTHANE-PERFUME-125-PACK1-1X1_CENTERED_1_de971446-66fe-402e-8f51-e87154a05382.png?v=1759501421",
+          "a_revisar": []
+        },
+        {
+          "nome": "Sedley",
+          "slug": "sedley",
+          "campeao": false,
+          "historia": "Junta o frescor da hortelã e dos cítricos à elegância aromática do lavandim, sobre uma base amadeirada de sândalo. A casa o define como fresco, vibrante e energizante.",
+          "fonte_historia": "https://parfums-de-marly.com/products/sedley",
+          "piramide": {
+            "topo": [
+              "bergamota",
+              "hortelã",
+              "laranja"
+            ],
+            "coracao": [
+              "gerânio",
+              "lavandim",
+              "pinho"
+            ],
+            "fundo": [
+              "sândalo",
+              "ambroxan",
+              "almíscar branco"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://parfums-de-marly.com/products/sedley",
+          "foto_recortada": "/fotos/pdm/sedley.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0525/0239/7079/files/SEDLEY-PERFUME-125-PACK1-1X1_CENTERED_fc558275-a756-43b7-a5ca-c1076cb6f98b.png?v=1759501456",
+          "a_revisar": [
+            "O site oficial só traz uma descrição curta deste perfume (sem texto de inspiração); a história ficou mais enxuta."
+          ]
+        },
+        {
+          "nome": "Greenley",
+          "slug": "greenley",
+          "campeao": false,
+          "historia": "Abre com maçã verde, revela um coração nobre de petitgrain e se desdobra numa base quente de Ambrox e madeiras ambaradas. A casa o descreve como fresco, animado e reconfortante.",
+          "fonte_historia": "https://parfums-de-marly.com/products/greenley",
+          "piramide": {
+            "topo": [
+              "bergamota",
+              "tangerina",
+              "maçã verde"
+            ],
+            "coracao": [
+              "petitgrain"
+            ],
+            "fundo": [
+              "ambroxan",
+              "amberwood",
+              "cedro"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://parfums-de-marly.com/products/greenley",
+          "foto_recortada": "/fotos/pdm/greenley.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0525/0239/7079/files/GREENLEY-PERFUME-125-PACK1-1X1_CENTERED_11a7cc98-7117-44dd-9963-d896c74970dd.png?v=1759501472",
+          "a_revisar": [
+            "O site oficial só traz uma descrição curta deste perfume (sem texto de inspiração); a história ficou mais enxuta."
+          ]
+        },
+        {
+          "nome": "Valaya",
+          "slug": "valaya",
+          "campeao": false,
+          "historia": "A ideia é a sensação de um véu de linho sobre a pele: um perfume sensual e elegante, delicado mas marcante, cheio de contrastes. Tangerina vibrante, flores brancas cremosas e Akigalawood repousam sobre uma base almiscarada.",
+          "fonte_historia": "https://parfums-de-marly.com/products/valaya",
+          "piramide": {
+            "topo": [
+              "bergamota",
+              "tangerina",
+              "pêssego branco"
+            ],
+            "coracao": [
+              "flor de laranjeira",
+              "flores brancas"
+            ],
+            "fundo": [
+              "almíscar branco",
+              "akigalawood",
+              "baunilha",
+              "vetiver"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://parfums-de-marly.com/products/valaya",
+          "foto_recortada": "/fotos/pdm/valaya.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0525/0239/7079/files/VALAYA-PERFUME-75-PACK1-1X1_CENTERED_1_9aa255c2-4dcf-4cab-bfa7-9e47af2760f0.png?v=1759501408",
+          "a_revisar": []
+        }
+      ],
+      "frasco": "/models/pdm_delina.glb",
+      "cor_nevoa": "#f6c6d4"
+    },
+    {
+      "marca": "Sospiro",
+      "slug": "sospiro",
+      "site_oficial": "https://sospirointernational.com",
+      "historia_marca": "Sospiro quer dizer \"suspiro\" em italiano, e a casa nasceu na Itália em 2011 com a proposta de compor perfumes como quem escreve música erudita: em movimentos que crescem e se resolvem, à maneira de uma ópera. Desde o início mirou tanto a Europa quanto o Golfo, usando o oud como mais um instrumento da orquestra, nunca como protagonista. Em 2022 a marca abriu um novo capítulo a partir de Dubai, com coleção renovada e criações novas. As marcas registradas seguem as mesmas: frascos de veludo com acabamento que lembra a asa de uma borboleta, símbolo de amor da casa, e nomes tirados do vocabulário musical.",
+      "fonte_historia_marca": "https://sospirointernational.com/pages/about-sospiro",
+      "perfumes": [
+        {
+          "nome": "Vibrato",
+          "slug": "vibrato",
+          "campeao": true,
+          "historia": "Assinado pelo veterano Christian Provenzano, Vibrato é o perfume que viralizou e levou a Sospiro a um público global. A casa o apresenta como um equilíbrio entre o frescor cítrico da abertura e um fundo quente, polido e atalcado, que deixa uma presença confortável e duradoura.",
+          "fonte_historia": "https://sospirointernational.com/products/vibrato | https://sospirointernational.com/pages/perfumers | https://sospirointernational.com/pages/about-sospiro",
+          "piramide": {
+            "topo": [
+              "toranja",
+              "bergamota",
+              "tangerina",
+              "gengibre",
+              "alecrim"
+            ],
+            "coracao": [
+              "magnólia",
+              "rosa damascena",
+              "madeira loura"
+            ],
+            "fundo": [
+              "vetiver",
+              "patchouli",
+              "sândalo",
+              "almíscar",
+              "âmbar",
+              "fava tonka"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://sospirointernational.com/products/vibrato",
+          "foto_recortada": "/fotos/sospiro/vibrato.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0627/8381/5913/files/11.webp?v=1771571217",
+          "a_revisar": [
+            "Foto oficial tem fundo cinza-claro (não branco puro) com sombra suave; pode precisar de recorte."
+          ]
+        },
+        {
+          "nome": "Accento Viola",
+          "slug": "accento-viola",
+          "campeao": false,
+          "historia": "Na loja oficial da Sospiro, o Accento aparece como Accento Viola, em frasco de veludo roxo. A casa o descreve como um feitiço de elegância e sedução que oscila entre alegria e profundidade, deixando um rastro luminoso e uma felicidade quase sem explicação.",
+          "fonte_historia": "https://sospirointernational.com/products/accento",
+          "piramide": {
+            "topo": [
+              "abacaxi",
+              "jacinto"
+            ],
+            "coracao": [
+              "jasmim",
+              "íris",
+              "pimenta-rosa"
+            ],
+            "fundo": [
+              "almíscar",
+              "âmbar",
+              "vetiver",
+              "patchouli",
+              "baunilha"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://sospirointernational.com/products/accento",
+          "foto_recortada": "/fotos/sospiro/accento-viola.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0627/8381/5913/files/2_12e20fdb-ebef-42f2-a1f8-c9e4d23471c8.webp?v=1771570904",
+          "a_revisar": [
+            "A lista pedia \"Accento\"; na loja oficial da Sospiro o nome é \"Accento Viola\" (endereço /products/accento), por isso usei o nome oficial.",
+            "A Xerjoff vende à parte um \"Accento\" (coleção Vibe) com a mesma pirâmide de notas; confirmar se o projeto quer as duas versões.",
+            "Foto oficial tem fundo cinza-claro (não branco puro) com sombra suave; pode precisar de recorte."
+          ]
+        },
+        {
+          "nome": "Dolce Melodia",
+          "slug": "dolce-melodia",
+          "campeao": false,
+          "historia": "Dolce Melodia é apresentado pela casa como uma melodia de doçura e sedução, íntima e luminosa. A ideia é a de um refrão querido que envolve a pele com calor e maciez e fica ecoando do primeiro ao último instante.",
+          "fonte_historia": "https://sospirointernational.com/products/dolce-melodia",
+          "piramide": {
+            "topo": [
+              "tangerina",
+              "laranja",
+              "açafrão"
+            ],
+            "coracao": [
+              "rosa",
+              "jasmim",
+              "gardênia",
+              "pera",
+              "cassis"
+            ],
+            "fundo": [
+              "sândalo",
+              "baunilha",
+              "almíscar branco"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://sospirointernational.com/products/dolce-melodia",
+          "foto_recortada": "/fotos/sospiro/dolce-melodia.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0627/8381/5913/files/21.webp?v=1771571756",
+          "a_revisar": [
+            "Foto oficial tem fundo cinza-claro (não branco puro) com sombra suave; pode precisar de recorte."
+          ]
+        },
+        {
+          "nome": "Opera",
+          "slug": "opera",
+          "campeao": false,
+          "historia": "Hoje vendido pela Xerjoff na coleção Vibe, Opera tem personalidade sofisticada e aristocrática. A marca o associa a uma noite de gala numa sala de concertos forrada de veludo vermelho, com plateia elegante esperando o espetáculo começar.",
+          "fonte_historia": "https://www.xerjoff.com/products/opera-eau-de-parfum",
+          "piramide": {
+            "topo": [
+              "frutas",
+              "rosa turca"
+            ],
+            "coracao": [
+              "couro",
+              "âmbar",
+              "noz-moscada",
+              "ylang-ylang"
+            ],
+            "fundo": [
+              "cedro",
+              "vetiver",
+              "almíscar",
+              "patchouli",
+              "baunilha"
+            ]
+          },
+          "fonte_notas": "Site oficial (Xerjoff): https://www.xerjoff.com/products/opera-eau-de-parfum",
+          "foto_recortada": "/fotos/sospiro/opera.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-opera-eau-de-parfum-50ml.png?v=1745413713",
+          "a_revisar": [
+            "Opera NÃO está na loja oficial da Sospiro; hoje é vendido no site oficial da Xerjoff (coleção Vibe). História, notas e foto vêm da Xerjoff, e a foto mostra o frasco Xerjoff, não o de veludo da Sospiro.",
+            "A Sospiro tem atualmente um perfume diferente chamado \"Opera Grande\" (de Christian Provenzano); confirmar qual dos dois o projeto quer.",
+            "Origem do Opera como criação Sospiro só aparece em fontes secundárias (lojas e Parfumo), não no site oficial."
+          ]
+        },
+        {
+          "nome": "Muse",
+          "slug": "muse",
+          "campeao": false,
+          "historia": "Muse é um floral frutado da coleção Vibe da Xerjoff, inspirado nas figuras que servem de inspiração a artistas. A marca o descreve como sensual e um pouco misterioso, deixando cada ingrediente ter seu momento de protagonista ao longo de uma evolução demorada.",
+          "fonte_historia": "https://www.xerjoff.com/products/muse-eau-de-parfum",
+          "piramide": {
+            "topo": [
+              "acorde de couro",
+              "ameixa",
+              "flores brancas"
+            ],
+            "coracao": [
+              "davana",
+              "jasmim",
+              "ládano"
+            ],
+            "fundo": [
+              "patchouli",
+              "âmbar",
+              "benjoim",
+              "framboesa"
+            ]
+          },
+          "fonte_notas": "Site oficial (Xerjoff): https://www.xerjoff.com/products/muse-eau-de-parfum",
+          "foto_recortada": "/fotos/sospiro/muse.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-muse-eau-de-parfum-50ml.png?v=1745851863",
+          "a_revisar": [
+            "Muse NÃO está na loja oficial da Sospiro; é um perfume da Xerjoff (coleção Vibe). Não encontrei fonte confiável dizendo que já foi da Sospiro — verificar se deve ficar nesta marca ou ir para a Xerjoff.",
+            "A foto mostra o frasco Xerjoff."
+          ]
+        },
+        {
+          "nome": "Erba Pura Magica",
+          "slug": "erba-pura-magica",
+          "campeao": false,
+          "historia": "Erba Pura Magica é a versão da Sospiro para a ideia de Erba Pura, em frasco de veludo turquesa. A casa o descreve como uma ária alegre e cheia de movimento, luminosa e macia, que deixa um rastro de encantamento sereno.",
+          "fonte_historia": "https://sospirointernational.com/products/erba-pura",
+          "piramide": {
+            "topo": [
+              "jasmim",
+              "bergamota",
+              "limão-siciliano",
+              "notas frutadas"
+            ],
+            "coracao": [
+              "notas balsâmicas",
+              "íris"
+            ],
+            "fundo": [
+              "âmbar",
+              "almíscar",
+              "caramelo",
+              "cedro"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://sospirointernational.com/products/erba-pura",
+          "foto_recortada": "/fotos/sospiro/erba-pura-magica.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0627/8381/5913/files/14.webp?v=1771570972",
+          "a_revisar": [
+            "É um perfume diferente do Erba Pura da Xerjoff (pirâmides distintas); a frase \"versão da Sospiro para a ideia de Erba Pura\" é dedução pelo nome, não está no site oficial.",
+            "Foto oficial tem fundo cinza-claro (não branco puro) com sombra suave; pode precisar de recorte."
+          ]
+        },
+        {
+          "nome": "Il Padrino",
+          "slug": "il-padrino",
+          "campeao": false,
+          "historia": "Il Padrino é descrito pela Sospiro como uma força silenciosa, feita de confiança e contenção, como um legado passado em voz baixa. É um perfume quente e envolvente, que transmite autoridade calma, proteção e uma serenidade masculina atemporal.",
+          "fonte_historia": "https://sospirointernational.com/products/il-padrino",
+          "piramide": {
+            "topo": [
+              "rum",
+              "amaretto",
+              "cassis",
+              "bergamota"
+            ],
+            "coracao": [
+              "flor de patchouli",
+              "âmbar",
+              "sândalo"
+            ],
+            "fundo": [
+              "ládano",
+              "baunilha",
+              "benjoim"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://sospirointernational.com/products/il-padrino",
+          "foto_recortada": "/fotos/sospiro/il-padrino.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0627/8381/5913/files/13.webp?v=1771571988",
+          "a_revisar": [
+            "Lojas citam lançamento em 2025 (Esxence) e perfumistas Nathalie Templer e Salah Al Zarooni, mas o site oficial não confirma; não usei esses dados.",
+            "Foto oficial tem fundo cinza-claro (não branco puro) com sombra suave; pode precisar de recorte."
+          ]
+        },
+        {
+          "nome": "Cadenza",
+          "slug": "cadenza",
+          "campeao": false,
+          "historia": "Segundo a loja que o vende, Cadenza é um floral amadeirado almiscarado criado por Christian Provenzano como homenagem ao virtuosismo musical. Abre fresco e elegante, passa por um coração verde e termina num fundo quente e sofisticado.",
+          "fonte_historia": "a revisar (loja: https://www.justmylook.com/products/sospiro-cadenza-eau-de-parfum-100ml)",
+          "piramide": {
+            "topo": [
+              "jasmim",
+              "bergamota"
+            ],
+            "coracao": [
+              "notas amadeiradas",
+              "notas verdes",
+              "lírio-do-vale"
+            ],
+            "fundo": [
+              "sândalo",
+              "almíscar",
+              "âmbar",
+              "vetiver",
+              "patchouli"
+            ]
+          },
+          "fonte_notas": "a revisar (loja: https://www.justmylook.com/products/sospiro-cadenza-eau-de-parfum-100ml)",
+          "foto_recortada": "/fotos/sospiro/cadenza.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0844/3861/4342/files/SOSP0009_d855b35e-dd25-418c-ad22-294f0e6daf06.png?v=1786629449",
+          "a_revisar": [
+            "Cadenza não está mais na loja oficial da Sospiro (busca e /products/cadenza retornam nada); história, notas e foto vêm da loja Just My Look, não de fonte oficial.",
+            "Fragrantica e Parfumo bloquearam o acesso automatizado (403); notas não conferidas lá. A pirâmide da loja bate com a de outras lojas vistas na busca.",
+            "Foto de loja, fundo branco; a ponta da tampa encosta na borda superior."
+          ]
+        },
+        {
+          "nome": "Bel Canto",
+          "slug": "bel-canto",
+          "campeao": false,
+          "historia": "O nome vem de um estilo de canto italiano do século XVIII, e a Sospiro usa Bel Canto como exemplo do seu método: primeiro a ideia, depois a estrutura que a interpreta. É um atalcado moderno que abre luminoso e termina macio, como uma nota sustentada no fim de uma ária.",
+          "fonte_historia": "https://sospirointernational.com/pages/art-of-sospiro | https://sospirointernational.com/products/bel-canto",
+          "piramide": {
+            "topo": [
+              "jasmim",
+              "cítricos"
+            ],
+            "coracao": [
+              "notas atalcadas",
+              "violeta",
+              "notas verdes"
+            ],
+            "fundo": [
+              "âmbar",
+              "notas amadeiradas",
+              "almíscar",
+              "sândalo",
+              "vetiver",
+              "baunilha",
+              "notas terrosas",
+              "patchouli"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://sospirointernational.com/products/bel-canto",
+          "foto_recortada": "/fotos/sospiro/bel-canto.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0627/8381/5913/files/19.webp?v=1771571525",
+          "a_revisar": [
+            "Foto oficial tem fundo cinza-claro (não branco puro) com sombra suave; pode precisar de recorte."
+          ]
+        },
+        {
+          "nome": "Wardasina",
+          "slug": "wardasina",
+          "campeao": false,
+          "historia": "Wardasina significa \"pequena rosa\" em árabe, e a rosa búlgara atalcada é o centro do perfume. Hoje na coleção Vibe da Xerjoff, ele transmite uma confiança culta e discreta, que impressiona sem fazer esforço.",
+          "fonte_historia": "https://www.xerjoff.com/products/wardasina-eau-de-parfum",
+          "piramide": {
+            "topo": [
+              "notas herbais"
+            ],
+            "coracao": [
+              "rosa búlgara",
+              "cedro",
+              "patchouli",
+              "açafrão"
+            ],
+            "fundo": [
+              "tabaco",
+              "almíscar",
+              "baunilha"
+            ]
+          },
+          "fonte_notas": "Site oficial (Xerjoff): https://www.xerjoff.com/products/wardasina-eau-de-parfum",
+          "foto_recortada": "/fotos/sospiro/wardasina.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-wardasina-eau-de-parfum-50ml.png?v=1745850456",
+          "a_revisar": [
+            "Wardasina NÃO está na loja oficial da Sospiro; hoje é vendido no site oficial da Xerjoff (coleção Vibe). História, notas e foto vêm da Xerjoff, e a foto mostra o frasco Xerjoff.",
+            "Origem do Wardasina como criação Sospiro (por volta de 2012) só aparece em fontes secundárias, não no site oficial."
+          ]
+        }
+      ],
+      "frasco": "/models/sospiro_vibrato.glb",
+      "cor_nevoa": "#3fbf9f"
+    },
+    {
+      "marca": "Xerjoff",
+      "slug": "xerjoff",
+      "site_oficial": "https://www.xerjoff.com",
+      "historia_marca": "A Xerjoff foi fundada oficialmente em 2007, em Turim, por Sergio Momo e Dominique Salvo, mas começou antes, quando Momo criou um perfume dentro de um frasco de quartzo lapidado à mão que conquistou um cliente em Moscou. As primeiras coleções, 17/17 Stone Label (2007) e Shooting Stars (2009), levavam pedras semipreciosas e fragmentos de meteorito, e a tampa característica foi inspirada na coroa vermelha dos faraós vista no Museu Egípcio de Turim. Em 2009 a casa reviveu a histórica Casamorati, de Bolonha, e em 2010 abriu sua primeira butique, no Dubai Mall. Hoje a marca soma mais de 180 criações vendidas em mais de 125 países.",
+      "fonte_historia_marca": "https://www.xerjoff.com/blogs/our-world/the-story-of-xerjoff",
+      "perfumes": [
+        {
+          "nome": "Erba Pura",
+          "slug": "erba-pura",
+          "campeao": true,
+          "historia": "Da coleção Vibe, Erba Pura evoca um passeio pelas ruelas de uma cidade antiga do Mediterrâneo na hora dourada, entre sol e sombra de ruínas milenares. Abre com laranja siciliana e bergamota da Calábria, tem coração de frutas da região e segue sereno noite adentro.",
+          "fonte_historia": "https://www.xerjoff.com/products/erba-pura-eau-de-parfum",
+          "piramide": {
+            "topo": [
+              "limão-siciliano",
+              "bergamota",
+              "laranja"
+            ],
+            "coracao": [
+              "frutas mediterrâneas"
+            ],
+            "fundo": [
+              "âmbar",
+              "baunilha",
+              "almíscar branco"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://www.xerjoff.com/products/erba-pura-eau-de-parfum",
+          "foto_recortada": "/fotos/xerjoff/erba-pura.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-erbapura-eau-de-parfum.png?v=1791375533",
+          "a_revisar": []
+        },
+        {
+          "nome": "Naxos",
+          "slug": "naxos",
+          "campeao": false,
+          "historia": "Parte da coleção 1861, que celebra a unificação da Itália, Naxos é uma homenagem à Sicília, ilha de beleza natural e de muitas civilizações sobrepostas. É um perfume rico e ornamentado que tenta reunir o calor do sol, a arquitetura variada da ilha e o azul intenso do mar.",
+          "fonte_historia": "https://www.xerjoff.com/products/naxos-eau-de-parfum",
+          "piramide": {
+            "topo": [
+              "limão-siciliano",
+              "bergamota",
+              "lavanda",
+              "olíbano"
+            ],
+            "coracao": [
+              "jasmim-sambac",
+              "mel",
+              "canela",
+              "madeira de cashmere"
+            ],
+            "fundo": [
+              "baunilha",
+              "folha de tabaco",
+              "fava tonka"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://www.xerjoff.com/products/naxos-eau-de-parfum",
+          "foto_recortada": "/fotos/xerjoff/naxos.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-naxos-eau-de-parfum-100ml.png?v=1745399063",
+          "a_revisar": [
+            "O site lista \"Cashmere\" no coração; deixei como \"cashmere\" (provável acorde amadeirado tipo Cashmeran), conferir a tradução."
+          ]
+        },
+        {
+          "nome": "Torino21",
+          "slug": "torino21",
+          "campeao": false,
+          "historia": "Da coleção Join the Club, Torino21 se inspira no tênis profissional e no clima elétrico antes de uma partida de alto nível: concentração dos rivais e expectativa da torcida. É um perfume fresco e revigorante que une perfumaria e emoção esportiva.",
+          "fonte_historia": "https://www.xerjoff.com/products/torino21-eau-de-parfum",
+          "piramide": {
+            "topo": [],
+            "coracao": [],
+            "fundo": []
+          },
+          "fonte_notas": "a revisar",
+          "foto_recortada": "/fotos/xerjoff/torino21.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-torino21-eau-de-parfum-50ml.png?v=1746189336",
+          "a_revisar": [
+            "Notas: a Xerjoff mantém em segredo as notas da coleção Join the Club (dito no site oficial). As etiquetas da página citam lavanda, limão e menta, mas não há pirâmide.",
+            "Fragrantica e Parfumo bloquearam o acesso automatizado (403); pirâmide não conferida."
+          ]
+        },
+        {
+          "nome": "Alexandria II",
+          "slug": "alexandria-ii",
+          "campeao": false,
+          "historia": "Da coleção Oud Stars, Alexandria II se inspira na antiga arte árabe da perfumaria e na cidade de Alexandria, encruzilhada de culturas, história e comércio. Como a cidade, mistura tradição e novidade, com elegância atemporal e um toque vivo.",
+          "fonte_historia": "https://www.xerjoff.com/products/alexandria-ll-parfum",
+          "piramide": {
+            "topo": [
+              "maçã",
+              "canela",
+              "lavanda",
+              "pau-rosa"
+            ],
+            "coracao": [
+              "cedro",
+              "lírio-do-vale",
+              "rosa búlgara"
+            ],
+            "fundo": [
+              "âmbar",
+              "oud",
+              "almíscar",
+              "sândalo",
+              "baunilha"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://www.xerjoff.com/products/alexandria-ll-parfum",
+          "foto_recortada": "/fotos/xerjoff/alexandria-ii.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-alexandriaII-eau-de-parfum-50ml.png?v=1749808459",
+          "a_revisar": []
+        },
+        {
+          "nome": "40 Knots",
+          "slug": "40-knots",
+          "campeao": false,
+          "historia": "Da coleção Join the Club, 40 Knots se inspira no estilo de vida dos clubes de iate e leva a bordo de um veleiro cruzando o Mediterrâneo. O perfume tenta captar a maresia, o sol sobre a água turquesa e a sensação de liberdade em alto-mar.",
+          "fonte_historia": "https://www.xerjoff.com/products/40-knots-eau-de-parfum",
+          "piramide": {
+            "topo": [],
+            "coracao": [],
+            "fundo": []
+          },
+          "fonte_notas": "a revisar",
+          "foto_recortada": "/fotos/xerjoff/40-knots.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-40knots-eau-de-parfum-50ml.png?v=1747723894",
+          "a_revisar": [
+            "Notas: a Xerjoff mantém em segredo as notas da coleção Join the Club (dito no site oficial); a página só indica perfil amadeirado/oriental e etiquetas aromático e marinho.",
+            "Fragrantica e Parfumo bloquearam o acesso automatizado (403); pirâmide não conferida."
+          ]
+        },
+        {
+          "nome": "Renaissance",
+          "slug": "renaissance",
+          "campeao": false,
+          "historia": "Da coleção 1861, Renaissance tira nome e inspiração do Renascimento, período em que se quis resgatar e superar as grandes ideias do passado. É uma celebração da arte italiana e dos artistas que mudaram a história com seu talento.",
+          "fonte_historia": "https://www.xerjoff.com/products/renaissance-eau-de-parfum",
+          "piramide": {
+            "topo": [
+              "tangerina",
+              "limão-siciliano",
+              "bergamota",
+              "laranja amarga",
+              "petitgrain"
+            ],
+            "coracao": [
+              "menta",
+              "lírio-do-vale",
+              "rosa búlgara"
+            ],
+            "fundo": [
+              "almíscar",
+              "cedro",
+              "âmbar",
+              "patchouli"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://www.xerjoff.com/products/renaissance-eau-de-parfum",
+          "foto_recortada": "/fotos/xerjoff/renaissance.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-renaissance-eau-de-parfum-100ml.png?v=1745396416",
+          "a_revisar": []
+        },
+        {
+          "nome": "Uden",
+          "slug": "uden",
+          "campeao": false,
+          "historia": "Da coleção Shooting Stars, Uden leva o nome do meteorito que caiu na Holanda em 1840. O perfume lembra uma caminhada pela costa do Mar do Norte, com vento salgado e mineral e o sol aquecendo a pele.",
+          "fonte_historia": "https://www.xerjoff.com/products/uden-parfum",
+          "piramide": {
+            "topo": [
+              "limão-siciliano",
+              "toranja"
+            ],
+            "coracao": [
+              "guaiaco",
+              "rosa",
+              "rum",
+              "sândalo"
+            ],
+            "fundo": [
+              "café",
+              "baunilha",
+              "almíscar"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://www.xerjoff.com/products/uden-parfum",
+          "foto_recortada": "/fotos/xerjoff/uden.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-uden-eau-de-parfum-50ml.png?v=1748945402",
+          "a_revisar": []
+        },
+        {
+          "nome": "Accento",
+          "slug": "accento",
+          "campeao": false,
+          "historia": "Da coleção Vibe, Accento tem um ar elegante e despretensioso, inspirado nas fachadas em tons pastel da cidade velha de Nice sob o sol, com palmeiras e mar turquesa. A marca compara o perfume a uma trilha sonora que transforma um bom momento em lembrança inesquecível.",
+          "fonte_historia": "https://www.xerjoff.com/products/accento-eau-de-parfum",
+          "piramide": {
+            "topo": [
+              "abacaxi",
+              "jacinto"
+            ],
+            "coracao": [
+              "íris",
+              "jasmim",
+              "pimenta-rosa"
+            ],
+            "fundo": [
+              "âmbar",
+              "almíscar",
+              "baunilha",
+              "patchouli",
+              "vetiver"
+            ]
+          },
+          "fonte_notas": "Site oficial: https://www.xerjoff.com/products/accento-eau-de-parfum",
+          "foto_recortada": "/fotos/xerjoff/accento.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-accento-eau-de-parfum-50ml.png?v=1745830598",
+          "a_revisar": [
+            "A Sospiro vende o \"Accento Viola\", com a mesma pirâmide; o nome aparece nas duas marcas. Aqui está a versão Xerjoff (coleção Vibe)."
+          ]
+        },
+        {
+          "nome": "Ivory Route",
+          "slug": "ivory-route",
+          "campeao": false,
+          "historia": "Da coleção Join the Club, Ivory Route nasce da vontade de descobrir que todo viajante carrega. É um perfume para aventuras sem destino certo, pensado para quem prefere o caminho menos percorrido e acha que a variedade é o tempero da vida.",
+          "fonte_historia": "https://www.xerjoff.com/products/ivory-route-eau-de-parfum",
+          "piramide": {
+            "topo": [],
+            "coracao": [],
+            "fundo": []
+          },
+          "fonte_notas": "a revisar",
+          "foto_recortada": "/fotos/xerjoff/ivory-route.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-ivoryroute-eau-de-parfum-50ml.png?v=1747736919",
+          "a_revisar": [
+            "Notas: a Xerjoff mantém em segredo as notas da coleção Join the Club (dito no site oficial); a página só indica perfil oriental, amadeirado e especiado.",
+            "Fragrantica e Parfumo bloquearam o acesso automatizado (403); pirâmide não conferida."
+          ]
+        },
+        {
+          "nome": "More Than Words",
+          "slug": "more-than-words",
+          "campeao": false,
+          "historia": "Da coleção Join the Club, More Than Words imagina uma sociedade secreta de escritores e poetas que usam a palavra para dar vazão à criatividade. Como um bom livro, o perfume quer transportar quem o usa para outro tempo e lugar.",
+          "fonte_historia": "https://www.xerjoff.com/products/more-than-words-eau-de-parfum",
+          "piramide": {
+            "topo": [],
+            "coracao": [],
+            "fundo": []
+          },
+          "fonte_notas": "a revisar",
+          "foto_recortada": "/fotos/xerjoff/more-than-words.webp",
+          "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-morethanwords-eau-de-parfum-50ml.png?v=1747738061",
+          "a_revisar": [
+            "Notas: a Xerjoff mantém em segredo as notas da coleção Join the Club (dito no site oficial); a página só indica perfil amadeirado/floral e etiqueta de rosa.",
+            "Fragrantica e Parfumo bloquearam o acesso automatizado (403); pirâmide não conferida."
+          ]
+        }
+      ],
+      "frasco": "/models/xerjoff_erbapura.glb",
+      "cor_nevoa": "#4cc6dc"
+    }
+  ]
+}

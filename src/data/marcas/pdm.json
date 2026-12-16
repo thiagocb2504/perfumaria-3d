@@ -1,0 +1,298 @@
+{
+  "marca": "Parfums de Marly",
+  "slug": "pdm",
+  "site_oficial": "https://parfums-de-marly.com",
+  "historia_marca": "A Parfums de Marly foi fundada em Paris em 2009 por Julien Sprecher, um esteta apaixonado pelo século XVIII que buscou inspiração na era de ouro da perfumaria, o Iluminismo. O nome homenageia o Château de Marly, palácio privado reservado ao rei da França e ao seu círculo íntimo, onde ser convidado significava escapar da etiqueta rígida de Versalhes. Os cavalos em relevo nos frascos lembram as esculturas dos Cavalos de Marly, encomendadas por Luís XV ao escultor Guillaume Coustou em 1743. A casa diz criar perfumes para quebrar convenções e valorizar personalidades livres.",
+  "fonte_historia_marca": "https://parfums-de-marly.com/pages/vision | https://parfums-de-marly.com/pages/la-maison | ano de fundação: https://en.wikipedia.org/wiki/Parfums_de_Marly",
+  "perfumes": [
+    {
+      "nome": "Delina",
+      "slug": "delina",
+      "campeao": true,
+      "historia": "Homenagem às damas da corte, com seus vestidos deslizando pelos canteiros de flores, construída em torno de uma rosa damascena luminosa e alegre. Abre com lichia suculenta e doce e termina num rastro macio de almíscar e cashmeran, num perfil viciante e sensual.",
+      "fonte_historia": "https://parfums-de-marly.com/products/delina",
+      "piramide": {
+        "topo": [
+          "bergamota",
+          "lichia",
+          "ruibarbo"
+        ],
+        "coracao": [
+          "rosa damascena",
+          "noz-moscada"
+        ],
+        "fundo": [
+          "cashmeran",
+          "almíscar",
+          "vetiver"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://parfums-de-marly.com/products/delina",
+      "foto_recortada": "/fotos/pdm/delina.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0525/0239/7079/files/DELINA-PERFUME-75-PACK1-1X1_CENTERED_1_4a6d11a8-5b19-4ffb-950b-15dda6043b65.png?v=1759501486",
+      "a_revisar": []
+    },
+    {
+      "nome": "Layton",
+      "slug": "layton",
+      "campeao": false,
+      "historia": "Pensado como um aceno à elegância masculina, retrata um homem confiante, estiloso e charmoso, que aprecia os pequenos luxos da vida. Une o frescor da maçã à lavanda calmante, envoltos na profundidade terrosa do patchouli.",
+      "fonte_historia": "https://parfums-de-marly.com/products/layton",
+      "piramide": {
+        "topo": [
+          "maçã",
+          "bergamota",
+          "cardamomo"
+        ],
+        "coracao": [
+          "lavanda",
+          "violeta",
+          "gerânio"
+        ],
+        "fundo": [
+          "patchouli",
+          "baunilha",
+          "guaiaco",
+          "praliné"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://parfums-de-marly.com/products/layton",
+      "foto_recortada": "/fotos/pdm/layton.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0525/0239/7079/files/LAYTON-PERFUME-125-PACK1-1X1_CENTERED_3_ff589b84-1e01-491c-a2da-2b46bad5df52.png?v=1759501471",
+      "a_revisar": []
+    },
+    {
+      "nome": "Althaïr",
+      "slug": "althair",
+      "campeao": false,
+      "historia": "Explora uma baunilha majestosa e surpreendentemente fresca, que a casa descreve como elegante, generosa e carismática. A maciez da baunilha encontra a gulodice do praliné e o brilho da flor de laranjeira.",
+      "fonte_historia": "https://parfums-de-marly.com/products/althair",
+      "piramide": {
+        "topo": [
+          "bergamota",
+          "tangerina",
+          "elemi"
+        ],
+        "coracao": [
+          "flor de laranjeira",
+          "canela",
+          "cardamomo"
+        ],
+        "fundo": [
+          "baunilha bourbon",
+          "guaiaco",
+          "praliné"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://parfums-de-marly.com/products/althair",
+      "foto_recortada": "/fotos/pdm/althair.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0525/0239/7079/files/ALTHAIR-PERFUME-125-PACK1-1X1_CENTERED_1_bcd238cb-aba9-49a0-b846-7282708cf0ad.png?v=1759501405",
+      "a_revisar": []
+    },
+    {
+      "nome": "Herod",
+      "slug": "herod",
+      "campeao": false,
+      "historia": "Abre com a intensidade picante da canela, passa por um coração profundo de folhas de tabaco e assenta numa base quente de baunilha. A casa o define como prestigioso, gourmand e opulento.",
+      "fonte_historia": "https://parfums-de-marly.com/products/herod",
+      "piramide": {
+        "topo": [
+          "canela",
+          "pimenta"
+        ],
+        "coracao": [
+          "folha de tabaco",
+          "incenso",
+          "cisto",
+          "osmanthus"
+        ],
+        "fundo": [
+          "baunilha",
+          "almíscar",
+          "cedro"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://parfums-de-marly.com/products/herod",
+      "foto_recortada": "/fotos/pdm/herod.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0525/0239/7079/files/HEROD-PERFUME-125-PACK1-1X1_CENTERED_3e70cfc5-b970-4b93-b7dc-9142dd852943.png?v=1759501471",
+      "a_revisar": [
+        "O site oficial só traz uma descrição curta deste perfume (sem texto de inspiração); a história ficou mais enxuta."
+      ]
+    },
+    {
+      "nome": "Percival",
+      "slug": "percival",
+      "campeao": false,
+      "historia": "O fundador quis propor um novo tipo de frescor num perfume intenso e elegante, imaginado como o equivalente olfativo do azul-royal do frasco, a cor simbólica dos reis da França. Junta a vivacidade da bergamota à suavidade da lavanda e ao calor sensual da fava tonka.",
+      "fonte_historia": "https://parfums-de-marly.com/products/percival",
+      "piramide": {
+        "topo": [
+          "bergamota",
+          "tangerina",
+          "pimenta-rosa"
+        ],
+        "coracao": [
+          "lavanda",
+          "íris",
+          "cardamomo"
+        ],
+        "fundo": [
+          "bálsamo de abeto",
+          "fava tonka",
+          "Ambrox",
+          "almíscar branco"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://parfums-de-marly.com/products/percival",
+      "foto_recortada": "/fotos/pdm/percival.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0525/0239/7079/files/PERCIVAL-PERFUME-125-PACK1-1X1_CENTERED_1_5476f34c-058e-4eae-a180-3e4526067d70.png?v=1759501457",
+      "a_revisar": []
+    },
+    {
+      "nome": "Carlisle",
+      "slug": "carlisle",
+      "campeao": false,
+      "historia": "Abre com o frescor crocante da maçã misturado a nuances sedutoras de fava tonka, antes de assentar numa base quente e profunda de patchouli. A casa o descreve como explosivo, cativante e intenso.",
+      "fonte_historia": "https://parfums-de-marly.com/products/carlisle",
+      "piramide": {
+        "topo": [
+          "maçã verde",
+          "noz-moscada",
+          "açafrão"
+        ],
+        "coracao": [
+          "fava tonka",
+          "rosa",
+          "osmanthus",
+          "davana"
+        ],
+        "fundo": [
+          "baunilha",
+          "patchouli",
+          "opopânax"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://parfums-de-marly.com/products/carlisle",
+      "foto_recortada": "/fotos/pdm/carlisle.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0525/0239/7079/files/CARLISLE-PERFUME-125-PACK1-1X1-NO_SHADOW_CENTERED_836b2233-9be9-4901-92c2-acd58f853767.png?v=1759501490",
+      "a_revisar": [
+        "O site oficial só traz uma descrição curta deste perfume (sem texto de inspiração); a história ficou mais enxuta."
+      ]
+    },
+    {
+      "nome": "Haltane",
+      "slug": "haltane",
+      "campeao": false,
+      "historia": "Criado como um masculino excepcional para o cavalheiro de hoje, se inspira no estilo de vida elegante dos convidados do Château de Marly. Abre com bergamota e lavanda aromáticas, revela um coração gourmand de praliné e ganha profundidade com o oud, entre madeiras preciosas e couro macio.",
+      "fonte_historia": "https://parfums-de-marly.com/products/haltane",
+      "piramide": {
+        "topo": [
+          "bergamota",
+          "pimenta-rosa"
+        ],
+        "coracao": [
+          "açafrão",
+          "praliné",
+          "lavanda",
+          "sálvia-esclareia"
+        ],
+        "fundo": [
+          "oud",
+          "patchouli",
+          "vetiver",
+          "couro"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://parfums-de-marly.com/products/haltane",
+      "foto_recortada": "/fotos/pdm/haltane.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0525/0239/7079/files/HALTHANE-PERFUME-125-PACK1-1X1_CENTERED_1_de971446-66fe-402e-8f51-e87154a05382.png?v=1759501421",
+      "a_revisar": []
+    },
+    {
+      "nome": "Sedley",
+      "slug": "sedley",
+      "campeao": false,
+      "historia": "Junta o frescor da hortelã e dos cítricos à elegância aromática do lavandim, sobre uma base amadeirada de sândalo. A casa o define como fresco, vibrante e energizante.",
+      "fonte_historia": "https://parfums-de-marly.com/products/sedley",
+      "piramide": {
+        "topo": [
+          "bergamota",
+          "hortelã",
+          "laranja"
+        ],
+        "coracao": [
+          "gerânio",
+          "lavandim",
+          "pinho"
+        ],
+        "fundo": [
+          "sândalo",
+          "Ambrox",
+          "almíscar branco"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://parfums-de-marly.com/products/sedley",
+      "foto_recortada": "/fotos/pdm/sedley.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0525/0239/7079/files/SEDLEY-PERFUME-125-PACK1-1X1_CENTERED_fc558275-a756-43b7-a5ca-c1076cb6f98b.png?v=1759501456",
+      "a_revisar": [
+        "O site oficial só traz uma descrição curta deste perfume (sem texto de inspiração); a história ficou mais enxuta."
+      ]
+    },
+    {
+      "nome": "Greenley",
+      "slug": "greenley",
+      "campeao": false,
+      "historia": "Abre com maçã verde, revela um coração nobre de petitgrain e se desdobra numa base quente de Ambrox e madeiras ambaradas. A casa o descreve como fresco, animado e reconfortante.",
+      "fonte_historia": "https://parfums-de-marly.com/products/greenley",
+      "piramide": {
+        "topo": [
+          "bergamota",
+          "tangerina",
+          "maçã verde"
+        ],
+        "coracao": [
+          "petitgrain"
+        ],
+        "fundo": [
+          "Ambrox",
+          "Amberwood",
+          "cedro"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://parfums-de-marly.com/products/greenley",
+      "foto_recortada": "/fotos/pdm/greenley.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0525/0239/7079/files/GREENLEY-PERFUME-125-PACK1-1X1_CENTERED_11a7cc98-7117-44dd-9963-d896c74970dd.png?v=1759501472",
+      "a_revisar": [
+        "O site oficial só traz uma descrição curta deste perfume (sem texto de inspiração); a história ficou mais enxuta."
+      ]
+    },
+    {
+      "nome": "Valaya",
+      "slug": "valaya",
+      "campeao": false,
+      "historia": "A ideia é a sensação de um véu de linho sobre a pele: um perfume sensual e elegante, delicado mas marcante, cheio de contrastes. Tangerina vibrante, flores brancas cremosas e Akigalawood repousam sobre uma base almiscarada.",
+      "fonte_historia": "https://parfums-de-marly.com/products/valaya",
+      "piramide": {
+        "topo": [
+          "bergamota",
+          "tangerina",
+          "pêssego branco"
+        ],
+        "coracao": [
+          "flor de laranjeira",
+          "flores brancas"
+        ],
+        "fundo": [
+          "almíscar branco",
+          "Akigalawood",
+          "baunilha",
+          "vetiver"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://parfums-de-marly.com/products/valaya",
+      "foto_recortada": "/fotos/pdm/valaya.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0525/0239/7079/files/VALAYA-PERFUME-75-PACK1-1X1_CENTERED_1_9aa255c2-4dcf-4cab-bfa7-9e47af2760f0.png?v=1759501408",
+      "a_revisar": []
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "marca": "Creed",
+  "slug": "creed",
+  "site_oficial": "https://www.creedboutique.com",
+  "historia_marca": "A Creed nasceu em 1760, na Conduit Street, em Londres, fundada por James Henry Creed como uma casa de alfaiataria que atendia a realeza e a aristocracia britânicas. Ao longo de mais de 250 anos e sete gerações, a marca levou o rigor e a precisão da alfaiataria inglesa para a alta perfumaria francesa. Seus perfumes seguem a chamada 'arte do Millésime': matérias-primas naturais raras são pesadas à mão e maturadas nas instalações da casa perto do Château de Fontainebleau, na França.",
+  "fonte_historia_marca": "https://creedboutique.com/pages/about-us",
+  "perfumes": [
+    {
+      "nome": "Aventus Cologne",
+      "slug": "aventus-cologne",
+      "campeao": true,
+      "historia": "Releitura mais leve e fresca da assinatura Aventus, pensada para transmitir uma confiança descontraída. Abre com bergamota cítrica, ganha energia aromática com o gengibre no coração e assenta num fundo limpo de almíscar, com rastro leve mas marcante.",
+      "fonte_historia": "https://creedboutique.com/products/aventus-cologne",
+      "piramide": {
+        "topo": [
+          "bergamota",
+          "tangerina",
+          "acorde marinho salgado"
+        ],
+        "coracao": [
+          "gengibre",
+          "acorde de abacaxi",
+          "pimenta-rosa"
+        ],
+        "fundo": [
+          "acorde de almíscar",
+          "patchouli",
+          "bétula"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://creedboutique.com/products/aventus-cologne",
+      "foto_recortada": "/fotos/creed/aventus-cologne.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0271/3298/5441/files/Aventus_Cologne_100ml_Mobile_1_90e98ed6-228f-4d34-8ce3-a62573884d26.jpg",
+      "a_revisar": [
+        "foto oficial com fundo cinza-claro (não é branco puro nem transparente)"
+      ]
+    },
+    {
+      "nome": "Aventus",
+      "slug": "aventus",
+      "campeao": false,
+      "historia": "É o perfume mais emblemático da casa, apresentado como uma expressão ousada de confiança que atravessa o tempo. A abertura une bergamota e o famoso acorde de abacaxi; depois, a bétula defumada e com toque de couro dá estrutura e profundidade ao conjunto.",
+      "fonte_historia": "https://creedboutique.com/products/aventus",
+      "piramide": {
+        "topo": [
+          "bergamota",
+          "limão-siciliano",
+          "acorde de folha de cassis"
+        ],
+        "coracao": [
+          "acorde de abacaxi",
+          "pimenta-rosa",
+          "acorde de jasmim"
+        ],
+        "fundo": [
+          "bétula",
+          "patchouli",
+          "acorde de almíscar"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://creedboutique.com/products/aventus",
+      "foto_recortada": "/fotos/creed/aventus.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0271/3298/5441/files/Aventus_100ml_Mobile_1_0e7694fb-2806-484a-83ca-197c61011d63.jpg",
+      "a_revisar": [
+        "foto oficial com fundo cinza-claro (não é branco puro nem transparente)"
+      ]
+    },
+    {
+      "nome": "Aventus for Her",
+      "slug": "aventus-for-her",
+      "campeao": false,
+      "historia": "Versão feminina da linha Aventus, descrita pela marca como radiante e cheia de individualidade. Começa luminosa com limão-siciliano, revela uma rosa búlgara no coração e termina num fundo amadeirado de patchouli que fica na pele.",
+      "fonte_historia": "https://creedboutique.com/products/aventus-for-her",
+      "piramide": {
+        "topo": [
+          "limão-siciliano",
+          "bergamota",
+          "acorde de maçã verde"
+        ],
+        "coracao": [
+          "rosa búlgara",
+          "pimenta-rosa",
+          "acorde de abacaxi"
+        ],
+        "fundo": [
+          "patchouli",
+          "bétula",
+          "acorde de almíscar"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://creedboutique.com/products/aventus-for-her",
+      "foto_recortada": "/fotos/creed/aventus-for-her.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0271/3298/5441/files/Aventus_For_Her_75ml_Mobile_1_c31833de-2281-4dfc-ad07-5f228f524e95.jpg",
+      "a_revisar": [
+        "foto oficial com fundo cinza-claro (não é branco puro nem transparente)"
+      ]
+    },
+    {
+      "nome": "Silver Mountain Water",
+      "slug": "silver-mountain-water",
+      "campeao": false,
+      "historia": "Inspirado nos Alpes suíços, é um clássico limpo e contemporâneo feito para quem gosta de minimalismo. A saída de bergamota e cassis lembra uma lufada de ar da montanha, seguida de chá e um acorde ozônico, com sândalo e almíscar no fundo.",
+      "fonte_historia": "https://creedboutique.com/products/silver-mountain-water",
+      "piramide": {
+        "topo": [
+          "bergamota",
+          "cassis",
+          "gálbano",
+          "laranja"
+        ],
+        "coracao": [
+          "chá",
+          "acorde ozônico"
+        ],
+        "fundo": [
+          "almíscar",
+          "sândalo"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://creedboutique.com/products/silver-mountain-water",
+      "foto_recortada": "/fotos/creed/silver-mountain-water.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0271/3298/5441/files/Silver_Mountain_Water_100ml_Mobile_1_c7bc2a96-089e-4ab9-b177-d495d800351f.jpg",
+      "a_revisar": [
+        "foto oficial com fundo cinza-claro (não é branco puro nem transparente)"
+      ]
+    },
+    {
+      "nome": "Green Irish Tweed",
+      "slug": "green-irish-tweed",
+      "campeao": false,
+      "historia": "Um fougère que remete à herança de alfaiataria da Creed, comparado pela marca a um terno bem cortado. Evoca paisagens verdes: abre com limão, bergamota e hortelã-pimenta, passa por gerânio e lavanda e fecha com musgo de carvalho e madeiras.",
+      "fonte_historia": "https://creedboutique.com/products/green-irish-tweed",
+      "piramide": {
+        "topo": [
+          "hortelã-pimenta",
+          "verbena",
+          "limão",
+          "bergamota",
+          "gálbano"
+        ],
+        "coracao": [
+          "gerânio",
+          "lavanda",
+          "violeta"
+        ],
+        "fundo": [
+          "sândalo",
+          "cedro",
+          "Ambroxan",
+          "musgo de carvalho"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://creedboutique.com/products/green-irish-tweed",
+      "foto_recortada": "/fotos/creed/green-irish-tweed.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0271/3298/5441/files/Green_Irish_Tweed_100ml_Mobile_1_4f5c7edc-a867-40d3-9d76-c2911288b0bb.jpg",
+      "a_revisar": [
+        "foto oficial com fundo cinza-claro (não é branco puro nem transparente)"
+      ]
+    },
+    {
+      "nome": "Millésime Impérial",
+      "slug": "millesime-imperial",
+      "campeao": false,
+      "historia": "Perfume fresco e luminoso, vestido num frasco dourado que a marca trata como símbolo máximo de luxo. Bergamota, cassis e folhas de violeta dão lugar a um acorde marinho e à íris no coração, sobre um fundo quente de cedro, sândalo e almíscar.",
+      "fonte_historia": "https://creedboutique.com/products/millesime-imperial",
+      "piramide": {
+        "topo": [
+          "bergamota",
+          "cassis",
+          "folhas de violeta"
+        ],
+        "coracao": [
+          "íris",
+          "acorde marinho salgado"
+        ],
+        "fundo": [
+          "cedro",
+          "almíscar",
+          "sândalo"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://creedboutique.com/products/millesime-imperial",
+      "foto_recortada": "/fotos/creed/millesime-imperial.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0271/3298/5441/files/Millesime_Imperial_100ml_Mobile_1_4c847f31-e0f0-42ae-a9b4-5184c35e4706.jpg",
+      "a_revisar": [
+        "foto oficial com fundo cinza-claro (não é branco puro nem transparente)"
+      ]
+    },
+    {
+      "nome": "Viking",
+      "slug": "viking",
+      "campeao": false,
+      "historia": "Criado para celebrar um espírito destemido e intenso, segundo a própria Creed. Abre com cítricos de bergamota e limão temperados pela pimenta-rosa e se apoia num fundo de sândalo e vetiver que transmite força.",
+      "fonte_historia": "https://creedboutique.com/products/viking",
+      "piramide": {
+        "topo": [
+          "bergamota",
+          "limão",
+          "laranja",
+          "hortelã-pimenta",
+          "pimenta-rosa",
+          "absinto"
+        ],
+        "coracao": [
+          "pimenta-da-jamaica",
+          "cravo",
+          "jasmim",
+          "lavanda",
+          "manteiga de íris",
+          "rosa búlgara"
+        ],
+        "fundo": [
+          "cedro",
+          "fava-tonka",
+          "vetiver",
+          "almíscar branco"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://creedboutique.com/products/viking",
+      "foto_recortada": "/fotos/creed/viking.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0271/3298/5441/files/Viking_100ml_Mobile_1.jpg",
+      "a_revisar": [
+        "foto oficial com fundo cinza-claro (não é branco puro nem transparente)"
+      ]
+    },
+    {
+      "nome": "Original Santal",
+      "slug": "original-santal",
+      "campeao": false,
+      "historia": "Inspirado na opulência da Índia, com seus aromas e paisagens, é um perfume especiado e sensual. Gengibre e coentro evoluem para um coração de sândalo e terminam num fundo cremoso de fava-tonka e musgo de carvalho.",
+      "fonte_historia": "https://creedboutique.com/products/original-santal",
+      "piramide": {
+        "topo": [
+          "gengibre",
+          "bagas de zimbro",
+          "bergamota",
+          "alecrim",
+          "coentro",
+          "tangerina"
+        ],
+        "coracao": [
+          "lavanda",
+          "gerânio",
+          "flor de laranjeira",
+          "sândalo"
+        ],
+        "fundo": [
+          "musgo de carvalho",
+          "almíscar",
+          "fava-tonka",
+          "cedro"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://creedboutique.com/products/original-santal",
+      "foto_recortada": "/fotos/creed/original-santal.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0271/3298/5441/files/Original_Santal_100ml_Mobile_1_1_c1ef8448-faba-45ce-ac1a-7e1b8a36c3d1.jpg",
+      "a_revisar": [
+        "foto oficial com fundo cinza-claro (não é branco puro nem transparente)"
+      ]
+    },
+    {
+      "nome": "Virgin Island Water",
+      "slug": "virgin-island-water",
+      "campeao": false,
+      "historia": "Pensado como um 'paraíso no frasco', captura o clima ensolarado do Caribe. Limão-taiti e bergamota lembram um drinque de verão, o coco cremoso envolve flores brancas e o fundo de fava-tonka e almíscar branco deixa uma sensação tranquila.",
+      "fonte_historia": "https://creedboutique.com/products/virgin-island-water",
+      "piramide": {
+        "topo": [
+          "limão-taiti",
+          "bergamota",
+          "frutas tropicais"
+        ],
+        "coracao": [
+          "leite de coco",
+          "jasmim",
+          "flores brancas"
+        ],
+        "fundo": [
+          "fava-tonka",
+          "almíscar branco",
+          "patchouli"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://creedboutique.com/products/virgin-island-water",
+      "foto_recortada": "/fotos/creed/virgin-island-water.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0271/3298/5441/files/Virgin_Island_Water_100ml_Mobile_1_1.jpg",
+      "a_revisar": [
+        "foto oficial com fundo cinza-claro (não é branco puro nem transparente)"
+      ]
+    },
+    {
+      "nome": "Himalaya",
+      "slug": "himalaya",
+      "campeao": false,
+      "historia": "Um fougère de espírito aventureiro, inspirado nas paisagens acidentadas das montanhas do Himalaia. Cítricos abrem a fragrância, uma inusitada nota de pólvora com zimbro e pimenta dá ousadia ao coração e madeiras quentes fecham o conjunto.",
+      "fonte_historia": "https://creedboutique.com/products/himalaya",
+      "piramide": {
+        "topo": [
+          "limão",
+          "tangerina",
+          "bergamota"
+        ],
+        "coracao": [
+          "pólvora",
+          "bagas de zimbro",
+          "noz-moscada",
+          "pimenta",
+          "lavanda",
+          "jasmim"
+        ],
+        "fundo": [
+          "sândalo",
+          "vetiver",
+          "cedro"
+        ]
+      },
+      "fonte_notas": "Site oficial: https://creedboutique.com/products/himalaya",
+      "foto_recortada": "/fotos/creed/himalaya.webp",
+      "fonte_foto": "https://cdn.shopify.com/s/files/1/0271/3298/5441/files/Himalaya_100ml_Mobile_1_1.jpg",
+      "a_revisar": [
+        "foto oficial com fundo cinza-claro (não é branco puro nem transparente)"
+      ]
+    }
+  ]
+}

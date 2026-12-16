@@ -1,0 +1,176 @@
+{
+  "marca": "Byredo",
+  "slug": "byredo",
+  "site_oficial": "https://www.byredo.com",
+  "historia_marca": "A Byredo foi fundada em Estocolmo, em 2006, por Ben Gorham, com a vontade de transformar memórias e emoções em objetos e experiências. Além de perfumes, a marca atua em maquiagem, casa e acessórios, sempre com muita atenção às matérias-primas, à forma e à narrativa. Seu estilo equilibra o minimalismo escandinavo com uma expressão artística ousada, construindo uma espécie de biblioteca de memórias coletivas. Hoje está presente em mais de 40 países.",
+  "fonte_historia_marca": "https://www.byredo.com/eu_en/about",
+  "perfumes": [
+    {
+      "nome": "Rose of No Man's Land",
+      "slug": "rose-of-no-mans-land",
+      "campeao": true,
+      "historia": "Rose of No Man's Land homenageia a compaixão e a força de quem dedica a vida a ajudar os outros, como uma rosa que floresce onde ninguém ousa pisar. A pimenta-rosa abre caminho para um coração de rosa e flor de framboesa, e a base de âmbar e papiro dá um acabamento limpo, como um bálsamo.",
+      "fonte_historia": "https://www.byredo.com/eu_en/rose-of-no-mans-land-eau-de-parfum-50ml",
+      "piramide": {
+        "topo": ["pimenta-rosa", "pétalas de rosa"],
+        "coracao": ["flor de framboesa", "rosa"],
+        "fundo": ["âmbar", "papiro"]
+      },
+      "fonte_notas": "Site oficial: https://www.byredo.com/eu_en/rose-of-no-mans-land-eau-de-parfum-50ml",
+      "foto_recortada": "/fotos/byredo/rose-of-no-mans-land.webp",
+      "fonte_foto": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/y/byr_ecom_26_fragrance_edp_50ml_ronml_front_13544_1.jpg",
+      "a_revisar": []
+    },
+    {
+      "nome": "Bal d'Afrique",
+      "slug": "bal-dafrique",
+      "campeao": false,
+      "historia": "Bal d'Afrique homenageia a influência cultural da África sobre a dança, a arte e a música. Segundo a marca, o perfume também traduz em cheiro os diários de viagem que o pai de Ben Gorham escreveu durante seu tempo no continente. Bergamota, tagete e cassis abrem com energia, seguidos de violeta e cíclame sobre uma base de cedro e vetiver.",
+      "fonte_historia": "https://www.byredo.com/eu_en/bal-dafrique-eau-de-parfum-50ml | https://www.byredo.com/eu_en/c/perfume/best-sellers/bal-d-afrique",
+      "piramide": {
+        "topo": ["buchu", "tagete", "bergamota", "cassis"],
+        "coracao": ["cíclame", "jasmim", "violeta"],
+        "fundo": ["fava-tonka", "cedro", "almíscar", "vetiver"]
+      },
+      "fonte_notas": "Site oficial: https://www.byredo.com/eu_en/bal-dafrique-eau-de-parfum-50ml",
+      "foto_recortada": "/fotos/byredo/bal-dafrique.webp",
+      "fonte_foto": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/y/byr_ecom_26_fragrance_edp_50ml_bda_front_0037.jpg",
+      "a_revisar": [
+        "\"African marigold\" traduzido como \"tagete\"."
+      ]
+    },
+    {
+      "nome": "Gypsy Water",
+      "slug": "gypsy-water",
+      "campeao": false,
+      "historia": "Gypsy Water traduz o espírito de liberdade e de uma vida boêmia e nômade. Cítricos e zimbro com um toque de pimenta trazem a energia de explorar ao ar livre, o incenso e as agulhas de pinheiro lembram noites ao redor da fogueira sob as estrelas, e a base de âmbar, sândalo e baunilha aquece o conjunto.",
+      "fonte_historia": "https://www.byredo.com/eu_en/gypsy-water-eau-de-parfum-50ml",
+      "piramide": {
+        "topo": ["bergamota", "zimbro", "limão", "pimenta"],
+        "coracao": ["incenso", "íris", "agulhas de pinheiro"],
+        "fundo": ["âmbar", "sândalo", "baunilha"]
+      },
+      "fonte_notas": "Site oficial: https://www.byredo.com/eu_en/gypsy-water-eau-de-parfum-50ml",
+      "foto_recortada": "/fotos/byredo/gypsy-water.webp",
+      "fonte_foto": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/8/0/806014_1_full_no.jpg",
+      "a_revisar": []
+    },
+    {
+      "nome": "Mojave Ghost",
+      "slug": "mojave-ghost",
+      "campeao": false,
+      "historia": "Mojave Ghost é uma ode ao deserto de Mojave, onde só as flores mais resistentes conseguem desabrochar. A magnólia e o sândalo se unem à violeta atalcada e ao cedro, e a base de almíscar e vetiver deixa uma impressão de elegância e resiliência.",
+      "fonte_historia": "https://www.byredo.com/eu_en/mojave-ghost-eau-de-parfum-100ml",
+      "piramide": {
+        "topo": ["ambreta", "sapoti"],
+        "coracao": ["magnólia", "sândalo", "violeta"],
+        "fundo": ["cedro", "almíscar", "vetiver"]
+      },
+      "fonte_notas": "Site oficial: https://www.byredo.com/us_en/mojave-ghost-eau-de-parfum-100ml",
+      "foto_recortada": "/fotos/byredo/mojave-ghost.webp",
+      "fonte_foto": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/y/byr_ecom_25_fragrance_edp_100ml_mojave_ghost_front.jpg",
+      "a_revisar": [
+        "A página europeia lista só as notas de topo; coração e fundo vieram da página americana do site oficial (us_en).",
+        "\"Naseberry\" traduzido como \"sapoti\"."
+      ]
+    },
+    {
+      "nome": "Blanche",
+      "slug": "blanche",
+      "campeao": false,
+      "historia": "Blanche celebra o contraste entre pureza e intimidade. Aldeídos e rosa evocam a sensação de roupa de cama limpa e tecido recém-lavado, enquanto peônia, violeta, sândalo e almíscar lembram uma camisa branca fresca contra a pele.",
+      "fonte_historia": "https://www.byredo.com/eu_en/blanche-eau-de-parfum-50ml",
+      "piramide": {
+        "topo": ["aldeídos", "rosa"],
+        "coracao": ["peônia", "violeta"],
+        "fundo": ["almíscar", "sândalo"]
+      },
+      "fonte_notas": "Site oficial: https://www.byredo.com/eu_en/blanche-eau-de-parfum-50ml",
+      "foto_recortada": "/fotos/byredo/blanche.webp",
+      "fonte_foto": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/0/10000051_1_full_no.jpg",
+      "a_revisar": []
+    },
+    {
+      "nome": "Bibliothèque",
+      "slug": "bibliotheque",
+      "campeao": false,
+      "historia": "Bibliothèque recria a atmosfera de um mundo suspenso no tempo: livros antigos e páginas encadernadas em couro em estantes de madeira escura. Era a vela mais popular da Byredo e, segundo Ben Gorham, virou Eau de Parfum por causa dos pedidos insistentes do público.",
+      "fonte_historia": "https://www.byredo.com/eu_en/bibliotheque-eau-de-parfum-50ml",
+      "piramide": {
+        "topo": ["ameixa", "canela"],
+        "coracao": ["couro", "violeta"],
+        "fundo": ["bétula", "patchouli", "baunilha"]
+      },
+      "fonte_notas": "Site oficial: https://www.byredo.com/eu_en/bibliotheque-eau-de-parfum-50ml",
+      "foto_recortada": "/fotos/byredo/bibliotheque.webp",
+      "fonte_foto": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/0/100219_1_full_no.jpg",
+      "a_revisar": []
+    },
+    {
+      "nome": "Black Saffron",
+      "slug": "black-saffron",
+      "campeao": false,
+      "historia": "Na Índia, o açafrão é associado ao fogo e considerado a cor mais auspiciosa, usada por monges e sábios hindus como símbolo de desapego. Essa cor, cheiro e sabor fizeram parte da criação indiana do fundador da Byredo, e o perfume nasce dessa ideia de união e inclusão.",
+      "fonte_historia": "https://www.byredo.com/eu_en/black-saffron-eau-de-parfum-50ml",
+      "piramide": {
+        "topo": ["zimbro", "pomelo", "açafrão"],
+        "coracao": ["violeta", "rosa", "couro"],
+        "fundo": ["madeiras claras", "framboesa", "vetiver"]
+      },
+      "fonte_notas": "Site oficial: https://www.byredo.com/eu_en/black-saffron-eau-de-parfum-50ml",
+      "foto_recortada": "/fotos/byredo/black-saffron.webp",
+      "fonte_foto": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/0/10000040_1_full_no.jpg",
+      "a_revisar": [
+        "\"Black Violet\", \"Cristal Rose\" e \"Accord Cuir\" simplificados como \"violeta\", \"rosa\" e \"couro\"; \"Blonde Woods\" como \"madeiras claras\"."
+      ]
+    },
+    {
+      "nome": "Super Cedar",
+      "slug": "super-cedar",
+      "campeao": false,
+      "historia": "Super Cedar é um perfume moderno, reduzido ao essencial. As notas amadeiradas do cedro trazem energia, calor e verticalidade, e lembram lascas de lápis apontado, com uma nostalgia dos tempos de escola.",
+      "fonte_historia": "https://www.byredo.com/eu_en/super-cedar-eau-de-parfum-50ml",
+      "piramide": {
+        "topo": ["pétalas de rosa"],
+        "coracao": ["cedro"],
+        "fundo": ["vetiver", "almíscar"]
+      },
+      "fonte_notas": "Site oficial: https://www.byredo.com/eu_en/super-cedar-eau-de-parfum-50ml",
+      "foto_recortada": "/fotos/byredo/super-cedar.webp",
+      "fonte_foto": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/0/100134_1_full_no.jpg",
+      "a_revisar": []
+    },
+    {
+      "nome": "La Tulipe",
+      "slug": "la-tulipe",
+      "campeao": false,
+      "historia": "La Tulipe celebra o momento em que as tulipas florescem e anunciam a chegada da primavera, enchendo os jardins de cores fortes e formas limpas depois do inverno. A marca lembra que, embora não sejam as primeiras flores associadas a perfume, várias tulipas têm um cheiro doce.",
+      "fonte_historia": "https://www.byredo.com/eu_en/la-tulipe-eau-de-parfum-50ml",
+      "piramide": {
+        "topo": ["cíclame", "frésia", "ruibarbo"],
+        "coracao": ["tulipa"],
+        "fundo": ["madeiras claras", "vetiver"]
+      },
+      "fonte_notas": "Site oficial: https://www.byredo.com/eu_en/la-tulipe-eau-de-parfum-50ml",
+      "foto_recortada": "/fotos/byredo/la-tulipe.webp",
+      "fonte_foto": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/y/byr_ecom_26_fragrance_edp_50ml_front_13544_la_tulipe_1.jpg",
+      "a_revisar": []
+    },
+    {
+      "nome": "Mixed Emotions",
+      "slug": "mixed-emotions",
+      "campeao": false,
+      "historia": "Mixed Emotions reflete a natureza turbulenta dos nossos tempos e a complexidade das emoções coletivas. O conforto do mate e a doçura ácida do cassis contrastam com o chá preto, a folha de violeta traz um toque de ruptura, e uma base discreta de madeiras dá firmeza ao conjunto, numa tensão agridoce.",
+      "fonte_historia": "https://www.byredo.com/eu_en/mixed-emotion-eau-de-parfum-50-ml",
+      "piramide": {
+        "topo": ["cassis", "mate"],
+        "coracao": ["folha de violeta", "chá preto"],
+        "fundo": ["bétula", "papiro"]
+      },
+      "fonte_notas": "Site oficial: https://www.byredo.com/eu_en/mixed-emotion-eau-de-parfum-50-ml",
+      "foto_recortada": "/fotos/byredo/mixed-emotions.webp",
+      "fonte_foto": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/0/100269_1_full_no.jpg",
+      "a_revisar": []
+    }
+  ]
+}

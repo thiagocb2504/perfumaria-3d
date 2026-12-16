@@ -6,7 +6,7 @@ import { useFrame, useThree } from '@react-three/fiber'
 // Cada gotícula é lançada no cone do jato, freia no ar (arrasto) e cai com a gravidade.
 // Todo o movimento é calculado na placa de vídeo (shader); o JavaScript só passa o tempo,
 // a posição do bico, a direção do jato e o instante de cada borrifada (até 2 seguidas).
-const QUANTIDADE = 14000
+const QUANTIDADE = 14000 // no celular a cena passa menos (prop quantidade)
 export const DURACAO_JATO = 0.45 // segundos de cada apertada no bico
 
 const vertexShader = /* glsl */ `
@@ -85,24 +85,24 @@ const fragmentShader = /* glsl */ `
 /**
  * controle (ref): { origem: Vector3, direcao: Vector3, disparos: [t1, t2] } — atualizado a cada quadro pelo Frasco.
  */
-export default function Borrifada({ cor, controle }) {
+export default function Borrifada({ cor, controle, quantidade = QUANTIDADE }) {
   const material = useRef()
   const { size, camera, gl } = useThree()
 
   const geometria = useMemo(() => {
     const g = new THREE.BufferGeometry()
-    const sorteio = new Float32Array(QUANTIDADE * 4)
-    const fase = new Float32Array(QUANTIDADE)
-    for (let i = 0; i < QUANTIDADE; i++) {
+    const sorteio = new Float32Array(quantidade * 4)
+    const fase = new Float32Array(quantidade)
+    for (let i = 0; i < quantidade; i++) {
       for (let j = 0; j < 4; j++) sorteio[i * 4 + j] = Math.random()
       fase[i] = Math.random()
     }
     // a posição real vem do shader; este atributo só define quantos pontos desenhar
-    g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(QUANTIDADE * 3), 3))
+    g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(quantidade * 3), 3))
     g.setAttribute('aSorteio', new THREE.BufferAttribute(sorteio, 4))
     g.setAttribute('aFase', new THREE.BufferAttribute(fase, 1))
     return g
-  }, [])
+  }, [quantidade])
 
   const uniforms = useMemo(
     () => ({
