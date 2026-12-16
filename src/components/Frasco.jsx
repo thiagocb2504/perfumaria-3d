@@ -3,6 +3,7 @@ import * as THREE from 'three'
 import { useFrame } from '@react-three/fiber'
 import { useGLTF } from '@react-three/drei'
 import { FRASCOS } from '../frascos.js'
+import { rolagem } from '../rolagem.js'
 import Borrifada from './Borrifada.jsx'
 
 // Os modelos vêm do Blender em tamanho real (metros), cada um com uma altura.
@@ -10,10 +11,10 @@ import Borrifada from './Borrifada.jsx'
 const ALTURA = 2.6
 const BASE_Y = -1.3
 
-// Sequência da borrifada (segundos). Na fase 4 ela roda sozinha, em ciclo;
-// na fase 5 o mesmo "s" passa a vir da rolagem da tela.
+// Sequência da abertura, em "segundos" de rolagem (fase 5: o "s" vem da rolagem da página, via GSAP).
 export const SEQUENCIA = {
-  duracao: 10,
+  duracao: 9.9,
+  desloca: [0.2, 2.2], // frasco vai para a direita, abrindo espaço para o texto à esquerda
   tampaSobe: [0.8, 1.8], // tampa desencaixa e sobe
   tampaLado: [1.6, 2.6], // tampa vai para o lado
   inclina: [2.4, 3.2], // frasco vai para a diagonal
@@ -23,6 +24,7 @@ export const SEQUENCIA = {
   tampaEncaixa: [8.8, 9.6], // tampa encaixa
 }
 const INCLINACAO = 0 // frasco em pé (Thiago preferiu sem inclinar); o jato sai reto e cai com a gravidade
+const DESLOCAMENTO = 1.5 // unidades da cena para a direita
 const SUBIDA_TAMPA = 0.03 // metros (modelo em tamanho real): o bastante para a tampa passar do bico
 
 // 0 -> 1 suave entre a e b
@@ -74,15 +76,17 @@ export default function Frasco({ url, corNevoa }) {
   const balanco = useRef()
   const pivo = useRef()
   const controle = useRef({ origem: new THREE.Vector3(), direcao: new THREE.Vector3(-1, 0, 0), disparos: [-100, -100] })
-  const anterior = useRef(0)
+  const anterior = useRef(null)
   const q = useMemo(() => new THREE.Quaternion(), [])
 
   const pivoY = m.alt * 0.45 // o frasco gira em volta do meio (como na mão)
 
   useFrame((state) => {
     const relogio = state.clock.elapsedTime
-    const s = relogio % SEQUENCIA.duracao
+    const s = rolagem.s
     const S = SEQUENCIA
+
+    balanco.current.position.x = DESLOCAMENTO * rampa(s, S.desloca)
 
     // fora da sequência o frasco balança de leve; durante ela fica de frente
     const emCena = rampa(s, [0.2, 0.8]) * (1 - rampa(s, [9.3, 9.9]))
@@ -111,9 +115,12 @@ export default function Frasco({ url, corNevoa }) {
       controle.current.direcao.set(-1, 0, 0.12).applyQuaternion(q).normalize()
     }
     // registra cada apertada quando a sequência passa pelo instante dela
-    S.disparos.forEach((d, i) => {
-      if (anterior.current < d && s >= d) controle.current.disparos[i] = relogio - (s - d)
-    })
+    // (só rolando para baixo; ao trocar de marca no meio da página não dispara sozinho)
+    if (anterior.current !== null) {
+      S.disparos.forEach((d, i) => {
+        if (anterior.current < d && s >= d) controle.current.disparos[i] = relogio
+      })
+    }
     anterior.current = s
   })
 

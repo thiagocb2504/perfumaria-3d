@@ -1,7 +1,33 @@
+/* Abertura: área alta; o palco fica preso na tela (sticky) enquanto ela rola */
+.abertura {
+  position: relative;
+  height: 400vh;
+}
+
 /* O Canvas ocupa todo o pai, então o pai precisa de altura */
 .palco {
-  position: relative;
+  position: sticky;
+  top: 0;
   height: 100vh;
+  overflow: hidden;
+}
+
+.depois {
+  height: 60vh;
+}
+
+.dica {
+  position: absolute;
+  bottom: 84px;
+  left: 0;
+  right: 0;
+  margin: 0;
+  text-align: center;
+  color: #a89f94;
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  pointer-events: none;
 }
 
 .legenda {
