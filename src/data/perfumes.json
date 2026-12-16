@@ -1330,22 +1330,23 @@
           "historia": "Peça da coleção Black Gold Project, trata o oud de forma majestosa e crua, suavizado por patchouli e almíscar. A lavanda traz frescor enquanto noz-moscada e açafrão aquecem a composição; a marca o apresenta como um convite a sonhar alto e buscar a grandeza.",
           "fonte_historia": "https://initioparfums.com/products/oud-for-greatness",
           "piramide": {
-            "topo": [],
-            "coracao": [
-              "oud",
-              "lavanda",
+            "topo": [
               "açafrão",
-              "patchouli",
-              "almíscar",
-              "noz-moscada"
+              "noz-moscada",
+              "lavanda"
             ],
-            "fundo": []
+            "coracao": [
+              "oud"
+            ],
+            "fundo": [
+              "patchouli",
+              "almíscar"
+            ]
           },
-          "fonte_notas": "Site oficial: https://initioparfums.com/products/oud-for-greatness (lista 'Main Notes', sem pirâmide)",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Initio-Parfums-Prives/Oud-for-Greatness-53641.html | Site oficial: https://initioparfums.com/products/oud-for-greatness",
           "foto_recortada": "/fotos/initio/oud-for-greatness.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/OUDFORGREATNESS_MasterProductPackshot_22edba13-5137-48ea-b47b-49f8bb94f161.png",
           "a_revisar": [
-            "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
             "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
           ]
         },
@@ -1358,22 +1359,22 @@
           "piramide": {
             "topo": [],
             "coracao": [
-              "canela",
               "rum",
               "tabaco",
+              "canela",
               "açafrão",
               "sândalo",
               "hedione"
             ],
             "fundo": []
           },
-          "fonte_notas": "Site oficial: https://initioparfums.com/products/side-effect (lista 'Main Notes', sem pirâmide)",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Initio-Parfums-Prives/Side-Effect-42260.html | Site oficial: https://initioparfums.com/products/side-effect",
           "foto_recortada": "/fotos/initio/side-effect.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/SIDEEFFECT_MasterProductPackshot_edaaf8fd-d04c-4345-8b48-a5c92aed0ae8.png",
           "a_revisar": [
-            "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
             "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
-          ]
+          ],
+          "sem_piramide": true
         },
         {
           "nome": "Musk Therapy",
@@ -1384,23 +1385,24 @@
           "piramide": {
             "topo": [],
             "coracao": [
-              "bergamota",
-              "tangerina",
-              "magnólia branca",
-              "cassis",
-              "sândalo branco",
               "almíscar branco",
-              "almíscar rosa"
+              "almíscar",
+              "groselha preta",
+              "bergamota",
+              "mandarina",
+              "magnólia",
+              "sândalo branco",
+              "hedione"
             ],
             "fundo": []
           },
-          "fonte_notas": "Site oficial: https://initioparfums.com/products/musk-therapy (lista 'Main Notes', sem pirâmide)",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Initio-Parfums-Prives/Musk-Therapy-66097.html | Site oficial: https://initioparfums.com/products/musk-therapy",
           "foto_recortada": "/fotos/initio/musk-therapy.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/MUSKTHERAPY_MasterProductPackshot_8466ab71-7c78-4c41-804a-186817f5fec2.png",
           "a_revisar": [
-            "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
             "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
-          ]
+          ],
+          "sem_piramide": true
         },
         {
           "nome": "Rehab",
@@ -1409,23 +1411,25 @@
           "historia": "Também da coleção Hedonist, é apresentado como um refúgio sensorial para 'reiniciar' o corpo. Bergamota e pimenta-preta brilham sobre lavanda calmante e um toque especiado, apoiados em sândalo cremoso e almíscar aveludado.",
           "fonte_historia": "https://initioparfums.com/products/rehab",
           "piramide": {
-            "topo": [],
-            "coracao": [
-              "bergamota",
+            "topo": [
               "lavanda",
-              "cedro",
-              "patchouli",
-              "sândalo",
-              "hedione",
-              "almíscar"
+              "bergamota"
             ],
-            "fundo": []
+            "coracao": [
+              "cedro",
+              "vetiver",
+              "patchouli"
+            ],
+            "fundo": [
+              "sândalo",
+              "almíscar",
+              "guaiaco"
+            ]
           },
-          "fonte_notas": "Site oficial: https://initioparfums.com/products/rehab (lista 'Main Notes', sem pirâmide)",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Initio-Parfums-Prives/Rehab-50351.html | Site oficial: https://initioparfums.com/products/rehab",
           "foto_recortada": "/fotos/initio/rehab.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/REHAB_MasterProductPackshot_9f388441-9b6b-46c4-b64a-0f619342d822.png",
           "a_revisar": [
-            "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
             "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
           ]
         },
@@ -1436,23 +1440,25 @@
           "historia": "Da coleção Hedonist, gira em torno do palo santo e da sálvia-branca, plantas tidas como protetoras e purificadoras em rituais ligados a xamãs incas, segundo a marca. Bergamota e lavanda acalmam, enquanto a pimenta-preta dá energia à composição.",
           "fonte_historia": "https://initioparfums.com/products/paragon",
           "piramide": {
-            "topo": [],
-            "coracao": [
-              "bergamota",
-              "sálvia-branca",
+            "topo": [
               "lavanda",
+              "sálvia",
+              "bergamota"
+            ],
+            "coracao": [
+              "ameixa",
               "palo santo",
-              "pimenta-preta",
+              "pimenta-preta"
+            ],
+            "fundo": [
               "sândalo",
               "oud"
-            ],
-            "fundo": []
+            ]
           },
-          "fonte_notas": "Site oficial: https://initioparfums.com/products/paragon (lista 'Main Notes', sem pirâmide)",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Initio-Parfums-Prives/Paragon-76580.html | Site oficial: https://initioparfums.com/products/paragon",
           "foto_recortada": "/fotos/initio/paragon.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/PARAGON_MasterProductPackshot_81cd70d3-6a9a-4271-9faa-80edad20e071.png",
           "a_revisar": [
-            "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
             "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
           ]
         },
@@ -1463,22 +1469,24 @@
           "historia": "Da coleção The Carnal Blends, é uma rosa intensa e 'despida', mal vestida de jasmim e fava de baunilha. A marca descreve uma sedução floral que começa tímida e cresce até dominar o rastro, como uma declaração de amor explosiva.",
           "fonte_historia": "https://initioparfums.com/products/atomic-rose",
           "piramide": {
-            "topo": [],
-            "coracao": [
-              "bergamota",
-              "rosa turca",
-              "rosa búlgara",
-              "jasmim",
-              "baunilha",
-              "hedione"
+            "topo": [
+              "pimenta-rosa",
+              "bergamota"
             ],
-            "fundo": []
+            "coracao": [
+              "rosa búlgara",
+              "rosa turca",
+              "jasmim egípcio"
+            ],
+            "fundo": [
+              "baunilha de madagascar",
+              "âmbar"
+            ]
           },
-          "fonte_notas": "Site oficial: https://initioparfums.com/products/atomic-rose (lista 'Main Notes', sem pirâmide)",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Initio-Parfums-Prives/Atomic-Rose-57587.html | Site oficial: https://initioparfums.com/products/atomic-rose",
           "foto_recortada": "/fotos/initio/atomic-rose.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/ATOMICROSE_MasterProductPackshot_0_f241bb2c-4f20-4aa8-a372-34e0959ccfbc.png",
           "a_revisar": [
-            "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
             "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
           ]
         },
@@ -1491,21 +1499,22 @@
           "piramide": {
             "topo": [],
             "coracao": [
-              "flores brancas",
-              "âmbar",
               "baunilha",
+              "âmbar",
+              "castóreo",
+              "couro",
               "almíscar",
-              "castóreo"
+              "flores brancas"
             ],
             "fundo": []
           },
-          "fonte_notas": "Site oficial: https://initioparfums.com/products/absolute-aphrodisiac (lista 'Main Notes', sem pirâmide)",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Initio-Parfums-Prives/Absolute-Aphrodisiac-30989.html | Site oficial: https://initioparfums.com/products/absolute-aphrodisiac",
           "foto_recortada": "/fotos/initio/absolute-aphrodisiac.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/ABSOLUTEAPHRODISIAC_MasterProductPackshot_0_d249252b-f9f9-4c18-aee2-2368739bc42a.png",
           "a_revisar": [
-            "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
             "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
-          ]
+          ],
+          "sem_piramide": true
         },
         {
           "nome": "Blessed Baraka",
@@ -1516,21 +1525,21 @@
           "piramide": {
             "topo": [],
             "coracao": [
-              "flores brancas",
               "âmbar",
               "sândalo",
+              "almíscar",
               "baunilha",
-              "almíscar"
+              "flores brancas"
             ],
             "fundo": []
           },
-          "fonte_notas": "Site oficial: https://initioparfums.com/products/blessed-baraka (lista 'Main Notes', sem pirâmide)",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Initio-Parfums-Prives/Blessed-Baraka-30991.html | Site oficial: https://initioparfums.com/products/blessed-baraka",
           "foto_recortada": "/fotos/initio/blessed-baraka.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/BLESSEDBARAKA_MasterProductPackshot_BlessedBaraka_36174be3-b6a9-4151-b6a2-f71df965b9cb.png",
           "a_revisar": [
-            "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
             "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
-          ]
+          ],
+          "sem_piramide": true
         },
         {
           "nome": "Narcotic Delight",
@@ -1539,23 +1548,28 @@
           "historia": "Da coleção The Carnal Blends, é uma provocação gourmand e sensual. A fava de baunilha é eletrizada por pimenta-rosa, banhada em conhaque e envolta em fumaça de charuto, com um toque suculento de cereja.",
           "fonte_historia": "https://initioparfums.com/products/narcotic-delight",
           "piramide": {
-            "topo": [],
-            "coracao": [
+            "topo": [
               "cereja",
-              "conhaque",
-              "baunilha",
-              "pimenta-preta",
               "pimenta-rosa",
-              "tabaco",
-              "hedione"
+              "pimenta-preta"
             ],
-            "fundo": []
+            "coracao": [
+              "conhaque",
+              "hedione",
+              "rosa"
+            ],
+            "fundo": [
+              "tabaco",
+              "baunilha",
+              "fava tonka",
+              "cedro",
+              "patchouli"
+            ]
           },
-          "fonte_notas": "Site oficial: https://initioparfums.com/products/narcotic-delight (lista 'Main Notes', sem pirâmide)",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Initio-Parfums-Prives/Narcotic-Delight-89368.html | Site oficial: https://initioparfums.com/products/narcotic-delight",
           "foto_recortada": "/fotos/initio/narcotic-delight.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/NARCOTICDELIGHT_MasterProductPackshot_dd8c5e71-6725-4868-a26c-4b8225df9607.png",
           "a_revisar": [
-            "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
             "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
           ]
         },
@@ -1568,23 +1582,23 @@
           "piramide": {
             "topo": [],
             "coracao": [
-              "magnólia",
-              "jasmim",
-              "baunilha",
               "amêndoa",
-              "sândalo",
+              "hedione",
+              "magnólia",
               "heliotrópio",
-              "hedione"
+              "baunilha",
+              "jasmim",
+              "sândalo"
             ],
             "fundo": []
           },
-          "fonte_notas": "Site oficial: https://initioparfums.com/products/high-frequency (lista 'Main Notes', sem pirâmide)",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Initio-Parfums-Prives/High-Frequency-42259.html | Site oficial: https://initioparfums.com/products/high-frequency",
           "foto_recortada": "/fotos/initio/high-frequency.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/HIGHFREQUENCY_MasterProductPackshot_c479e0f8-93e8-4b8c-8772-a2765b764803.png",
           "a_revisar": [
-            "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
             "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
-          ]
+          ],
+          "sem_piramide": true
         }
       ],
       "frasco": "/models/initio_oudforgreatness.glb",
@@ -1604,27 +1618,29 @@
           "historia": "Extrait de parfum criado com o perfumista Jordi Fernandez, nasce da lembrança de provar maracujá no meio de uma floresta de oud. O contraste entre o frescor suculento da fruta e o calor tropical do oud, com rosa turca e açafrão no coração, é inédito segundo a marca; foi eleito Melhor Perfume de Nicho de 2024 pelos leitores da Fragrantica.",
           "fonte_historia": "https://maisoncrivelli.com/en-gb/products/oud-maracuja",
           "piramide": {
-            "topo": [],
-            "coracao": [
-              "acorde de maracujá",
+            "topo": [
+              "maracujá",
+              "notas frutadas",
               "açafrão",
-              "rosa turca",
-              "acorde de oud",
-              "benjoim",
-              "cisto",
-              "acorde de couro",
-              "patchouli",
-              "baunilha",
-              "akigalawood"
+              "rosa turca"
             ],
-            "fundo": []
+            "coracao": [
+              "oud",
+              "benjoim",
+              "patchouli da indonésia"
+            ],
+            "fundo": [
+              "couro",
+              "akigalawood",
+              "âmbar",
+              "baunilha",
+              "ládano"
+            ]
           },
-          "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/oud-maracuja (lista 'Key raw materials', sem pirâmide)",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Maison-Crivelli/Oud-Maracuja-83842.html | Site oficial: https://maisoncrivelli.com/en-gb/products/oud-maracuja",
           "foto_recortada": "/fotos/crivelli/oud-maracuja.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/OM_FACE.png",
-          "a_revisar": [
-            "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
-          ]
+          "a_revisar": []
         },
         {
           "nome": "Hibiscus Mahajád",
@@ -1635,22 +1651,22 @@
           "piramide": {
             "topo": [],
             "coracao": [
+              "hibisco",
               "rosa damascena",
               "baunilha",
-              "couro",
-              "hortelã",
               "cassis",
-              "semente de ambreta",
+              "couro",
+              "hortelã-pimenta",
+              "ambreta",
               "canela"
             ],
             "fundo": []
           },
-          "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/hibiscus-mahajad (lista 'Key raw materials', sem pirâmide)",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Maison-Crivelli/Hibiscus-Mahajad-69069.html | Site oficial: https://maisoncrivelli.com/en-gb/products/hibiscus-mahajad",
           "foto_recortada": "/fotos/crivelli/hibiscus-mahajad.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/HM_FACE.png",
-          "a_revisar": [
-            "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
-          ]
+          "a_revisar": [],
+          "sem_piramide": true
         },
         {
           "nome": "Iris Malikhân",
@@ -1661,24 +1677,26 @@
           "piramide": {
             "topo": [],
             "coracao": [
-              "cipreste",
-              "lentisco",
-              "gálbano",
-              "manteiga de íris",
-              "mimosa",
+              "raiz de íris",
               "baunilha",
-              "acorde de couro",
+              "couro",
+              "gálbano",
+              "lentisco",
               "âmbar",
-              "almíscar"
+              "cipreste",
+              "mimosa",
+              "canela",
+              "pimenta-rosa",
+              "coentro",
+              "xarope de cassis"
             ],
             "fundo": []
           },
-          "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/iris-malikhan (lista 'Key raw materials', sem pirâmide)",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Maison-Crivelli/Iris-Malikhan-62617.html | Site oficial: https://maisoncrivelli.com/en-gb/products/iris-malikhan",
           "foto_recortada": "/fotos/crivelli/iris-malikhan.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/IM_FACE.png",
-          "a_revisar": [
-            "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
-          ]
+          "a_revisar": [],
+          "sem_piramide": true
         },
         {
           "nome": "Papyrus Moléculaire",
@@ -1689,22 +1707,23 @@
           "piramide": {
             "topo": [],
             "coracao": [
-              "coentro",
               "papiro",
-              "sândalo",
               "pimenta-preta",
-              "fava tonka",
+              "resina de elemi",
+              "coentro",
+              "amyris",
+              "olíbano",
+              "sementes de cenoura",
               "tabaco",
-              "acorde de couro"
+              "fava tonka"
             ],
             "fundo": []
           },
-          "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/papyrus-moleculaire (lista 'Key raw materials', sem pirâmide)",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Maison-Crivelli/Papyrus-Moleculaire-59189.html | Site oficial: https://maisoncrivelli.com/en-gb/products/papyrus-moleculaire",
           "foto_recortada": "/fotos/crivelli/papyrus-moleculaire.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/PM_FACE.png",
-          "a_revisar": [
-            "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
-          ]
+          "a_revisar": [],
+          "sem_piramide": true
         },
         {
           "nome": "Santal Volcanique",
@@ -1715,23 +1734,22 @@
           "piramide": {
             "topo": [],
             "coracao": [
-              "gengibre",
-              "cardamomo",
-              "limão-taiti",
               "sândalo",
+              "gengibre",
+              "lima",
+              "cardamomo",
               "cedro",
-              "ylang-ylang",
-              "café",
-              "almíscar"
+              "almíscar",
+              "ylang ylang",
+              "café"
             ],
             "fundo": []
           },
-          "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/santal-volcanique (lista 'Key raw materials', sem pirâmide)",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Maison-Crivelli/Santal-Volcanique-53871.html | Site oficial: https://maisoncrivelli.com/en-gb/products/santal-volcanique",
           "foto_recortada": "/fotos/crivelli/santal-volcanique.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/SV_FACE.png",
-          "a_revisar": [
-            "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
-          ]
+          "a_revisar": [],
+          "sem_piramide": true
         },
         {
           "nome": "Citrus Batikanga",
@@ -1740,23 +1758,25 @@
           "historia": "Eau de parfum assinado por Bertrand Duchaufour, leva ao caos de um mercado tropical sob tecidos coloridos, onde se bebe suco de cítricos com um toque de pimenta. A bergamota especiada contrasta com vetiver e mirra; o nome junta 'batik' (técnica de tingimento de Java) e 'kanga' (tecidos coloridos).",
           "fonte_historia": "https://maisoncrivelli.com/en-gb/products/citrus-batikanga",
           "piramide": {
-            "topo": [],
-            "coracao": [
+            "topo": [
               "bergamota",
-              "laranja amarga",
-              "pimenta-chili",
-              "vetiver",
-              "cedro",
-              "mirra"
+              "cardamomo"
             ],
-            "fundo": []
+            "coracao": [
+              "pimenta-malagueta",
+              "pomelo",
+              "ruibarbo"
+            ],
+            "fundo": [
+              "vetiver",
+              "mirra",
+              "feno grego"
+            ]
           },
-          "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/citrus-batikanga (lista 'Key raw materials', sem pirâmide)",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Maison-Crivelli/Citrus-Batikanga-56907.html | Site oficial: https://maisoncrivelli.com/en-gb/products/citrus-batikanga",
           "foto_recortada": "/fotos/crivelli/citrus-batikanga.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/CB_FACE.png",
-          "a_revisar": [
-            "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
-          ]
+          "a_revisar": []
         },
         {
           "nome": "Rose Saltifolia",
@@ -1767,20 +1787,22 @@
           "piramide": {
             "topo": [],
             "coracao": [
-              "laranja sanguínea",
-              "pimenta-rosa",
-              "rosa centifolia",
+              "rosa",
+              "água do mar",
+              "sal marinho",
               "alga marinha",
-              "cashmeran"
+              "almíscar",
+              "pimenta-rosa",
+              "areia",
+              "notas amadeiradas"
             ],
             "fundo": []
           },
-          "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/rose-saltifolia (lista 'Key raw materials', sem pirâmide)",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Maison-Crivelli/Rose-SaltifOlia-53868.html | Site oficial: https://maisoncrivelli.com/en-gb/products/rose-saltifolia",
           "foto_recortada": "/fotos/crivelli/rose-saltifolia.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/RS_FACE.png",
-          "a_revisar": [
-            "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
-          ]
+          "a_revisar": [],
+          "sem_piramide": true
         },
         {
           "nome": "Tubéreuse Astrale",
@@ -1789,24 +1811,22 @@
           "historia": "Extrait de parfum de Quentin Bisch, apontado pela marca como a criação mais pessoal de Thibaud Crivelli. Evoca uma noite de verão com tuberosas perfumando o ar sob a Via Láctea e estrelas cadentes, contrastando a tuberosa atalcada com a maciez de um couro tipo camurça.",
           "fonte_historia": "https://maisoncrivelli.com/en-gb/products/tubereuse-astrale",
           "piramide": {
-            "topo": [],
-            "coracao": [
-              "canela",
-              "tuberosa",
-              "osmanthus",
-              "semente de cenoura",
-              "cisto",
-              "acorde de couro",
-              "almíscar"
+            "topo": [
+              "canela"
             ],
-            "fundo": []
+            "coracao": [
+              "tuberosa",
+              "osmanthus"
+            ],
+            "fundo": [
+              "almíscar",
+              "baunilha"
+            ]
           },
-          "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/tubereuse-astrale (lista 'Key raw materials', sem pirâmide)",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Maison-Crivelli/Tubereuse-Astrale-90733.html | Site oficial: https://maisoncrivelli.com/en-gb/products/tubereuse-astrale",
           "foto_recortada": "/fotos/crivelli/tubereuse-astrale.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/TA_FACE.png",
-          "a_revisar": [
-            "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
-          ]
+          "a_revisar": []
         },
         {
           "nome": "Oud Cadenza",
@@ -1815,26 +1835,40 @@
           "historia": "Extrait de parfum que transporta para uma festa noturna num palmeiral distante, com percussão, tochas acesas e gente dançando. Combina a energia do açúcar de cana tostado, a maciez de tâmaras cristalizadas e a força do oud; 'cadenza' lembra o ritmo musical dessa celebração.",
           "fonte_historia": "https://maisoncrivelli.com/en-gb/products/oud-cadenza",
           "piramide": {
-            "topo": [],
-            "coracao": [
-              "cardamomo",
-              "canela",
+            "topo": [
               "açafrão",
-              "acorde de oud",
-              "davana",
-              "manteiga de cacau",
-              "baunilha",
-              "patchouli",
-              "fava tonka tostada",
-              "mirra"
+              "canela",
+              "cardamomo",
+              "noz-moscada",
+              "gengibre",
+              "pimenta-rosa"
             ],
-            "fundo": []
+            "coracao": [
+              "oud",
+              "tâmaras",
+              "caramelo",
+              "cana-de-açúcar",
+              "incenso",
+              "madeira ambarada",
+              "mirra",
+              "davana"
+            ],
+            "fundo": [
+              "baunilha de madagascar",
+              "manteiga de cacau",
+              "fava tonka",
+              "couro",
+              "benjoim",
+              "almíscar",
+              "patchouli",
+              "ládano",
+              "mate"
+            ]
           },
-          "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/oud-cadenza (lista 'Key raw materials', sem pirâmide)",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Maison-Crivelli/Oud-Cadenza-95195.html | Site oficial: https://maisoncrivelli.com/en-gb/products/oud-cadenza",
           "foto_recortada": "/fotos/crivelli/oud-cadenza.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/OC_FACE.png",
           "a_revisar": [
-            "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
             "perfumista não confirmado: a página não traz 'in collaboration with'; 'Jordi Fernandez' aparece só como etiqueta (tag) do produto"
           ]
         },
@@ -1847,22 +1881,21 @@
           "piramide": {
             "topo": [],
             "coracao": [
-              "acorde de gardênia",
-              "acorde de pêssego branco",
               "patchouli",
-              "sândalo",
+              "pêssego branco",
               "baunilha",
               "benjoim",
-              "acorde de couro"
+              "gardênia",
+              "sândalo",
+              "couro"
             ],
             "fundo": []
           },
-          "fonte_notas": "Site oficial: https://maisoncrivelli.com/en-gb/products/patchouli-magnetik (lista 'Key raw materials', sem pirâmide)",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Maison-Crivelli/Patchouli-Magnetik-71759.html | Site oficial: https://maisoncrivelli.com/en-gb/products/patchouli-magnetik",
           "foto_recortada": "/fotos/crivelli/patchouli-magnetik.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0948/6018/1769/files/PK_FACE.png",
-          "a_revisar": [
-            "sem pirâmide oficial: o site lista só as 'matérias-primas-chave', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada"
-          ]
+          "a_revisar": [],
+          "sem_piramide": true
         }
       ],
       "frasco": "/models/crivelli_oudmaracuja.glb",
@@ -1882,25 +1915,27 @@
           "historia": "Francis Kurkdjian criou o perfume para os 250 anos da cristaleria francesa Baccarat, inspirado no momento em que o cristal fundido com ouro, a 540 °C, ganha um vermelho intenso. É um floral ambarado luminoso e aéreo, que lembra açúcar caramelizado, e virou uma das assinaturas mais reconhecíveis da casa.",
           "fonte_historia": "https://mecca.com/en-nz/maison-francis-kurkdjian/baccarat-rouge-540-eau-de-parfum-V-023388",
           "piramide": {
-            "topo": [],
-            "coracao": [
-              "jasmim",
+            "topo": [
               "açafrão",
-              "hedione",
-              "cedro",
-              "etil maltol",
-              "ambroxan"
+              "jasmim"
             ],
-            "fundo": []
+            "coracao": [
+              "madeira ambarada",
+              "âmbar-cinzento",
+              "hedione"
+            ],
+            "fundo": [
+              "resina de abeto",
+              "cedro",
+              "açúcar",
+              "ambroxan",
+              "musgo de carvalho"
+            ]
           },
-          "fonte_notas": "Loja (Mecca): https://mecca.com/en-nz/maison-francis-kurkdjian/baccarat-rouge-540-eau-de-parfum-V-023388 | a revisar",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Maison-Francis-Kurkdjian/Baccarat-Rouge-540-33519.html",
           "foto_recortada": "/fotos/mfk/baccarat-rouge-540.webp",
           "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-023388-I-023388-M1-MaisonFrancisKurkdjian-BaccaratRouge540EDP-Rj9UZFsLQY0vLcXAMksQ.jpg",
-          "a_revisar": [
-            "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
-            "Site oficial (franciskurkdjian.com) bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca. Conferir no site oficial.",
-            "Na busca, a Harrods aparece com pirâmide topo jasmim + açafrão / coração cedro / fundo acorde de âmbar-gris, mas não consegui abrir a página para confirmar."
-          ]
+          "a_revisar": []
         },
         {
           "nome": "Baccarat Rouge 540 Extrait",
@@ -1909,25 +1944,27 @@
           "historia": "Versão mais profunda e intensa do Baccarat Rouge 540, também inspirada na alquimia da fabricação do cristal Baccarat. Gira em torno do jasmim grandiflorum, em contraste com almíscar ambarado, madeiras cremosas e açafrão, e vem num frasco vermelho cor de rubi.",
           "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/baccarat-rouge-extrait-de-parfum-70ml-I-030120/",
           "piramide": {
-            "topo": [],
-            "coracao": [
-              "cashmeran",
-              "ambroxan",
-              "jasmim",
-              "açafrão",
-              "almíscar",
-              "cedro",
-              "amêndoa"
+            "topo": [
+              "amêndoa amarga",
+              "açafrão"
             ],
-            "fundo": []
+            "coracao": [
+              "jasmim egípcio",
+              "cedro da virgínia"
+            ],
+            "fundo": [
+              "âmbar-cinzento",
+              "notas amadeiradas",
+              "almíscar",
+              "ambroxan",
+              "cashmeran"
+            ]
           },
-          "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/baccarat-rouge-extrait-de-parfum-70ml-I-030120/ | a revisar",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Maison-Francis-Kurkdjian/Baccarat-Rouge-540-Extrait-de-Parfum-46066.html",
           "foto_recortada": "/fotos/mfk/baccarat-rouge-540-extrait.webp",
           "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-030120-I-030120-M1-MaisonFrancisKurkdjian-BaccaratRouge540Extrait-94y1qkJTIKjnExF06ofbg.jpg",
           "a_revisar": [
-            "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
-            "Nome oficial completo: 'Baccarat Rouge 540 Extrait de parfum'.",
-            "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
+            "Nome oficial completo: 'Baccarat Rouge 540 Extrait de parfum'."
           ]
         },
         {
@@ -1937,24 +1974,24 @@
           "historia": "Forma um par com a versão Silver: os dois usam os mesmos ingredientes em dosagens diferentes, o que dá a cada um uma personalidade própria. O Gold é o lado quente, luminoso e floral, quase gourmand, em que se destacam a baunilha cremosa e o âmbar amadeirado.",
           "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/gentle-fluidity-gold-eau-de-parfum-70ml-I-065127/",
           "piramide": {
-            "topo": [],
+            "topo": [
+              "bagas de zimbro",
+              "noz-moscada"
+            ],
             "coracao": [
-              "baunilha",
-              "âmbar",
-              "almíscar",
-              "zimbro",
-              "noz-moscada",
               "coentro"
             ],
-            "fundo": []
+            "fundo": [
+              "baunilha",
+              "almíscar",
+              "caramelo",
+              "madeira ambarada"
+            ]
           },
-          "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/gentle-fluidity-gold-eau-de-parfum-70ml-I-065127/ | a revisar",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Maison-Francis-Kurkdjian/Gentle-Fluidity-Gold-53401.html",
           "foto_recortada": "/fotos/mfk/gentle-fluidity-gold.webp",
           "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-065127-I-065127-M1-MaisonFrancisKurkdjian-GentleFluidityEDP-5prQRHgASHyK228vM7qow.jpg",
-          "a_revisar": [
-            "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
-            "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
-          ]
+          "a_revisar": []
         },
         {
           "nome": "Gentle Fluidity Silver",
@@ -1963,24 +2000,27 @@
           "historia": "É a metade mais fresca do par Gentle Fluidity, feita com os mesmos ingredientes da versão Gold em proporções diferentes. Viva, aromática e fresca, coloca em primeiro plano o tempero da noz-moscada e o brilho do zimbro.",
           "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/gentle-fluidity-silver-eau-de-parfum-70ml-I-035673/",
           "piramide": {
-            "topo": [],
-            "coracao": [
-              "baunilha",
-              "âmbar",
-              "almíscar",
-              "zimbro",
+            "topo": [
+              "bagas de zimbro",
               "noz-moscada",
+              "bergamota",
+              "abacaxi"
+            ],
+            "coracao": [
               "coentro"
             ],
-            "fundo": []
+            "fundo": [
+              "almíscar",
+              "notas amadeiradas",
+              "cedro",
+              "âmbar",
+              "baunilha"
+            ]
           },
-          "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/gentle-fluidity-silver-eau-de-parfum-70ml-I-035673/ | a revisar",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Maison-Francis-Kurkdjian/Gentle-Fluidity-Silver-53400.html",
           "foto_recortada": "/fotos/mfk/gentle-fluidity-silver.webp",
           "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-035673-I-035673-M1-MaisonFrancisKurkdjian-GentleFluiditySilver-rcd1WA2ETO6jNrgPIcCUbA.jpg",
-          "a_revisar": [
-            "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
-            "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
-          ]
+          "a_revisar": []
         },
         {
           "nome": "Grand Soir",
@@ -1989,23 +2029,26 @@
           "historia": "Pensado como um perfume da noite que evoca Paris, a Cidade Luz, é quente, radiante e romântico. Funciona como o par noturno do Petit Matin, a criação da casa voltada para o dia.",
           "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/grand-soir-eau-de-parfum-70ml-I-057494/",
           "piramide": {
-            "topo": [],
-            "coracao": [
-              "ládano",
-              "fava tonka",
-              "baunilha",
-              "âmbar",
-              "benjoim"
+            "topo": [
+              "ládano espanhol",
+              "laranja"
             ],
-            "fundo": []
+            "coracao": [
+              "lavanda",
+              "benjoim de sião"
+            ],
+            "fundo": [
+              "âmbar",
+              "baunilha",
+              "fava tonka",
+              "almíscar",
+              "cedro"
+            ]
           },
-          "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/grand-soir-eau-de-parfum-70ml-I-057494/ | a revisar",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Maison-Francis-Kurkdjian/Grand-Soir-40816.html",
           "foto_recortada": "/fotos/mfk/grand-soir.webp",
           "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-057494-I-057494-M1-MaisonFrancisKurkdjian-GrandSoirEDP-2MRKPlOTuyG3JoeNnbATw.jpg",
-          "a_revisar": [
-            "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
-            "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
-          ]
+          "a_revisar": []
         },
         {
           "nome": "Oud Satin Mood",
@@ -2014,24 +2057,27 @@
           "historia": "Uma interpretação livre da madeira de oud, matéria-prima rara e preciosa, pensada para ser usada sobre a pele como um tecido acetinado. Um acorde de violeta conduz ao oud, que se mistura à rosa damascena, e tudo pousa numa base rica de baunilha e âmbar.",
           "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/oud-satin-mood-eau-de-parfum-70ml-I-027555/",
           "piramide": {
-            "topo": [],
-            "coracao": [
+            "topo": [
+              "rosa búlgara",
               "violeta",
+              "morango"
+            ],
+            "coracao": [
+              "rosa turca"
+            ],
+            "fundo": [
               "oud",
-              "rosa damascena",
               "baunilha",
               "âmbar",
-              "benjoim"
-            ],
-            "fundo": []
+              "benjoim",
+              "caramelo",
+              "cedro"
+            ]
           },
-          "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/oud-satin-mood-eau-de-parfum-70ml-I-027555/ | a revisar",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Maison-Francis-Kurkdjian/Oud-Satin-Mood-30352.html",
           "foto_recortada": "/fotos/mfk/oud-satin-mood.webp",
           "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-027555-I-027555-M1-MaisonFrancisKurkdjian-OudSatinMoodEDP-OJo3cUyNSOvcGvlIhAYSA.jpg",
-          "a_revisar": [
-            "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'. A loja lista 'acorde de baunilha e âmbar' como uma nota só; aqui ficou separado em baunilha e âmbar.",
-            "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
-          ]
+          "a_revisar": []
         },
         {
           "nome": "Oud Silk Mood",
@@ -2040,26 +2086,24 @@
           "historia": "A descrição o compara a uma seda crua multicolorida: é um oud leve e arejado. A madeira de oud se junta ao absoluto de rosa e à bergamota num floral amadeirado de rastro fresco, que equilibra influências do Oriente e do Ocidente.",
           "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/oud-silk-mood-eau-de-parfum-V-851244",
           "piramide": {
-            "topo": [],
-            "coracao": [
-              "oud",
-              "bergamota",
+            "topo": [
+              "rosa búlgara",
               "camomila",
-              "rosa",
-              "hedione",
-              "guaiaco",
-              "papiro"
+              "bergamota"
             ],
-            "fundo": []
+            "coracao": [
+              "guaiaco",
+              "hedione"
+            ],
+            "fundo": [
+              "oud",
+              "papiro"
+            ]
           },
-          "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/oud-silk-mood-eau-de-parfum-V-851244 | a revisar",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Maison-Francis-Kurkdjian/Oud-Silk-Mood-48456.html",
           "foto_recortada": "/fotos/mfk/oud-silk-mood.webp",
           "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-031098-I-031098-M1-MaisonFrancisKurkdjian-OudSilkMoodEDP-WcqQ7rArQ4qoPFmXcrFGcg.jpg",
-          "a_revisar": [
-            "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
-            "As notas divergem entre lojas (pela busca, Harrods e Cult Beauty citam também açafrão e patchouli, com pirâmides diferentes entre si).",
-            "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
-          ]
+          "a_revisar": []
         },
         {
           "nome": "Amyris Homme",
@@ -2068,26 +2112,27 @@
           "historia": "Versão masculina do par construído em torno da amyris e da essência de íris. Fresco e amadeirado, combina tangerina e alecrim aromáticos, aquecidos por um absoluto de fava tonka.",
           "fonte_historia": "https://www.mecca.com/en-au/maison-francis-kurkdjian/amyris-homme-eau-de-toilette-70ml-I-058084/",
           "piramide": {
-            "topo": [],
+            "topo": [
+              "mandarina siciliana",
+              "alecrim"
+            ],
             "coracao": [
-              "alecrim",
-              "tangerina",
-              "coco",
-              "café",
+              "amyris",
               "íris",
-              "chocolate",
+              "chocolate ao leite",
+              "coco",
+              "café"
+            ],
+            "fundo": [
               "fava tonka",
               "oud"
-            ],
-            "fundo": []
+            ]
           },
-          "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/amyris-homme-eau-de-toilette-70ml-I-058084/ | a revisar",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Maison-Francis-Kurkdjian/Amyris-Homme-15566.html",
           "foto_recortada": "/fotos/mfk/amyris-homme.webp",
           "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-058084-I-058084-M1-MaisonFrancisKurkdjian-AmyrisHommeEDT-Toi8julTS4KXKddVuklcqg.jpg",
           "a_revisar": [
-            "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
-            "A lista da Mecca para o Eau de Toilette inclui coco, café, chocolate e oud, que destoam da descrição (talvez sejam de outra versão, como o Extrait). Conferir antes de publicar.",
-            "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
+            "A lista da Mecca para o Eau de Toilette inclui coco, café, chocolate e oud, que destoam da descrição (talvez sejam de outra versão, como o Extrait). Conferir antes de publicar."
           ]
         },
         {
@@ -2100,22 +2145,22 @@
             "topo": [],
             "coracao": [
               "lírio-do-vale",
+              "limão de amalfi",
               "bergamota",
-              "limão",
-              "laranja",
               "almíscar",
-              "flor de laranjeira"
+              "flor de laranjeira",
+              "laranja",
+              "notas amadeiradas"
             ],
             "fundo": []
           },
-          "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/aqua-universalis-eau-de-toilette-200ml-I-057491/ | a revisar",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Maison-Francis-Kurkdjian/Aqua-Universalis-6804.html",
           "foto_recortada": "/fotos/mfk/aqua-universalis.webp",
           "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-057491-I-057491-M1-MaisonFrancisKurkdijan-AquaUniversalis200ml-WLvXO24lfk29af2WOLL25Q.jpg",
           "a_revisar": [
-            "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
-            "A foto é do frasco de 200 ml (mais alto e estreito que os de 70 ml dos outros).",
-            "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
-          ]
+            "A foto é do frasco de 200 ml (mais alto e estreito que os de 70 ml dos outros)."
+          ],
+          "sem_piramide": true
         },
         {
           "nome": "Masculin Pluriel",
@@ -2126,22 +2171,20 @@
           "piramide": {
             "topo": [],
             "coracao": [
-              "patchouli",
-              "vetiver",
-              "couro",
-              "cedro",
               "lavanda",
-              "toranja"
+              "vetiver",
+              "patchouli",
+              "cedro",
+              "couro",
+              "notas amadeiradas"
             ],
             "fundo": []
           },
-          "fonte_notas": "Loja (Mecca): https://www.mecca.com/en-au/maison-francis-kurkdjian/masculin-pluriel-eau-de-toilette-I-061094/ | a revisar",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Maison-Francis-Kurkdjian/Masculin-Pluriel-26252.html",
           "foto_recortada": "/fotos/mfk/masculin-pluriel.webp",
           "fonte_foto": "https://contenthub-delivery.mecca.com/api/public/content/I-061094-I-061094-M1-MaisonFrancisKurkdjian-MasculinPluriel-RyoBLDQzTan3mLV3TCzRw.jpg",
-          "a_revisar": [
-            "Sem pirâmide oficial: a loja só lista as notas, então todas foram para 'coracao'.",
-            "Site oficial bloqueia robôs e a Fragrantica também bloqueou; história, notas e foto vieram da loja Mecca."
-          ]
+          "a_revisar": [],
+          "sem_piramide": true
         }
       ],
       "frasco": "/models/mfk_baccaratrouge540.glb",
@@ -2190,26 +2233,27 @@
           "fonte_historia": "https://nishane.com/product/ani/",
           "piramide": {
             "topo": [
+              "gengibre",
               "bergamota",
-              "gengibre azul",
-              "notas verdes",
-              "pimenta-rosa"
+              "pimenta-rosa",
+              "notas verdes"
             ],
             "coracao": [
-              "botão de cassis",
               "cardamomo",
+              "groselha preta",
               "rosa turca"
             ],
             "fundo": [
-              "âmbar-cinzento",
+              "baunilha",
               "benjoim",
-              "cedro",
-              "almíscar",
               "sândalo",
-              "baunilha"
+              "cedro",
+              "patchouli",
+              "âmbar-cinzento",
+              "almíscar"
             ]
           },
-          "fonte_notas": "Site oficial: https://nishane.com/product/ani/",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Nishane/Ani-54785.html | Site oficial: https://nishane.com/product/ani/",
           "foto_recortada": "/fotos/nishane/ani.webp",
           "fonte_foto": "https://nishane.com/wp-content/uploads/2022/09/a-50ml-24-ANI.jpg",
           "a_revisar": [
@@ -2305,27 +2349,35 @@
           "fonte_historia": "https://nishane.com/product/ani-x/",
           "piramide": {
             "topo": [
+              "limão",
+              "gengibre",
               "bergamota",
-              "gengibre azul",
-              "melão"
+              "melão",
+              "cardamomo",
+              "notas aquáticas",
+              "pimenta-rosa"
             ],
             "coracao": [
-              "botão de cassis",
               "lavanda",
-              "rosa turca"
+              "maçã verde",
+              "patchouli",
+              "groselha preta",
+              "sálvia",
+              "rosa"
             ],
             "fundo": [
-              "âmbar-cinzento",
+              "baunilha",
               "madeira de cashmere",
-              "baunilha"
+              "sândalo",
+              "cedro",
+              "almíscar branco",
+              "âmbar-cinzento"
             ]
           },
-          "fonte_notas": "Site oficial: https://nishane.com/product/ani-x/",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Nishane/Ani-X-80464.html | Site oficial: https://nishane.com/product/ani-x/",
           "foto_recortada": "/fotos/nishane/ani-x.webp",
           "fonte_foto": "https://nishane.com/wp-content/uploads/2023/04/ANI-X-Collection-Packshot.jpg",
-          "a_revisar": [
-            "A própria página oficial é inconsistente: a seção 'Olfactive Notes' (usada aqui) difere da aba 'Description', que lista notas a mais (ex.: cardamomo, sálvia, patchouli, sândalo)."
-          ]
+          "a_revisar": []
         },
         {
           "nome": "Nefs",
@@ -2337,25 +2389,32 @@
             "topo": [
               "mel",
               "açafrão",
-              "violeta"
+              "figo",
+              "violeta",
+              "sálvia"
             ],
             "coracao": [
-              "jasmim",
+              "rosa",
               "osmanthus",
-              "rosa"
+              "noz-moscada",
+              "jasmim",
+              "gerânio"
             ],
             "fundo": [
-              "âmbar",
               "oud",
-              "uísque"
+              "whiskey",
+              "baunilha",
+              "couro",
+              "âmbar",
+              "canela",
+              "bálsamo de gurjan",
+              "cedro"
             ]
           },
-          "fonte_notas": "Site oficial: https://nishane.com/product/nefs/",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Nishane/Nefs-54786.html | Site oficial: https://nishane.com/product/nefs/",
           "foto_recortada": "/fotos/nishane/nefs.webp",
           "fonte_foto": "https://nishane.com/wp-content/uploads/2022/09/a-50ml-16-NEFS.jpg",
-          "a_revisar": [
-            "A própria página oficial é inconsistente: a seção 'Olfactive Notes' (usada aqui) difere da aba 'Description', que cita outras notas (ex.: sálvia, figo, gerânio, noz-moscada, gurjum)."
-          ]
+          "a_revisar": []
         },
         {
           "nome": "Tero",
@@ -2421,29 +2480,27 @@
           "fonte_historia": "https://www.niche-beauty.com/en-gb/products/nishane-sultan-vetiver/673-003 | https://www.luckyscent.com/products/sultan-vetiver-by-nishane",
           "piramide": {
             "topo": [
-              "vetiver de java",
-              "absinto",
-              "pimenta-rosa",
-              "bergamota"
+              "óleo de vetiver java",
+              "anis",
+              "bergamota",
+              "pimenta"
             ],
             "coracao": [
-              "vetiver bourbon",
+              "vetiver de bourbon",
               "vetiver do haiti",
-              "neroli",
+              "néroli",
               "fava tonka"
             ],
             "fundo": [
-              "amberwood",
+              "vetiver",
               "couro",
-              "vetiver do brasil"
+              "âmbar"
             ]
           },
-          "fonte_notas": "Loja (Niche Beauty): https://www.niche-beauty.com/en-gb/products/nishane-sultan-vetiver/673-003 | a revisar",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Nishane/Sultan-Vetiver-30574.html",
           "foto_recortada": "/fotos/nishane/sultan-vetiver.webp",
           "fonte_foto": "https://media.niche-beauty.com/images/generated/det/39/33/nishane-sultan-vetiver.jpg",
           "a_revisar": [
-            "Não achei página do Sultan Vetiver no site oficial (nishane.com/product/sultan-vetiver/ cai na listagem geral; talvez tenha saído do catálogo do site). História e notas vieram de lojas (Niche Beauty e Luckyscent); conferir com Fragrantica, que bloqueou acesso automatizado.",
-            "Na pirâmide da loja, 'Schinus Mole' foi traduzido como pimenta-rosa.",
             "Foto de loja (Niche Beauty), não do site oficial, e pequena (500 px de altura)."
           ]
         }
@@ -3001,23 +3058,21 @@
             ],
             "coracao": [
               "notas amadeiradas",
-              "notas verdes",
-              "lírio-do-vale"
+              "lírio-do-vale",
+              "notas verdes"
             ],
             "fundo": [
-              "sândalo",
               "almíscar",
-              "âmbar",
               "vetiver",
-              "patchouli"
+              "patchouli",
+              "sândalo",
+              "âmbar"
             ]
           },
-          "fonte_notas": "a revisar (loja: https://www.justmylook.com/products/sospiro-cadenza-eau-de-parfum-100ml)",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Sospiro-Perfumes/Cadenza-75929.html",
           "foto_recortada": "/fotos/sospiro/cadenza.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0844/3861/4342/files/SOSP0009_d855b35e-dd25-418c-ad22-294f0e6daf06.png?v=1786629449",
           "a_revisar": [
-            "Cadenza não está mais na loja oficial da Sospiro (busca e /products/cadenza retornam nada); história, notas e foto vêm da loja Just My Look, não de fonte oficial.",
-            "Fragrantica e Parfumo bloquearam o acesso automatizado (403); notas não conferidas lá. A pirâmide da loja bate com a de outras lojas vistas na busca.",
             "Foto de loja, fundo branco; a ponta da tampa encosta na borda superior."
           ]
         },
@@ -3161,17 +3216,27 @@
           "historia": "Da coleção Join the Club, Torino21 se inspira no tênis profissional e no clima elétrico antes de uma partida de alto nível: concentração dos rivais e expectativa da torcida. É um perfume fresco e revigorante que une perfumaria e emoção esportiva.",
           "fonte_historia": "https://www.xerjoff.com/products/torino21-eau-de-parfum",
           "piramide": {
-            "topo": [],
-            "coracao": [],
-            "fundo": []
+            "topo": [
+              "hortelã",
+              "limão",
+              "manjericão",
+              "tomilho"
+            ],
+            "coracao": [
+              "groselha preta",
+              "alecrim",
+              "lavanda",
+              "jasmim"
+            ],
+            "fundo": [
+              "almíscar",
+              "verbena"
+            ]
           },
-          "fonte_notas": "a revisar",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Xerjoff/Torino21-70424.html | a Xerjoff não divulga as notas oficialmente",
           "foto_recortada": "/fotos/xerjoff/torino21.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-torino21-eau-de-parfum-50ml.png?v=1746189336",
-          "a_revisar": [
-            "Notas: a Xerjoff mantém em segredo as notas da coleção Join the Club (dito no site oficial). As etiquetas da página citam lavanda, limão e menta, mas não há pirâmide.",
-            "Fragrantica e Parfumo bloquearam o acesso automatizado (403); pirâmide não conferida."
-          ]
+          "a_revisar": []
         },
         {
           "nome": "Alexandria II",
@@ -3212,16 +3277,20 @@
           "fonte_historia": "https://www.xerjoff.com/products/40-knots-eau-de-parfum",
           "piramide": {
             "topo": [],
-            "coracao": [],
+            "coracao": [
+              "notas amadeiradas",
+              "cedro",
+              "sal",
+              "água do mar",
+              "notas verdes"
+            ],
             "fundo": []
           },
-          "fonte_notas": "a revisar",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Xerjoff/40-Knots-16445.html | a Xerjoff não divulga as notas oficialmente",
           "foto_recortada": "/fotos/xerjoff/40-knots.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-40knots-eau-de-parfum-50ml.png?v=1747723894",
-          "a_revisar": [
-            "Notas: a Xerjoff mantém em segredo as notas da coleção Join the Club (dito no site oficial); a página só indica perfil amadeirado/oriental e etiquetas aromático e marinho.",
-            "Fragrantica e Parfumo bloquearam o acesso automatizado (403); pirâmide não conferida."
-          ]
+          "a_revisar": [],
+          "sem_piramide": true
         },
         {
           "nome": "Renaissance",
@@ -3321,16 +3390,20 @@
           "fonte_historia": "https://www.xerjoff.com/products/ivory-route-eau-de-parfum",
           "piramide": {
             "topo": [],
-            "coracao": [],
+            "coracao": [
+              "notas especiadas",
+              "sândalo",
+              "pimenta-da-jamaica",
+              "patchouli",
+              "manjericão"
+            ],
             "fundo": []
           },
-          "fonte_notas": "a revisar",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Xerjoff/Ivory-Route-16442.html | a Xerjoff não divulga as notas oficialmente",
           "foto_recortada": "/fotos/xerjoff/ivory-route.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-ivoryroute-eau-de-parfum-50ml.png?v=1747736919",
-          "a_revisar": [
-            "Notas: a Xerjoff mantém em segredo as notas da coleção Join the Club (dito no site oficial); a página só indica perfil oriental, amadeirado e especiado.",
-            "Fragrantica e Parfumo bloquearam o acesso automatizado (403); pirâmide não conferida."
-          ]
+          "a_revisar": [],
+          "sem_piramide": true
         },
         {
           "nome": "More Than Words",
@@ -3340,16 +3413,23 @@
           "fonte_historia": "https://www.xerjoff.com/products/more-than-words-eau-de-parfum",
           "piramide": {
             "topo": [],
-            "coracao": [],
+            "coracao": [
+              "oud",
+              "notas frutadas",
+              "notas florais",
+              "notas orientais",
+              "âmbar-cinzento",
+              "notas amadeiradas",
+              "olíbano",
+              "ládano"
+            ],
             "fundo": []
           },
-          "fonte_notas": "a revisar",
+          "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Xerjoff/More-Than-Words-16450.html | a Xerjoff não divulga as notas oficialmente",
           "foto_recortada": "/fotos/xerjoff/more-than-words.webp",
           "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-morethanwords-eau-de-parfum-50ml.png?v=1747738061",
-          "a_revisar": [
-            "Notas: a Xerjoff mantém em segredo as notas da coleção Join the Club (dito no site oficial); a página só indica perfil amadeirado/floral e etiqueta de rosa.",
-            "Fragrantica e Parfumo bloquearam o acesso automatizado (403); pirâmide não conferida."
-          ]
+          "a_revisar": [],
+          "sem_piramide": true
         }
       ],
       "frasco": "/models/xerjoff_erbapura.glb",

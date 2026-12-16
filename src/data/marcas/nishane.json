@@ -12,9 +12,21 @@
       "historia": "Homenagem a Hacivat, personagem clássico do teatro de sombras turco, lembrado pela elegância e pela esperteza. A toranja traduz a vivacidade do personagem e o abacaxi, seu temperamento ensolarado, enquanto madeiras claras e modernas completam o retrato com uma energia contemporânea.",
       "fonte_historia": "https://nishane.com/product/hacivat/",
       "piramide": {
-        "topo": ["bergamota", "toranja", "abacaxi"],
-        "coracao": ["cedro", "jasmim", "patchouli"],
-        "fundo": ["Clearwood", "Dry Timberwood", "musgo de carvalho"]
+        "topo": [
+          "bergamota",
+          "toranja",
+          "abacaxi"
+        ],
+        "coracao": [
+          "cedro",
+          "jasmim",
+          "patchouli"
+        ],
+        "fundo": [
+          "Clearwood",
+          "Dry Timberwood",
+          "musgo de carvalho"
+        ]
       },
       "fonte_notas": "Site oficial: https://nishane.com/product/hacivat/",
       "foto_recortada": "/fotos/nishane/hacivat.webp",
@@ -28,11 +40,28 @@
       "historia": "Leva o nome da antiga cidade de Ani, cujas ruínas são Patrimônio Mundial da UNESCO, e tira dos tons dourados e avermelhados do lugar a sua inspiração. É a primeira criação da coleção No Boundaries, que celebra a herança cultural compartilhada para além das fronteiras, em especial entre turcos e armênios. O resultado é um âmbar quente e romântico.",
       "fonte_historia": "https://nishane.com/product/ani/",
       "piramide": {
-        "topo": ["bergamota", "gengibre azul", "notas verdes", "pimenta-rosa"],
-        "coracao": ["botão de cassis", "cardamomo", "rosa turca"],
-        "fundo": ["âmbar-gris", "benjoim", "cedro", "almíscar", "sândalo", "baunilha"]
+        "topo": [
+          "Gengibre",
+          "Bergamota",
+          "Pimenta Rosa",
+          "Notas Verdes"
+        ],
+        "coracao": [
+          "Cardamomo",
+          "Groselha Preta",
+          "Rosa Turca"
+        ],
+        "fundo": [
+          "Baunilha",
+          "Benjoim",
+          "Sândalo",
+          "Cedro",
+          "Patchouli",
+          "Âmbar Cinzento",
+          "Almíscar"
+        ]
       },
-      "fonte_notas": "Site oficial: https://nishane.com/product/ani/",
+      "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Nishane/Ani-54785.html | Site oficial: https://nishane.com/product/ani/",
       "foto_recortada": "/fotos/nishane/ani.webp",
       "fonte_foto": "https://nishane.com/wp-content/uploads/2022/09/a-50ml-24-ANI.jpg",
       "a_revisar": [
@@ -46,9 +75,21 @@
       "historia": "Faz parte da coleção Rumi e tira o nome de um verso do poeta sobre falar com alguém de cem maneiras silenciosas. É um floral cremoso e gourmand, com gardênia, tuberosa e íris envoltas em baunilha e sândalo, em que o pêssego suculento e o vetiver esfumaçado criam contraste, como uma declaração de amor sem palavras.",
       "fonte_historia": "https://nishane.com/product/hundred-silent-ways/",
       "piramide": {
-        "topo": ["tangerina", "pêssego", "tuberosa"],
-        "coracao": ["gardênia", "jasmim", "íris"],
-        "fundo": ["sândalo", "baunilha", "vetiver"]
+        "topo": [
+          "tangerina",
+          "pêssego",
+          "tuberosa"
+        ],
+        "coracao": [
+          "gardênia",
+          "jasmim",
+          "íris"
+        ],
+        "fundo": [
+          "sândalo",
+          "baunilha",
+          "vetiver"
+        ]
       },
       "fonte_notas": "Site oficial: https://nishane.com/product/hundred-silent-ways/",
       "foto_recortada": "/fotos/nishane/hundred-silent-ways.webp",
@@ -62,9 +103,19 @@
       "historia": "Inspirado nos terraços de chá cobertos de névoa de Yunnan, na China, evoca uma caminhada matinal pelas plantações. Cítricos luminosos abrem caminho para um coração de chá oolong macio e quase lácteo e para o figo mediterrâneo, num resultado fresco e elegante.",
       "fonte_historia": "https://nishane.com/product/wulong-cha/",
       "piramide": {
-        "topo": ["bergamota", "litsea cubeba", "tangerina"],
-        "coracao": ["noz-moscada", "chá oolong"],
-        "fundo": ["figo", "almíscar branco"]
+        "topo": [
+          "bergamota",
+          "litsea cubeba",
+          "tangerina"
+        ],
+        "coracao": [
+          "noz-moscada",
+          "chá oolong"
+        ],
+        "fundo": [
+          "figo",
+          "almíscar branco"
+        ]
       },
       "fonte_notas": "Site oficial: https://nishane.com/product/wulong-cha/",
       "foto_recortada": "/fotos/nishane/wulong-cha.webp",
@@ -80,9 +131,18 @@
       "historia": "Da coleção Rumi, leva o nome de um verso do poeta que convida a buscar quem alimenta a nossa chama. A inspiração é uma noite festiva entre amigos num terraço, com narguilé, rum e coco no ar, evocando uma vida satisfeita e a esperança de dias ainda melhores.",
       "fonte_historia": "https://nishane.com/product/fan-your-flames/",
       "piramide": {
-        "topo": ["coco", "rum"],
-        "coracao": ["tabaco", "fava tonka"],
-        "fundo": ["cedro", "musgo de carvalho"]
+        "topo": [
+          "coco",
+          "rum"
+        ],
+        "coracao": [
+          "tabaco",
+          "fava tonka"
+        ],
+        "fundo": [
+          "cedro",
+          "musgo de carvalho"
+        ]
       },
       "fonte_notas": "Site oficial: https://nishane.com/product/fan-your-flames/",
       "foto_recortada": "/fotos/nishane/fan-your-flames.webp",
@@ -96,16 +156,36 @@
       "historia": "Releitura do Ani original criada para comemorar os 10 anos da Nishane, dentro da Coleção X. Mais fresco e mineral que a versão de origem, ganha uma faceta aquática de melão e mel, um toque mineral de cashmeran e âmbar-gris, além de lavanda e sálvia que o deixam mais frio e masculino.",
       "fonte_historia": "https://nishane.com/product/ani-x/",
       "piramide": {
-        "topo": ["bergamota", "gengibre azul", "melão"],
-        "coracao": ["botão de cassis", "lavanda", "rosa turca"],
-        "fundo": ["âmbar-gris", "madeira de cashmere", "baunilha"]
+        "topo": [
+          "Limão",
+          "Gengibre",
+          "Bergamota",
+          "Melão",
+          "Cardamomo",
+          "Notas Aquáticas",
+          "Pimenta Rosa"
+        ],
+        "coracao": [
+          "Lavanda",
+          "Maçã Verde",
+          "Patchouli",
+          "Groselha Preta",
+          "Sálvia",
+          "Rosa"
+        ],
+        "fundo": [
+          "Baunilha",
+          "Madeira de Cashmere",
+          "Sândalo",
+          "Cedro",
+          "Almíscar Branco",
+          "Âmbar Cinzento"
+        ]
       },
-      "fonte_notas": "Site oficial: https://nishane.com/product/ani-x/",
+      "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Nishane/Ani-X-80464.html | Site oficial: https://nishane.com/product/ani-x/",
       "foto_recortada": "/fotos/nishane/ani-x.webp",
       "fonte_foto": "https://nishane.com/wp-content/uploads/2023/04/ANI-X-Collection-Packshot.jpg",
-      "a_revisar": [
-        "A própria página oficial é inconsistente: a seção 'Olfactive Notes' (usada aqui) difere da aba 'Description', que lista notas a mais (ex.: cardamomo, sálvia, patchouli, sândalo)."
-      ]
+      "a_revisar": []
     },
     {
       "nome": "Nefs",
@@ -114,16 +194,35 @@
       "historia": "Oriental opulento da coleção Prestige, inspirado no Bósforo, ponto de encontro entre as tradições de perfumaria da Europa e da Ásia. Une oud e cedro a doces típicos de Istambul feitos com leite, manteiga e açúcar, suavizados por figo, mel e baunilha, com rosa, osmanthus e especiarias quentes no acabamento.",
       "fonte_historia": "https://nishane.com/product/nefs/",
       "piramide": {
-        "topo": ["mel", "açafrão", "violeta"],
-        "coracao": ["jasmim", "osmanthus", "rosa"],
-        "fundo": ["âmbar", "oud", "uísque"]
+        "topo": [
+          "Mel",
+          "Açafrão",
+          "Figo",
+          "Violeta",
+          "Sálvia"
+        ],
+        "coracao": [
+          "Rosa",
+          "Osmanthus",
+          "Noz-moscada",
+          "Jasmim",
+          "Gerânio"
+        ],
+        "fundo": [
+          "Agarwood (Oud)",
+          "Whiskey",
+          "Baunilha",
+          "Couro",
+          "Âmbar",
+          "Canela",
+          "Bálsamo de Gurjan",
+          "Cedro"
+        ]
       },
-      "fonte_notas": "Site oficial: https://nishane.com/product/nefs/",
+      "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Nishane/Nefs-54786.html | Site oficial: https://nishane.com/product/nefs/",
       "foto_recortada": "/fotos/nishane/nefs.webp",
       "fonte_foto": "https://nishane.com/wp-content/uploads/2022/09/a-50ml-16-NEFS.jpg",
-      "a_revisar": [
-        "A própria página oficial é inconsistente: a seção 'Olfactive Notes' (usada aqui) difere da aba 'Description', que cita outras notas (ex.: sálvia, figo, gerânio, noz-moscada, gurjum)."
-      ]
+      "a_revisar": []
     },
     {
       "nome": "Tero",
@@ -132,9 +231,20 @@
       "historia": "O nome significa 'Terra' em esperanto, e o perfume abre a coleção Time Capsule pensando a terra ao mesmo tempo como solo mineral e como o planeta que sustenta a vida. Um acorde de caramelo salgado com manteiga, sem açúcar, encontra uma base terrosa e mineral, com canela, vetiver haitiano, carvalho e pimentas preta e de Sichuan.",
       "fonte_historia": "https://nishane.com/product/tero/",
       "piramide": {
-        "topo": ["pimenta-preta", "caramelo salgado", "pimenta de Sichuan"],
-        "coracao": ["canela", "patchouli"],
-        "fundo": ["âmbar", "carvalho", "vetiver"]
+        "topo": [
+          "pimenta-preta",
+          "caramelo salgado",
+          "pimenta de Sichuan"
+        ],
+        "coracao": [
+          "canela",
+          "patchouli"
+        ],
+        "fundo": [
+          "âmbar",
+          "carvalho",
+          "vetiver"
+        ]
       },
       "fonte_notas": "Site oficial: https://nishane.com/product/tero/",
       "foto_recortada": "/fotos/nishane/tero.webp",
@@ -148,9 +258,20 @@
       "historia": "Inspirado no ritual compartilhado do rakı turco e do ouzo grego, o perfume da coleção No Boundaries homenageia o Mar Egeu, que moldou a Grécia Antiga e liga a Europa à Ásia. Hortelã e manjericão atravessam a composição, o cardamomo perfuma uma nota de café e a folha de violeta lembra o azul profundo do mar, num aquático com clima de férias de verão.",
       "fonte_historia": "https://nishane.com/product/ege/",
       "piramide": {
-        "topo": ["anis-estrelado", "folha de violeta", "yuzu"],
-        "coracao": ["manjericão", "cardamomo", "hortelã"],
-        "fundo": ["olíbano", "alcaçuz"]
+        "topo": [
+          "anis-estrelado",
+          "folha de violeta",
+          "yuzu"
+        ],
+        "coracao": [
+          "manjericão",
+          "cardamomo",
+          "hortelã"
+        ],
+        "fundo": [
+          "olíbano",
+          "alcaçuz"
+        ]
       },
       "fonte_notas": "Site oficial: https://nishane.com/product/ege/",
       "foto_recortada": "/fotos/nishane/ege.webp",
@@ -166,16 +287,28 @@
       "historia": "Extrait construído em torno do vetiver: abre com neroli reforçado por três vetiveres de origens diferentes, de Java, do Haiti e de Bourbon. Fava tonka e âmbar suavizam a aspereza da raiz, num perfil terroso e amadeirado com um toque amargo de absinto.",
       "fonte_historia": "https://www.niche-beauty.com/en-gb/products/nishane-sultan-vetiver/673-003 | https://www.luckyscent.com/products/sultan-vetiver-by-nishane",
       "piramide": {
-        "topo": ["vetiver de Java", "absinto", "pimenta-rosa", "bergamota"],
-        "coracao": ["vetiver bourbon", "vetiver do Haiti", "neroli", "fava tonka"],
-        "fundo": ["Amberwood", "couro", "vetiver do Brasil"]
+        "topo": [
+          "Óleo de Vetiver Java",
+          "Anis",
+          "Bergamota",
+          "Pimenta"
+        ],
+        "coracao": [
+          "Vetiver de Bourbon",
+          "Vetiver do Haiti",
+          "Néroli",
+          "Fava Tonka"
+        ],
+        "fundo": [
+          "Vetiver",
+          "Couro",
+          "Âmbar"
+        ]
       },
-      "fonte_notas": "Loja (Niche Beauty): https://www.niche-beauty.com/en-gb/products/nishane-sultan-vetiver/673-003 | a revisar",
+      "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Nishane/Sultan-Vetiver-30574.html",
       "foto_recortada": "/fotos/nishane/sultan-vetiver.webp",
       "fonte_foto": "https://media.niche-beauty.com/images/generated/det/39/33/nishane-sultan-vetiver.jpg",
       "a_revisar": [
-        "Não achei página do Sultan Vetiver no site oficial (nishane.com/product/sultan-vetiver/ cai na listagem geral; talvez tenha saído do catálogo do site). História e notas vieram de lojas (Niche Beauty e Luckyscent); conferir com Fragrantica, que bloqueou acesso automatizado.",
-        "Na pirâmide da loja, 'Schinus Mole' foi traduzido como pimenta-rosa.",
         "Foto de loja (Niche Beauty), não do site oficial, e pequena (500 px de altura)."
       ]
     }

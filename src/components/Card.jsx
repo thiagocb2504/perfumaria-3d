@@ -30,7 +30,10 @@ function Fontes({ texto }) {
 // Card do catálogo (fase 7): foto recortada, nome, história e pirâmide olfativa.
 export default function Card({ perfume, nota }) {
   const tem = nota ? notasDe(perfume).includes(nota) : true
-  const revisar = perfume.a_revisar && perfume.a_revisar.length > 0
+  // aviso só quando as próprias notas ainda precisam de conferência (outras observações ficam nos dados)
+  const revisar = Boolean(perfume.revisar_notas)
+  // sem pirâmide oficial nem no Fragrantica: uma linha só, sem inventar topo/coração/fundo
+  const camadas = perfume.sem_piramide ? [['coracao', 'Notas']] : CAMADAS
   return (
     <article className={`card ${nota ? (tem ? 'destaque' : 'apagado') : ''}`}>
       <div className="card-foto">
@@ -47,7 +50,7 @@ export default function Card({ perfume, nota }) {
         </h4>
         <p className={perfume.historia ? 'historia' : 'historia pendente'}>{perfume.historia || 'História a revisar.'}</p>
         <dl className="piramide">
-          {CAMADAS.map(([k, rotulo]) => (
+          {camadas.map(([k, rotulo]) => (
             <div key={k}>
               <dt>{rotulo}</dt>
               <dd>
@@ -64,7 +67,7 @@ export default function Card({ perfume, nota }) {
         </dl>
         <p className="fonte">
           Notas: <Fontes texto={perfume.fonte_notas} />
-          {revisar && <span className="revisar" title={perfume.a_revisar.join(' · ')}> · a revisar</span>}
+          {revisar && <span className="revisar" title={perfume.revisar_notas}> · a revisar</span>}
         </p>
       </div>
     </article>

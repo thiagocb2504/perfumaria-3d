@@ -70,17 +70,27 @@
       "historia": "Da coleção Join the Club, Torino21 se inspira no tênis profissional e no clima elétrico antes de uma partida de alto nível: concentração dos rivais e expectativa da torcida. É um perfume fresco e revigorante que une perfumaria e emoção esportiva.",
       "fonte_historia": "https://www.xerjoff.com/products/torino21-eau-de-parfum",
       "piramide": {
-        "topo": [],
-        "coracao": [],
-        "fundo": []
+        "topo": [
+          "Hortelã",
+          "Limão",
+          "Manjericão",
+          "Tomilho"
+        ],
+        "coracao": [
+          "Groselha Preta",
+          "Alecrim",
+          "Lavanda",
+          "Jasmim"
+        ],
+        "fundo": [
+          "Almíscar",
+          "Verbena"
+        ]
       },
-      "fonte_notas": "a revisar",
+      "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Xerjoff/Torino21-70424.html | a Xerjoff não divulga as notas oficialmente",
       "foto_recortada": "/fotos/xerjoff/torino21.webp",
       "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-torino21-eau-de-parfum-50ml.png?v=1746189336",
-      "a_revisar": [
-        "Notas: a Xerjoff mantém em segredo as notas da coleção Join the Club (dito no site oficial). As etiquetas da página citam lavanda, limão e menta, mas não há pirâmide.",
-        "Fragrantica e Parfumo bloquearam o acesso automatizado (403); pirâmide não conferida."
-      ]
+      "a_revisar": []
     },
     {
       "nome": "Alexandria II",
@@ -121,16 +131,20 @@
       "fonte_historia": "https://www.xerjoff.com/products/40-knots-eau-de-parfum",
       "piramide": {
         "topo": [],
-        "coracao": [],
+        "coracao": [
+          "Notas Amadeiradas",
+          "Cedro",
+          "Sal",
+          "Água do Mar",
+          "Notas Verdes"
+        ],
         "fundo": []
       },
-      "fonte_notas": "a revisar",
+      "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Xerjoff/40-Knots-16445.html | a Xerjoff não divulga as notas oficialmente",
       "foto_recortada": "/fotos/xerjoff/40-knots.webp",
       "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-40knots-eau-de-parfum-50ml.png?v=1747723894",
-      "a_revisar": [
-        "Notas: a Xerjoff mantém em segredo as notas da coleção Join the Club (dito no site oficial); a página só indica perfil amadeirado/oriental e etiquetas aromático e marinho.",
-        "Fragrantica e Parfumo bloquearam o acesso automatizado (403); pirâmide não conferida."
-      ]
+      "a_revisar": [],
+      "sem_piramide": true
     },
     {
       "nome": "Renaissance",
@@ -230,16 +244,20 @@
       "fonte_historia": "https://www.xerjoff.com/products/ivory-route-eau-de-parfum",
       "piramide": {
         "topo": [],
-        "coracao": [],
+        "coracao": [
+          "Notas Especiadas",
+          "Sândalo",
+          "Pimenta jamaicana",
+          "Patchouli",
+          "Manjericão"
+        ],
         "fundo": []
       },
-      "fonte_notas": "a revisar",
+      "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Xerjoff/Ivory-Route-16442.html | a Xerjoff não divulga as notas oficialmente",
       "foto_recortada": "/fotos/xerjoff/ivory-route.webp",
       "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-ivoryroute-eau-de-parfum-50ml.png?v=1747736919",
-      "a_revisar": [
-        "Notas: a Xerjoff mantém em segredo as notas da coleção Join the Club (dito no site oficial); a página só indica perfil oriental, amadeirado e especiado.",
-        "Fragrantica e Parfumo bloquearam o acesso automatizado (403); pirâmide não conferida."
-      ]
+      "a_revisar": [],
+      "sem_piramide": true
     },
     {
       "nome": "More Than Words",
@@ -249,16 +267,23 @@
       "fonte_historia": "https://www.xerjoff.com/products/more-than-words-eau-de-parfum",
       "piramide": {
         "topo": [],
-        "coracao": [],
+        "coracao": [
+          "Agarwood (Oud)",
+          "Notas Frutadas",
+          "Notas Florais",
+          "Notas Orientais",
+          "Âmbar Cinzento",
+          "Notas Amadeiradas",
+          "Olíbano",
+          "Ládano"
+        ],
         "fundo": []
       },
-      "fonte_notas": "a revisar",
+      "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Xerjoff/More-Than-Words-16450.html | a Xerjoff não divulga as notas oficialmente",
       "foto_recortada": "/fotos/xerjoff/more-than-words.webp",
       "fonte_foto": "https://cdn.shopify.com/s/files/1/0632/0327/8938/files/listing-xerjoff-morethanwords-eau-de-parfum-50ml.png?v=1747738061",
-      "a_revisar": [
-        "Notas: a Xerjoff mantém em segredo as notas da coleção Join the Club (dito no site oficial); a página só indica perfil amadeirado/floral e etiqueta de rosa.",
-        "Fragrantica e Parfumo bloquearam o acesso automatizado (403); pirâmide não conferida."
-      ]
+      "a_revisar": [],
+      "sem_piramide": true
     }
   ]
 }

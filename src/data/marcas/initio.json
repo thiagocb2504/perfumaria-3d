@@ -12,23 +12,23 @@
       "historia": "Peça da coleção Black Gold Project, trata o oud de forma majestosa e crua, suavizado por patchouli e almíscar. A lavanda traz frescor enquanto noz-moscada e açafrão aquecem a composição; a marca o apresenta como um convite a sonhar alto e buscar a grandeza.",
       "fonte_historia": "https://initioparfums.com/products/oud-for-greatness",
       "piramide": {
-        "topo": [],
-        "coracao": [
-          "oud",
-          "óleo de agarwood",
-          "lavanda",
-          "açafrão",
-          "patchouli",
-          "almíscar",
-          "noz-moscada"
+        "topo": [
+          "Açafrão",
+          "Noz-moscada",
+          "Lavanda"
         ],
-        "fundo": []
+        "coracao": [
+          "Agarwood (Oud)"
+        ],
+        "fundo": [
+          "Patchouli",
+          "Almíscar"
+        ]
       },
-      "fonte_notas": "Site oficial: https://initioparfums.com/products/oud-for-greatness (lista 'Main Notes', sem pirâmide)",
+      "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Initio-Parfums-Prives/Oud-for-Greatness-53641.html | Site oficial: https://initioparfums.com/products/oud-for-greatness",
       "foto_recortada": "/fotos/initio/oud-for-greatness.webp",
       "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/OUDFORGREATNESS_MasterProductPackshot_22edba13-5137-48ea-b47b-49f8bb94f161.png",
       "a_revisar": [
-        "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
         "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
       ]
     },
@@ -41,22 +41,22 @@
       "piramide": {
         "topo": [],
         "coracao": [
-          "canela",
-          "rum",
-          "tabaco",
-          "açafrão",
-          "sândalo",
+          "Rum",
+          "Tabaco",
+          "Canela",
+          "Açafrão",
+          "Sândalo",
           "Hedione"
         ],
         "fundo": []
       },
-      "fonte_notas": "Site oficial: https://initioparfums.com/products/side-effect (lista 'Main Notes', sem pirâmide)",
+      "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Initio-Parfums-Prives/Side-Effect-42260.html | Site oficial: https://initioparfums.com/products/side-effect",
       "foto_recortada": "/fotos/initio/side-effect.webp",
       "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/SIDEEFFECT_MasterProductPackshot_edaaf8fd-d04c-4345-8b48-a5c92aed0ae8.png",
       "a_revisar": [
-        "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
         "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
-      ]
+      ],
+      "sem_piramide": true
     },
     {
       "nome": "Musk Therapy",
@@ -67,23 +67,24 @@
       "piramide": {
         "topo": [],
         "coracao": [
-          "bergamota",
-          "tangerina",
-          "magnólia branca",
-          "cassis",
-          "sândalo branco",
-          "almíscar branco",
-          "almíscar rosa"
+          "Almíscar Branco",
+          "Almíscar",
+          "Groselha Preta",
+          "Bergamota",
+          "Mandarina",
+          "Magnólia",
+          "Sândalo Branco",
+          "Hedione"
         ],
         "fundo": []
       },
-      "fonte_notas": "Site oficial: https://initioparfums.com/products/musk-therapy (lista 'Main Notes', sem pirâmide)",
+      "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Initio-Parfums-Prives/Musk-Therapy-66097.html | Site oficial: https://initioparfums.com/products/musk-therapy",
       "foto_recortada": "/fotos/initio/musk-therapy.webp",
       "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/MUSKTHERAPY_MasterProductPackshot_8466ab71-7c78-4c41-804a-186817f5fec2.png",
       "a_revisar": [
-        "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
         "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
-      ]
+      ],
+      "sem_piramide": true
     },
     {
       "nome": "Rehab",
@@ -92,23 +93,25 @@
       "historia": "Também da coleção Hedonist, é apresentado como um refúgio sensorial para 'reiniciar' o corpo. Bergamota e pimenta-preta brilham sobre lavanda calmante e um toque especiado, apoiados em sândalo cremoso e almíscar aveludado.",
       "fonte_historia": "https://initioparfums.com/products/rehab",
       "piramide": {
-        "topo": [],
-        "coracao": [
-          "bergamota",
-          "lavanda",
-          "cedro",
-          "patchouli",
-          "sândalo",
-          "Hedione",
-          "almíscar"
+        "topo": [
+          "Lavanda",
+          "Bergamota"
         ],
-        "fundo": []
+        "coracao": [
+          "Cedro",
+          "Vetiver",
+          "Patchouli"
+        ],
+        "fundo": [
+          "Sândalo",
+          "Almíscar",
+          "Madeira Guaiac"
+        ]
       },
-      "fonte_notas": "Site oficial: https://initioparfums.com/products/rehab (lista 'Main Notes', sem pirâmide)",
+      "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Initio-Parfums-Prives/Rehab-50351.html | Site oficial: https://initioparfums.com/products/rehab",
       "foto_recortada": "/fotos/initio/rehab.webp",
       "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/REHAB_MasterProductPackshot_9f388441-9b6b-46c4-b64a-0f619342d822.png",
       "a_revisar": [
-        "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
         "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
       ]
     },
@@ -119,23 +122,25 @@
       "historia": "Da coleção Hedonist, gira em torno do palo santo e da sálvia-branca, plantas tidas como protetoras e purificadoras em rituais ligados a xamãs incas, segundo a marca. Bergamota e lavanda acalmam, enquanto a pimenta-preta dá energia à composição.",
       "fonte_historia": "https://initioparfums.com/products/paragon",
       "piramide": {
-        "topo": [],
-        "coracao": [
-          "bergamota",
-          "sálvia-branca",
-          "lavanda",
-          "palo santo",
-          "pimenta-preta",
-          "sândalo",
-          "oud (agarwood)"
+        "topo": [
+          "Lavanda",
+          "Sálvia",
+          "Bergamota"
         ],
-        "fundo": []
+        "coracao": [
+          "Ameixa",
+          "Palo Santo",
+          "Pimenta Preta"
+        ],
+        "fundo": [
+          "Sândalo",
+          "Agarwood (Oud)"
+        ]
       },
-      "fonte_notas": "Site oficial: https://initioparfums.com/products/paragon (lista 'Main Notes', sem pirâmide)",
+      "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Initio-Parfums-Prives/Paragon-76580.html | Site oficial: https://initioparfums.com/products/paragon",
       "foto_recortada": "/fotos/initio/paragon.webp",
       "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/PARAGON_MasterProductPackshot_81cd70d3-6a9a-4271-9faa-80edad20e071.png",
       "a_revisar": [
-        "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
         "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
       ]
     },
@@ -146,22 +151,24 @@
       "historia": "Da coleção The Carnal Blends, é uma rosa intensa e 'despida', mal vestida de jasmim e fava de baunilha. A marca descreve uma sedução floral que começa tímida e cresce até dominar o rastro, como uma declaração de amor explosiva.",
       "fonte_historia": "https://initioparfums.com/products/atomic-rose",
       "piramide": {
-        "topo": [],
-        "coracao": [
-          "bergamota",
-          "rosa turca",
-          "rosa búlgara",
-          "jasmim",
-          "baunilha",
-          "Hedione"
+        "topo": [
+          "Pimenta Rosa",
+          "Bergamota"
         ],
-        "fundo": []
+        "coracao": [
+          "Rosa Búlgara",
+          "Rosa Turca",
+          "Jasmim Egípcio"
+        ],
+        "fundo": [
+          "Baunilha de Madagascar",
+          "Âmbar"
+        ]
       },
-      "fonte_notas": "Site oficial: https://initioparfums.com/products/atomic-rose (lista 'Main Notes', sem pirâmide)",
+      "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Initio-Parfums-Prives/Atomic-Rose-57587.html | Site oficial: https://initioparfums.com/products/atomic-rose",
       "foto_recortada": "/fotos/initio/atomic-rose.webp",
       "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/ATOMICROSE_MasterProductPackshot_0_f241bb2c-4f20-4aa8-a372-34e0959ccfbc.png",
       "a_revisar": [
-        "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
         "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
       ]
     },
@@ -174,21 +181,22 @@
       "piramide": {
         "topo": [],
         "coracao": [
-          "flores brancas",
-          "âmbar",
-          "baunilha",
-          "almíscar",
-          "castóreo"
+          "Baunilha",
+          "Âmbar",
+          "Castóreo",
+          "Couro",
+          "Almíscar",
+          "Flores Brancas"
         ],
         "fundo": []
       },
-      "fonte_notas": "Site oficial: https://initioparfums.com/products/absolute-aphrodisiac (lista 'Main Notes', sem pirâmide)",
+      "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Initio-Parfums-Prives/Absolute-Aphrodisiac-30989.html | Site oficial: https://initioparfums.com/products/absolute-aphrodisiac",
       "foto_recortada": "/fotos/initio/absolute-aphrodisiac.webp",
       "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/ABSOLUTEAPHRODISIAC_MasterProductPackshot_0_d249252b-f9f9-4c18-aee2-2368739bc42a.png",
       "a_revisar": [
-        "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
         "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
-      ]
+      ],
+      "sem_piramide": true
     },
     {
       "nome": "Blessed Baraka",
@@ -199,21 +207,21 @@
       "piramide": {
         "topo": [],
         "coracao": [
-          "flores brancas",
-          "âmbar",
-          "sândalo",
-          "baunilha",
-          "almíscar"
+          "Âmbar",
+          "Sândalo",
+          "Almíscar",
+          "Baunilha",
+          "Flores Brancas"
         ],
         "fundo": []
       },
-      "fonte_notas": "Site oficial: https://initioparfums.com/products/blessed-baraka (lista 'Main Notes', sem pirâmide)",
+      "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Initio-Parfums-Prives/Blessed-Baraka-30991.html | Site oficial: https://initioparfums.com/products/blessed-baraka",
       "foto_recortada": "/fotos/initio/blessed-baraka.webp",
       "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/BLESSEDBARAKA_MasterProductPackshot_BlessedBaraka_36174be3-b6a9-4151-b6a2-f71df965b9cb.png",
       "a_revisar": [
-        "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
         "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
-      ]
+      ],
+      "sem_piramide": true
     },
     {
       "nome": "Narcotic Delight",
@@ -222,23 +230,28 @@
       "historia": "Da coleção The Carnal Blends, é uma provocação gourmand e sensual. A fava de baunilha é eletrizada por pimenta-rosa, banhada em conhaque e envolta em fumaça de charuto, com um toque suculento de cereja.",
       "fonte_historia": "https://initioparfums.com/products/narcotic-delight",
       "piramide": {
-        "topo": [],
-        "coracao": [
-          "cereja",
-          "conhaque",
-          "baunilha",
-          "pimenta-preta",
-          "pimenta-rosa",
-          "tabaco",
-          "Hedione"
+        "topo": [
+          "Cereja",
+          "Pimenta Rosa",
+          "Pimenta Preta"
         ],
-        "fundo": []
+        "coracao": [
+          "Conhaque",
+          "Hedione",
+          "Rosa"
+        ],
+        "fundo": [
+          "Tabaco",
+          "Baunilha",
+          "Fava Tonka",
+          "Cedro",
+          "Patchouli"
+        ]
       },
-      "fonte_notas": "Site oficial: https://initioparfums.com/products/narcotic-delight (lista 'Main Notes', sem pirâmide)",
+      "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Initio-Parfums-Prives/Narcotic-Delight-89368.html | Site oficial: https://initioparfums.com/products/narcotic-delight",
       "foto_recortada": "/fotos/initio/narcotic-delight.webp",
       "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/NARCOTICDELIGHT_MasterProductPackshot_dd8c5e71-6725-4868-a26c-4b8225df9607.png",
       "a_revisar": [
-        "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
         "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
       ]
     },
@@ -251,23 +264,23 @@
       "piramide": {
         "topo": [],
         "coracao": [
-          "magnólia",
-          "jasmim",
-          "baunilha",
-          "amêndoa",
-          "sândalo",
-          "heliotrópio",
-          "Hedione"
+          "Amêndoa",
+          "Hedione",
+          "Magnólia",
+          "Heliotrópio",
+          "Baunilha",
+          "Jasmim",
+          "Sândalo"
         ],
         "fundo": []
       },
-      "fonte_notas": "Site oficial: https://initioparfums.com/products/high-frequency (lista 'Main Notes', sem pirâmide)",
+      "fonte_notas": "Fragrantica: https://www.fragrantica.com.br/perfume/Initio-Parfums-Prives/High-Frequency-42259.html | Site oficial: https://initioparfums.com/products/high-frequency",
       "foto_recortada": "/fotos/initio/high-frequency.webp",
       "fonte_foto": "https://cdn.shopify.com/s/files/1/0583/2350/1233/files/HIGHFREQUENCY_MasterProductPackshot_c479e0f8-93e8-4b8c-8772-a2765b764803.png",
       "a_revisar": [
-        "sem pirâmide oficial: o site lista só 'Main Notes', todas colocadas em 'coracao'; Fragrantica bloqueou o acesso automatizado (403), pirâmide não confirmada",
         "foto oficial (packshot com fundo transparente) mostra o frasco em ângulo 3/4, não estritamente de frente"
-      ]
+      ],
+      "sem_piramide": true
     }
   ]
 }

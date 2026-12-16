@@ -1,0 +1,47 @@
+{
+  "_sobre": "Notas coletadas no Fragrantica Brasil (fragrantica.com.br) em 16/12/2026. t = topo, c = coração, f = fundo; g = lista sem pirâmide (o próprio Fragrantica não divide em camadas). u = endereço depois de /perfume/.",
+  "initio|Oud for Greatness": {"t": ["Açafrão", "Noz-moscada", "Lavanda"], "c": ["Agarwood (Oud)"], "f": ["Patchouli", "Almíscar"], "u": "Initio-Parfums-Prives/Oud-for-Greatness-53641.html"},
+  "initio|Side Effect": {"g": ["Rum", "Tabaco", "Canela", "Açafrão", "Sândalo", "Hedione"], "u": "Initio-Parfums-Prives/Side-Effect-42260.html"},
+  "initio|Musk Therapy": {"g": ["Almíscar Branco", "Almíscar", "Groselha Preta", "Bergamota", "Mandarina", "Magnólia", "Sândalo Branco", "Hedione"], "u": "Initio-Parfums-Prives/Musk-Therapy-66097.html"},
+  "initio|Rehab": {"t": ["Lavanda", "Bergamota"], "c": ["Cedro", "Vetiver", "Patchouli"], "f": ["Sândalo", "Almíscar", "Madeira Guaiac"], "u": "Initio-Parfums-Prives/Rehab-50351.html"},
+  "initio|Paragon": {"t": ["Lavanda", "Sálvia", "Bergamota"], "c": ["Ameixa", "Palo Santo", "Pimenta Preta"], "f": ["Sândalo", "Agarwood (Oud)"], "u": "Initio-Parfums-Prives/Paragon-76580.html"},
+  "initio|Atomic Rose": {"t": ["Pimenta Rosa", "Bergamota"], "c": ["Rosa Búlgara", "Rosa Turca", "Jasmim Egípcio"], "f": ["Baunilha de Madagascar", "Âmbar"], "u": "Initio-Parfums-Prives/Atomic-Rose-57587.html"},
+  "initio|Absolute Aphrodisiac": {"g": ["Baunilha", "Âmbar", "Castóreo", "Couro", "Almíscar", "Flores Brancas"], "u": "Initio-Parfums-Prives/Absolute-Aphrodisiac-30989.html"},
+  "initio|Blessed Baraka": {"g": ["Âmbar", "Sândalo", "Almíscar", "Baunilha", "Flores Brancas"], "u": "Initio-Parfums-Prives/Blessed-Baraka-30991.html"},
+  "initio|Narcotic Delight": {"t": ["Cereja", "Pimenta Rosa", "Pimenta Preta"], "c": ["Conhaque", "Hedione", "Rosa"], "f": ["Tabaco", "Baunilha", "Fava Tonka", "Cedro", "Patchouli"], "u": "Initio-Parfums-Prives/Narcotic-Delight-89368.html"},
+  "initio|High Frequency": {"g": ["Amêndoa", "Hedione", "Magnólia", "Heliotrópio", "Baunilha", "Jasmim", "Sândalo"], "u": "Initio-Parfums-Prives/High-Frequency-42259.html"},
+
+  "crivelli|Oud Maracujá": {"t": ["Maracujá", "Notas Frutadas", "Açafrão", "Rosa Turca"], "c": ["Agarwood (Oud)", "Benjoim", "Patchouli da Indonésia"], "f": ["Couro", "Akigalawood", "Âmbar", "Baunilha", "Ládano"], "u": "Maison-Crivelli/Oud-Maracuja-83842.html"},
+  "crivelli|Hibiscus Mahajád": {"g": ["Hibisco", "Rosa Damascena", "Baunilha", "Cassis", "Couro", "Hortelã Picante", "Ambreta", "Canela"], "u": "Maison-Crivelli/Hibiscus-Mahajad-69069.html"},
+  "crivelli|Iris Malikhân": {"g": ["Raíz de Orris", "Baunilha", "Couro", "Gálbano", "Lentisco", "Âmbar", "Cipreste", "Mimosa", "Canela", "Pimenta Rosa", "Coentro", "Xarope de Cassis"], "u": "Maison-Crivelli/Iris-Malikhan-62617.html"},
+  "crivelli|Papyrus Moléculaire": {"g": ["Papiro", "Pimenta Preta", "Resina de Elemi", "Coentro", "Amyris", "Olíbano", "Sementes de Cenoura", "Tabaco", "Fava Tonka"], "u": "Maison-Crivelli/Papyrus-Moleculaire-59189.html"},
+  "crivelli|Santal Volcanique": {"g": ["Sândalo", "Gengibre", "Lima", "Cardamomo", "Cedro", "Almíscar", "Ylang Ylang", "Café"], "u": "Maison-Crivelli/Santal-Volcanique-53871.html"},
+  "crivelli|Citrus Batikanga": {"t": ["Bergamota", "Cardamomo"], "c": ["Pimenta Malagueta", "Pomelo", "Ruibarbo"], "f": ["Vetiver", "Mirra", "Feno grego"], "u": "Maison-Crivelli/Citrus-Batikanga-56907.html"},
+  "crivelli|Rose Saltifolia": {"g": ["Rosa", "Água do Mar", "Sal Marinho", "Algas marinhas", "Almíscar", "Pimenta Rosa", "Areia", "Notas Amadeiradas"], "u": "Maison-Crivelli/Rose-SaltifOlia-53868.html"},
+  "crivelli|Tubéreuse Astrale": {"t": ["Canela"], "c": ["Tuberosa", "Osmanthus"], "f": ["Almíscar", "Baunilha"], "u": "Maison-Crivelli/Tubereuse-Astrale-90733.html"},
+  "crivelli|Oud Cadenza": {"t": ["Açafrão", "Canela", "Cardamomo", "Noz-moscada", "Gengibre", "Pimenta Rosa"], "c": ["Agarwood (Oud)", "Tâmaras", "Caramelo", "Cana-de-Açúcar", "Incenso", "Madeira de Âmbar", "Mirra", "Davana"], "f": ["Baunilha de Madagascar", "Manteiga de Cacau", "Fava Tonka", "Couro", "Benjoim", "Almíscar", "Patchouli", "Ládano", "Mate"], "u": "Maison-Crivelli/Oud-Cadenza-95195.html"},
+  "crivelli|Patchouli Magnetik": {"g": ["Patchouli", "Pêssego Branco", "Baunilha", "Benjoim", "Gardênia", "Sândalo", "Couro"], "u": "Maison-Crivelli/Patchouli-Magnetik-71759.html"},
+
+  "mfk|Baccarat Rouge 540": {"t": ["Açafrão", "Jasmim"], "c": ["Madeira de Âmbar", "Âmbar Cinzento", "Hedione"], "f": ["Resina de Abeto", "Cedro", "Açúcar", "Ambroxan", "Musgo de Carvalho"], "u": "Maison-Francis-Kurkdjian/Baccarat-Rouge-540-33519.html"},
+  "mfk|Baccarat Rouge 540 Extrait": {"t": ["Amêndoa Amarga", "Açafrão"], "c": ["Jasmim Egípcio", "Cedro da Virgínia"], "f": ["Âmbar Cinzento", "Notas Amadeiradas", "Almíscar", "Ambroxan", "Cashmeran"], "u": "Maison-Francis-Kurkdjian/Baccarat-Rouge-540-Extrait-de-Parfum-46066.html"},
+  "mfk|Gentle Fluidity Gold": {"t": ["Bagas de Zimbro", "Noz-moscada"], "c": ["Coentro"], "f": ["Baunilha", "Almíscar", "Caramelo", "Madeira de Âmbar"], "u": "Maison-Francis-Kurkdjian/Gentle-Fluidity-Gold-53401.html"},
+  "mfk|Gentle Fluidity Silver": {"t": ["Bagas de Zimbro", "Noz-moscada", "Bergamota", "Abacaxi"], "c": ["Coentro"], "f": ["Almíscar", "Notas Amadeiradas", "Cedro", "Âmbar", "Baunilha"], "u": "Maison-Francis-Kurkdjian/Gentle-Fluidity-Silver-53400.html"},
+  "mfk|Grand Soir": {"t": ["Ládano espanhol", "Laranja"], "c": ["Lavanda", "Benjoim de Sião"], "f": ["Âmbar", "Baunilha", "Fava Tonka", "Almíscar", "Cedro"], "u": "Maison-Francis-Kurkdjian/Grand-Soir-40816.html"},
+  "mfk|Oud Satin Mood": {"t": ["Rosa Búlgara", "Violeta", "Morango"], "c": ["Rosa Turca"], "f": ["Agarwood (Oud)", "Baunilha", "Âmbar", "Benjoim", "Caramelo", "Cedro"], "u": "Maison-Francis-Kurkdjian/Oud-Satin-Mood-30352.html"},
+  "mfk|Oud Silk Mood": {"t": ["Rosa Búlgara", "Camomila", "Bergamota"], "c": ["Madeira Guaiac", "Hedione"], "f": ["Agarwood (Oud)", "Papiro"], "u": "Maison-Francis-Kurkdjian/Oud-Silk-Mood-48456.html"},
+  "mfk|Amyris Homme": {"t": ["Mandarina Siciliana", "Alecrim"], "c": ["Amyris", "Íris", "Chocolate ao leite", "Coco", "Café"], "f": ["Fava Tonka", "Agarwood (Oud)"], "u": "Maison-Francis-Kurkdjian/Amyris-Homme-15566.html"},
+  "mfk|Aqua Universalis": {"g": ["Lírio-do-Vale", "Limão de Amalfi", "Bergamota", "Almíscar", "Flor de Laranjeira", "Laranja", "Notas Amadeiradas"], "u": "Maison-Francis-Kurkdjian/Aqua-Universalis-6804.html"},
+  "mfk|Masculin Pluriel": {"g": ["Lavanda", "Vetiver", "Patchouli", "Cedro", "Couro", "Notas Amadeiradas"], "u": "Maison-Francis-Kurkdjian/Masculin-Pluriel-26252.html"},
+
+  "xerjoff|Torino21": {"t": ["Hortelã", "Limão", "Manjericão", "Tomilho"], "c": ["Groselha Preta", "Alecrim", "Lavanda", "Jasmim"], "f": ["Almíscar", "Verbena"], "u": "Xerjoff/Torino21-70424.html", "secreto": true},
+  "xerjoff|40 Knots": {"g": ["Notas Amadeiradas", "Cedro", "Sal", "Água do Mar", "Notas Verdes"], "u": "Xerjoff/40-Knots-16445.html", "secreto": true},
+  "xerjoff|Ivory Route": {"g": ["Notas Especiadas", "Sândalo", "Pimenta jamaicana", "Patchouli", "Manjericão"], "u": "Xerjoff/Ivory-Route-16442.html", "secreto": true},
+  "xerjoff|More Than Words": {"g": ["Agarwood (Oud)", "Notas Frutadas", "Notas Florais", "Notas Orientais", "Âmbar Cinzento", "Notas Amadeiradas", "Olíbano", "Ládano"], "u": "Xerjoff/More-Than-Words-16450.html", "secreto": true},
+
+  "sospiro|Cadenza": {"t": ["Jasmim", "Bergamota"], "c": ["Notas Amadeiradas", "Lírio-do-Vale", "Notas Verdes"], "f": ["Almíscar", "Vetiver", "Patchouli", "Sândalo", "Âmbar"], "u": "Sospiro-Perfumes/Cadenza-75929.html"},
+
+  "nishane|Ani": {"t": ["Gengibre", "Bergamota", "Pimenta Rosa", "Notas Verdes"], "c": ["Cardamomo", "Groselha Preta", "Rosa Turca"], "f": ["Baunilha", "Benjoim", "Sândalo", "Cedro", "Patchouli", "Âmbar Cinzento", "Almíscar"], "u": "Nishane/Ani-54785.html"},
+  "nishane|Ani X": {"t": ["Limão", "Gengibre", "Bergamota", "Melão", "Cardamomo", "Notas Aquáticas", "Pimenta Rosa"], "c": ["Lavanda", "Maçã Verde", "Patchouli", "Groselha Preta", "Sálvia", "Rosa"], "f": ["Baunilha", "Madeira de Cashmere", "Sândalo", "Cedro", "Almíscar Branco", "Âmbar Cinzento"], "u": "Nishane/Ani-X-80464.html"},
+  "nishane|Nefs": {"t": ["Mel", "Açafrão", "Figo", "Violeta", "Sálvia"], "c": ["Rosa", "Osmanthus", "Noz-moscada", "Jasmim", "Gerânio"], "f": ["Agarwood (Oud)", "Whiskey", "Baunilha", "Couro", "Âmbar", "Canela", "Bálsamo de Gurjan", "Cedro"], "u": "Nishane/Nefs-54786.html"},
+  "nishane|Sultan Vetiver": {"t": ["Óleo de Vetiver Java", "Anis", "Bergamota", "Pimenta"], "c": ["Vetiver de Bourbon", "Vetiver do Haiti", "Néroli", "Fava Tonka"], "f": ["Vetiver", "Couro", "Âmbar"], "u": "Nishane/Sultan-Vetiver-30574.html"}
+}

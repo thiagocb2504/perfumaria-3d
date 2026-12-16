@@ -33,6 +33,11 @@ SINONIMOS = {
     "folhas de violeta": "folha de violeta", "laranja-amarga": "laranja amarga",
     "pimenta-de-sichuan": "pimenta de sichuan", "oud (agarwood)": "oud", "óleo de agarwood": "oud",
     "labdano": "ládano", "cashmere": "madeira de cashmere",
+    # nomes do Fragrantica Brasil -> forma já usada no site
+    "agarwood (oud)": "oud", "âmbar cinzento": "âmbar-cinzento", "madeira de âmbar": "madeira ambarada",
+    "pimenta rosa": "pimenta-rosa", "pimenta preta": "pimenta-preta", "madeira guaiac": "guaiaco",
+    "pimenta jamaicana": "pimenta-da-jamaica", "pimenta malagueta": "pimenta-malagueta",
+    "hortelã picante": "hortelã-pimenta", "raíz de orris": "raiz de íris", "algas marinhas": "alga marinha",
 }
 
 
