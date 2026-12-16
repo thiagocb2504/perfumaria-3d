@@ -27,8 +27,9 @@ function Fontes({ texto }) {
   })
 }
 
-// Card do catálogo (fase 7): foto recortada, nome, história e pirâmide olfativa.
-export default function Card({ perfume, nota }) {
+// Card do catálogo: foto recortada à esquerda; à direita, em blocos fixos,
+// cabeçalho (número + nome), história, pirâmide olfativa e fontes sempre no rodapé.
+export default function Card({ perfume, nota, numero }) {
   const tem = nota ? notasDe(perfume).includes(nota) : true
   // aviso só quando as próprias notas ainda precisam de conferência (outras observações ficam nos dados)
   const revisar = Boolean(perfume.revisar_notas)
@@ -44,31 +45,43 @@ export default function Card({ perfume, nota }) {
         )}
       </div>
       <div className="card-texto">
-        <h4>
-          {perfume.nome}
-          {perfume.campeao && <span className="selo">campeão</span>}
-        </h4>
+        <header className="card-topo">
+          <p className="card-rotulo">
+            <span>Nº {String(numero).padStart(2, '0')}</span>
+            {perfume.campeao && <span className="selo">Campeão de vendas</span>}
+          </p>
+          <h4>{perfume.nome}</h4>
+        </header>
+
         <p className={perfume.historia ? 'historia' : 'historia pendente'}>{perfume.historia || 'História a revisar.'}</p>
-        <dl className="piramide">
-          {camadas.map(([k, rotulo]) => (
-            <div key={k}>
-              <dt>{rotulo}</dt>
-              <dd>
-                {perfume.piramide[k].length
-                  ? perfume.piramide[k].map((n) => (
-                      <span key={n} className={n === nota ? 'nota marcada' : 'nota'}>
-                        {n}
+
+        <section className="card-notas">
+          <h5>{perfume.sem_piramide ? 'Notas olfativas' : 'Pirâmide olfativa'}</h5>
+          <dl className="piramide">
+            {camadas.map(([k, rotulo]) => (
+              <div key={k}>
+                {!perfume.sem_piramide && <dt>{rotulo}</dt>}
+                <dd>
+                  {perfume.piramide[k].length ? (
+                    perfume.piramide[k].map((n, i) => (
+                      <span key={n}>
+                        {i > 0 && <span className="separador" aria-hidden="true"> · </span>}
+                        <span className={n === nota ? 'nota marcada' : 'nota'}>{n}</span>
                       </span>
                     ))
-                  : <span className="pendente">a revisar</span>}
-              </dd>
-            </div>
-          ))}
-        </dl>
-        <p className="fonte">
-          Notas: <Fontes texto={perfume.fonte_notas} />
+                  ) : (
+                    <span className="pendente">a revisar</span>
+                  )}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+
+        <footer className="fonte">
+          Fontes das notas: <Fontes texto={perfume.fonte_notas} />
           {revisar && <span className="revisar" title={perfume.revisar_notas}> · a revisar</span>}
-        </p>
+        </footer>
       </div>
     </article>
   )

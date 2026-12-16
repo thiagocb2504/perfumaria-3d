@@ -706,7 +706,7 @@ main {
 
 .card {
   display: grid;
-  grid-template-columns: 190px minmax(0, 1fr);
+  grid-template-columns: 200px minmax(0, 1fr);
   background: var(--papel);
   border: 1px solid rgba(162, 141, 114, 0.25);
   overflow: hidden;
@@ -730,17 +730,19 @@ main {
   transition: opacity 0.35s, filter 0.35s;
 }
 
+/* a foto fica centrada na altura do card inteiro, sobre um "palco" claro */
 .card-foto {
   display: grid;
   place-items: center;
-  background: radial-gradient(circle at 50% 42%, #fff, #ece4d8);
-  padding: 18px;
-  min-height: 260px;
+  background: radial-gradient(ellipse at 50% 55%, #fff 0%, #f1eadf 62%, #e6dccd 100%);
+  border-right: 1px solid rgba(162, 141, 114, 0.18);
+  padding: 22px 18px;
+  min-height: 300px;
 }
 
 .card-foto img {
-  max-width: 100%;
-  max-height: 240px;
+  width: 100%;
+  height: 230px;
   object-fit: contain;
   /* fotos já sem fundo: só uma sombra macia, como se o frasco estivesse sobre a mesa */
   filter: drop-shadow(0 10px 12px rgba(75, 70, 63, 0.18));
@@ -757,78 +759,117 @@ main {
   font-style: italic;
 }
 
+/* coluna de texto em blocos: topo, história, notas e, colado embaixo, as fontes */
 .card-texto {
-  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 26px 18px;
+  min-width: 0;
+}
+
+.card-rotulo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 21px;
+  margin: 0 0 8px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--taupe);
 }
 
 .card-texto h4 {
   font-family: var(--serifa);
   font-weight: 500;
-  font-size: 25px;
-  line-height: 1.1;
-  margin: 0 0 10px;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  flex-wrap: wrap;
+  font-size: 28px;
+  line-height: 1.05;
+  margin: 0 0 14px;
+  text-wrap: balance;
 }
 
 .selo {
-  font-family: var(--sans);
-  font-size: 9.5px;
+  font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: var(--creme);
-  background: var(--taupe);
+  background: var(--marrom);
   padding: 4px 9px;
+  white-space: nowrap;
 }
 
 .card-texto .historia {
   font-size: 13.5px;
   line-height: 1.7;
   color: var(--texto-2);
-  margin: 0 0 16px;
+  margin: 0 0 18px;
+}
+
+.card-notas {
+  border-top: 1px solid rgba(162, 141, 114, 0.3);
+  padding-top: 14px;
+  margin-bottom: 16px;
+}
+
+.card-notas h5 {
+  margin: 0 0 10px;
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--marrom);
 }
 
 .piramide {
-  margin: 0 0 14px;
+  margin: 0;
   display: grid;
-  gap: 7px;
+  gap: 8px;
 }
 
 .piramide div {
   display: grid;
-  grid-template-columns: 70px 1fr;
-  gap: 8px;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 10px;
   align-items: baseline;
+}
+
+/* sem pirâmide: a lista ocupa a linha toda */
+.piramide div:only-child:not(:has(dt)) {
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .piramide dt {
   font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.16em;
+  font-weight: 600;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--taupe);
 }
 
 .piramide dd {
   margin: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--marrom);
 }
 
+/* uma nota nunca quebra no meio (ex.: "pimenta-rosa") */
 .nota {
-  font-size: 12px;
-  background: rgba(216, 201, 180, 0.5);
-  padding: 2px 9px;
-  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.separador {
+  color: var(--taupe);
 }
 
 .nota.marcada {
   background: var(--marrom);
   color: var(--creme);
+  padding: 1px 6px;
+  border-radius: 3px;
 }
 
 .piramide .pendente {
@@ -836,13 +877,19 @@ main {
 }
 
 .fonte {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px dashed rgba(162, 141, 114, 0.35);
   font-size: 11px;
   color: var(--texto-2);
-  margin: 0;
 }
 
 .fonte a {
   color: var(--texto-2);
+}
+
+.fonte a:hover {
+  color: var(--marrom);
 }
 
 .revisar {
@@ -1039,29 +1086,31 @@ main {
   }
 
   .card {
-    grid-template-columns: 116px minmax(0, 1fr);
+    grid-template-columns: 1fr;
   }
 
   .card-foto {
-    min-height: 180px;
-    padding: 10px;
+    min-height: 0;
+    padding: 18px;
+    border-right: 0;
+    border-bottom: 1px solid rgba(162, 141, 114, 0.18);
   }
 
   .card-foto img {
-    max-height: 170px;
+    height: 190px;
   }
 
   .card-texto {
-    padding: 14px 14px 16px;
+    padding: 18px 18px 16px;
   }
 
   .card-texto h4 {
-    font-size: 21px;
+    font-size: 25px;
   }
 
   .piramide div {
-    grid-template-columns: 1fr;
-    gap: 3px;
+    grid-template-columns: 62px minmax(0, 1fr);
+    gap: 8px;
   }
 
   .casa-vizinhas a {

@@ -133,8 +133,8 @@ export default function PaginaCasa({ marca }) {
           )}
         </header>
         <div className="catalogo">
-          {marca.perfumes.map((p) => (
-            <Card key={p.slug} perfume={p} nota={nota} />
+          {marca.perfumes.map((p, i) => (
+            <Card key={p.slug} perfume={p} nota={nota} numero={i + 1} />
           ))}
         </div>
       </section>
