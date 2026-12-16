@@ -16,6 +16,7 @@ const N = CASAS.length
 export default function Carrossel() {
   const faixa = useRef()
   const celulas = useRef([])
+  const linhas = useRef([])
   const [copias, setCopias] = useState(2)
   const st = useRef({ desloc: 0, vel: 0, arrastando: false, moveu: false, x0: 0, d0: 0, ux: 0, ut: 0 })
 
@@ -50,6 +51,9 @@ export default function Carrossel() {
         let x = (((i * w + s.desloc) % L) + L) % L
         if (x > L / 2) x -= L
         c.style.transform = `rotate(${x / raio}rad)`
+        // divisória na fronteira esquerda da célula, por cima de todas (nítida e sem ser coberta)
+        const d = linhas.current[i]
+        if (d) d.style.transform = `rotate(${(x - w / 2) / raio}rad)`
       }
     }
     gsap.ticker.add(quadro)
@@ -125,6 +129,9 @@ export default function Carrossel() {
           )
         }),
       )}
+      {Array.from({ length: copias * N }, (_, i) => (
+        <span key={`linha-${i}`} ref={(el) => (linhas.current[i] = el)} className="carrossel-linha" aria-hidden="true" />
+      ))}
     </nav>
   )
 }
