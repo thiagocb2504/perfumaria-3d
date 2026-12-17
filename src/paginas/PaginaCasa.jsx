@@ -86,7 +86,7 @@ export default function PaginaCasa({ slug }) {
                   rolagem={rolagem}
                   celular={celular}
                   cor={marca.cor_nevoa}
-                  jatoY={celular ? -0.75 : 0}
+                  direcao={celular ? 'pessoa' : [-1, 0, 0.12]}
                   gotas={celular ? 6000 : 12000}
                 />
               </Suspense>

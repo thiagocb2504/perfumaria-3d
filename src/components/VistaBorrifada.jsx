@@ -11,11 +11,13 @@ const DISTANCIA = 7
 
 // Só a borrifada em 3D (gotículas na placa de vídeo), por cima da imagem do frasco.
 // O furo do bico vem medido do Blender (px da imagem) e é levado para a tela com a mesma conta da imagem.
-function CenaBorrifada({ info, rolagem, celular, cor, gotas, jatoY = 0 }) {
+// direcao: para onde o jato vai [x, y, z], ou 'pessoa' = mira em quem olha a tela (celular): as gotas vêm
+// direto para a câmera, crescendo, sem fugir para os cantos
+function CenaBorrifada({ info, rolagem, celular, cor, gotas, direcao = [-1, 0, 0.12] }) {
   const size = useThree((s) => s.size)
   const controle = useRef({
     origem: new THREE.Vector3(),
-    direcao: new THREE.Vector3(-1, jatoY, 0.12).normalize(),
+    direcao: new THREE.Vector3(-1, 0, 0.12).normalize(),
     disparos: [-100, -100],
   })
   const anterior = useRef(null)
@@ -26,7 +28,9 @@ function CenaBorrifada({ info, rolagem, celular, cor, gotas, jatoY = 0 }) {
     const sx = x0 + info.bico[0] * k
     const sy = y0 + info.bico[1] * k
     controle.current.origem.set((sx - size.width / 2) * unidadePorPx, (size.height / 2 - sy) * unidadePorPx, 0)
-    controle.current.direcao.set(-1, jatoY, 0.12).normalize()
+    const o = controle.current.origem
+    if (direcao === 'pessoa') controle.current.direcao.set(-o.x, -o.y + 0.5, DISTANCIA - o.z).normalize()
+    else controle.current.direcao.set(...direcao).normalize()
     // cada apertada no bico acontece quando a rolagem passa pelo instante dela (só descendo)
     const s = rolagem.s
     if (anterior.current !== null) {
