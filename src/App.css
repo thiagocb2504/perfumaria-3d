@@ -24,6 +24,10 @@ html {
 }
 
 /* Um único 3D fixo atrás da página; a página da casa mostra o frasco pela sua "janela" */
+.carregando {
+  min-height: 100svh;
+}
+
 .palco3d {
   position: fixed !important;
   inset: 0;
@@ -41,6 +45,15 @@ main {
 .vista3d {
   position: absolute;
   inset: 0;
+  pointer-events: none;
+}
+
+/* frasco renderizado no Blender (imagens trocadas pela rolagem) */
+.vitrine {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   pointer-events: none;
 }
 
@@ -539,7 +552,7 @@ main {
 /* ---------- página da casa ---------- */
 .casa-palco {
   position: relative;
-  height: 240vh; /* o palco fica parado enquanto a rolagem conduz o frasco */
+  height: 340vh; /* o palco fica parado enquanto a rolagem conduz o frasco (tampa sai devagar) */
 }
 
 .casa-cena {
@@ -1045,7 +1058,7 @@ main {
 
   /* palco: frasco em cima, nome embaixo; a história vem logo depois do palco */
   .casa-palco {
-    height: 210vh;
+    height: 300vh;
   }
 
   .casa-cena {

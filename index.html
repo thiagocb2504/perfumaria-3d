@@ -9,10 +9,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- fontes sem travar a primeira pintura da tela: baixam em paralelo e entram quando chegam -->
     <link
-      rel="stylesheet"
+      rel="preload"
+      as="style"
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@400;500;600;700&family=Shadows+Into+Light+Two&display=swap"
+      onload="this.onload=null;this.rel='stylesheet'"
     />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@400;500;600;700&family=Shadows+Into+Light+Two&display=swap"
+      />
+    </noscript>
+    <script>
+      // na página inicial, a arte de abertura é a maior imagem da tela: pede ela antes de tudo
+      if (!location.hash.startsWith('#/casa/')) {
+        const l = document.createElement('link')
+        l.rel = 'preload'
+        l.as = 'image'
+        l.href = 'abertura.webp'
+        l.fetchPriority = 'high'
+        document.head.appendChild(l)
+      }
+    </script>
     <title>Perfumaí</title>
   </head>
   <body>

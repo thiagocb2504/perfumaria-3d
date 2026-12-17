@@ -60,7 +60,7 @@ def mat(name, color, metal=0.0, rough=0.5, trans=0.0, ior=1.5, spec=None):
     return m
 
 
-TINTA = globals().get("TINTA_LIQUIDO", (0.88, 0.83, 0.62))     # cor do líquido (passa pela luz)
+TINTA = globals().get("TINTA_LIQUIDO", (0.92, 0.89, 0.76))     # cor do líquido (v2: creme bem claro, foto 239,237,226)
 M_VIDRO = mat("BY_Vidro", (1, 1, 1), 0, 0.02, 1.0)
 M_LIQUIDO = mat("BY_Liquido", TINTA, 0, 0.02, 1.0, ior=1.36)  # álcool: índice de refração ~1,36
 M_PRETO = mat("BY_PretoLaca", (0.002, 0.002, 0.002), 0, 0.07, spec=0.3)

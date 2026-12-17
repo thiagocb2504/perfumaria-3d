@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
-import { MARCAS } from '../data/dados.js'
+import { CASAS as TODAS } from '../data/casas.js'
 import { linkCasa } from '../rota.js'
 import { asset } from '../asset.js'
 
 const VELOCIDADE = 16 // px por segundo: passa sozinho, devagar
 // as casas em ordem alfabética
-const CASAS = [...MARCAS].sort((a, b) => a.marca.localeCompare(b.marca, 'pt-BR'))
+const CASAS = [...TODAS].sort((a, b) => a.marca.localeCompare(b.marca, 'pt-BR'))
 const N = CASAS.length
 
 // Carrossel da página inicial: as casas em células lado a lado sobre um arco (como o desenho),

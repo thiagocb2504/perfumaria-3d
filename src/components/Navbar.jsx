@@ -1,14 +1,19 @@
-import { useEffect, useState } from 'react'
-import { AnimatePresence, motion } from 'motion/react'
-import { MARCAS } from '../data/dados.js'
-import { irPara, linkCasa } from '../rota.js'
+import { lazy, Suspense, useEffect, useState } from 'react'
+import { irPara } from '../rota.js'
 import { asset } from '../asset.js'
 
-const campeaoDe = (m) => m.perfumes.find((p) => p.campeao) || m.perfumes[0]
+const carregarSidecar = () => import('./Sidecar.jsx')
+const Sidecar = lazy(carregarSidecar)
 
 // Barra do topo + painel lateral ("sidecar") com as 11 casas.
 export default function Navbar({ rota }) {
   const [aberto, setAberto] = useState(false)
+  // o painel só é montado (e baixado) na primeira vez que vai ser usado
+  const [usou, setUsou] = useState(false)
+  const abrir = () => {
+    setUsou(true)
+    setAberto(true)
+  }
   const [rolou, setRolou] = useState(false)
 
   useEffect(() => {
@@ -53,84 +58,25 @@ export default function Navbar({ rota }) {
           <a href="#/" className={rota.pagina === 'inicio' && !rota.ancora ? 'ativo' : ''}>
             Início
           </a>
-          <button type="button" className={rota.pagina === 'casa' ? 'ativo' : ''} onClick={() => setAberto(true)} aria-expanded={aberto}>
+          <button type="button" className={rota.pagina === 'casa' ? 'ativo' : ''} onClick={abrir} onPointerEnter={carregarSidecar} aria-expanded={aberto}>
             Casas
           </button>
           <a href="#/sobre" onClick={sobre}>
             Sobre
           </a>
         </nav>
-        <button type="button" className="navbar-menu" onClick={() => setAberto(true)} aria-expanded={aberto} aria-label="Abrir menu das casas">
+        <button type="button" className="navbar-menu" onClick={abrir} onPointerEnter={carregarSidecar} aria-expanded={aberto} aria-label="Abrir menu das casas">
           <span />
           <span />
           <span />
         </button>
       </header>
 
-      <AnimatePresence>
-        {aberto && (
-          <>
-            <motion.div
-              key="fundo"
-              className="sidecar-fundo"
-              onClick={fechar}
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              transition={{ duration: 0.35 }}
-            />
-            <motion.aside
-              key="painel"
-              className="sidecar"
-              aria-label="Casas de perfumaria"
-              initial={{ x: '100%' }}
-              animate={{ x: 0 }}
-              exit={{ x: '100%' }}
-              transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-            >
-              <div className="sidecar-topo">
-                <p>As casas</p>
-                <button type="button" onClick={fechar} aria-label="Fechar">
-                  ×
-                </button>
-              </div>
-              <nav className="sidecar-atalhos">
-                <a href="#/" onClick={fechar}>
-                  Início
-                </a>
-                <a href="#/sobre" onClick={sobre}>
-                  Sobre
-                </a>
-              </nav>
-              <motion.ul
-                className="sidecar-lista"
-                initial="fora"
-                animate="dentro"
-                variants={{ dentro: { transition: { staggerChildren: 0.04, delayChildren: 0.15 } } }}
-              >
-                {MARCAS.map((m, i) => {
-                  const c = campeaoDe(m)
-                  return (
-                    <motion.li
-                      key={m.slug}
-                      variants={{ fora: { opacity: 0, x: 24 }, dentro: { opacity: 1, x: 0, transition: { duration: 0.45, ease: [0.22, 1, 0.36, 1] } } }}
-                    >
-                      <a href={linkCasa(m.slug)} onClick={fechar} className={rota.slug === m.slug ? 'ativa' : ''}>
-                        <span className="sidecar-num">{String(i + 1).padStart(2, '0')}</span>
-                        <span className="sidecar-nome">
-                          {m.marca}
-                          <small>{c.nome}</small>
-                        </span>
-                        <img src={asset(`carrossel/${m.slug}.webp`)} alt="" loading="lazy" />
-                      </a>
-                    </motion.li>
-                  )
-                })}
-              </motion.ul>
-            </motion.aside>
-          </>
-        )}
-      </AnimatePresence>
+      {usou && (
+        <Suspense fallback={null}>
+          <Sidecar aberto={aberto} fechar={fechar} sobre={sobre} rota={rota} />
+        </Suspense>
+      )}
     </>
   )
 }

@@ -88,6 +88,12 @@ def main():
                 p["piramide"][k] = list(dict.fromkeys(notas))
         marcas.append(dados)
     json.dump({"marcas": marcas}, open(SAIDA, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    # resumo leve para a página inicial, o menu e o carrossel (o arquivo completo só carrega nas casas)
+    resumo = [
+        {"marca": m["marca"], "slug": m["slug"], "frasco": m.get("frasco", ""), "campeao": next((p for p in m["perfumes"] if p.get("campeao")), m["perfumes"][0])["nome"]}
+        for m in marcas
+    ]
+    json.dump(resumo, open(os.path.join(os.path.dirname(SAIDA), "casas.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     total = sum(len(m["perfumes"]) for m in marcas)
     print(f"ok: {len(marcas)} marcas, {total} perfumes -> {SAIDA}")
     if faltando:

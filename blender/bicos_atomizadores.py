@@ -21,7 +21,7 @@ BICOS = {
     "Amouage_Jubilation40": ("J40", 102.2, (9.6, 12.5), (7.2, 8.5), "ouro"),
     "BDK_GrisCharnel": ("GC", 99.9, (9.5, 9.0), (7.0, 8.0), "preto"),
     "Byredo_RoseNoMansLand": ("BY", 51.7, (9.8, 3.2), (6.6, 10.5), "prata"),
-    "Creed_AventusCologne": ("CR", 89.3, (8.3, 10.5), (6.2, 7.5), "prata"),
+    "Creed_AventusCologne": ("CR", 89.3, (6.4, 10.5), (5.0, 7.5), "prata"),   # cabe na tampa (meia-espessura 8,9 mm)
     "Crivelli_OudMaracuja": ("MC", 74.4, (8.8, 5.5), (6.4, 7.5), "prata"),
     "Initio_OudForGreatness": ("IN", 91.3, None, (7.0, 7.5), "ouro"),
     "MFK_BaccaratRouge540": ("MFK", 71.7, (9.0, 1.6), (7.0, 7.5), "ouro"),
@@ -109,7 +109,10 @@ def criar(colecao, prefixo, z0, anel, botao, acab):
     return ob
 
 
+_SO = globals().get("SO_BICOS")       # opcional: só estas coleções (as outras ficam como estão)
 for colecao, (prefixo, z0, anel, botao, acab) in BICOS.items():
+    if _SO and colecao not in _SO:
+        continue
     ob = criar(colecao, prefixo, z0, anel, botao, acab)
     print(colecao, "->", ob.name, "bocal", tuple(round(v, 1) for v in ob["bocal_mm"]))
 

@@ -1,4 +1,7 @@
-"""Prepara o fundo da página inicial a partir da arte de referência (design/abertura-referencia.png).
+"""OBSOLETO: o fundo agora é a foto original sem texto (design/abertura-original.webp, copiada para
+public/abertura.webp). Rodar este script substituiria a foto original pela versão remendada.
+
+Prepara o fundo da página inicial a partir da arte de referência (design/abertura-referencia.png).
 
 Tira o texto fixo ("BOAS-VINDAS AO", "Perfumaí", botão "SAIBA MAIS") e os riscos do desenho
 do carrossel, preenchendo com o mármore em volta. O texto e o botão passam a ser HTML de verdade.
@@ -15,6 +18,7 @@ from PIL import Image, ImageFilter
 RAIZ = Path(__file__).resolve().parent.parent
 ENTRADA = RAIZ / "design" / "abertura-referencia.png"
 SAIDA = RAIZ / "public" / "abertura.webp"
+FADE_INICIO, FADE_FIM = 470, 615   # px da arte (768 de altura): começo e fim do degradê para o creme
 
 
 def desfoque(a, sigma):
@@ -71,6 +75,13 @@ def main():
     rng = np.random.default_rng(7)
     grao = rng.normal(0, 1.6, (h, w, 1))
     resultado[mascara] += grao[mascara]
+
+    # a faixa de baixo (y 586-768) estava coberta pelo esboço do carrossel: preenchida, fica borrada onde havia
+    # frascos e flores. Ela some num degradê para o creme do site (o carrossel fica por cima dessa faixa).
+    CREME = np.array([243, 237, 227], float)
+    t = np.clip((yy - FADE_INICIO) / (FADE_FIM - FADE_INICIO), 0, 1)
+    t = (t * t * (3 - 2 * t))[..., None]
+    resultado = resultado * (1 - t) + (CREME + grao * 0.6) * t
 
     Image.fromarray(np.clip(resultado, 0, 255).astype(np.uint8)).save(SAIDA, quality=90, method=6)
     print(f"salvo {SAIDA.relative_to(RAIZ)} ({SAIDA.stat().st_size // 1024} KB), {mascara.mean():.1%} preenchido")

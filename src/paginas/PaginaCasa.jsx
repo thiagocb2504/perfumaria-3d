@@ -1,20 +1,23 @@
-import { useMemo, useRef, useState } from 'react'
+import { lazy, Suspense, useMemo, useRef, useState } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useGSAP } from '@gsap/react'
-import { View } from '@react-three/drei'
-import CenaFrasco from '../components/CenaFrasco.jsx'
 import Card from '../components/Card.jsx'
-import { SEQUENCIA } from '../components/Frasco.jsx'
+import { SEQUENCIA } from '../components/sequencia.js'
+import FrascoVitrine from '../components/FrascoVitrine.jsx'
 import { MARCAS, notasDe } from '../data/dados.js'
+import { VITRINES } from '../data/vitrines.js'
 import { linkCasa } from '../rota.js'
 import { useCelular } from '../useCelular.js'
 
 const NOTAS_VISIVEIS = 14
+const Vista3D = lazy(() => import('../components/Vista3D.jsx'))
+const VistaBorrifada = lazy(() => import('../components/VistaBorrifada.jsx'))
 
 // Página de uma casa: palco fixo com a história e o frasco 3D do campeão (a rolagem tira a tampa,
 // borrifa e fecha), depois o catálogo de 10 perfumes com filtro por nota e as casas vizinhas.
-export default function PaginaCasa({ marca }) {
+export default function PaginaCasa({ slug }) {
+  const marca = MARCAS.find((m) => m.slug === slug)
   const raiz = useRef()
   const palco = useRef()
   const rolagem = useMemo(() => ({ s: 0 }), [])
@@ -27,6 +30,7 @@ export default function PaginaCasa({ marca }) {
   const anterior = MARCAS[(indice - 1 + total) % total]
   const proxima = MARCAS[(indice + 1) % total]
   const campeao = marca.perfumes.find((p) => p.campeao) || marca.perfumes[0]
+  const vitrine = VITRINES[marca.slug]
 
   // notas desta casa, das mais frequentes para as menos
   const notas = useMemo(() => {
@@ -44,7 +48,7 @@ export default function PaginaCasa({ marca }) {
         {
           s: SEQUENCIA.duracao,
           ease: 'none',
-          scrollTrigger: { trigger: palco.current, start: 'top top', end: 'bottom bottom', scrub: 0.6 },
+          scrollTrigger: { trigger: palco.current, start: 'top top', end: 'bottom bottom', scrub: 1.4 },
         },
       )
       gsap.from('.casa-texto > *', { y: 36, autoAlpha: 0, stagger: 0.08, duration: 0.9, ease: 'power3.out', delay: 0.1 })
@@ -72,20 +76,37 @@ export default function PaginaCasa({ marca }) {
     <div ref={raiz} className="casa" style={{ '--cor-marca': marca.cor_nevoa }}>
       <section className="casa-palco" ref={palco}>
         <div className="casa-cena">
-          <View className="vista3d" index={1}>
-            <CenaFrasco
-              frasco={marca}
-              rolagem={rolagem}
-              lado={celular ? 0 : 0.13}
-              alto={celular ? 0 : 0.05}
-              centroPx={celular ? window.innerHeight * 0.33 : undefined}
-              tamanho={celular ? 0.72 : 0.85}
-              ocupa={celular ? 0.86 : 0.42}
-              centrarBancada={celular}
-              jatoY={celular ? -0.75 : 0}
-              gotas={celular ? 6000 : 12000}
-            />
-          </View>
+          {vitrine ? (
+            <>
+              {/* frasco renderizado no Blender (aparece na hora); a borrifada em 3D entra depois, por cima */}
+              <FrascoVitrine slug={marca.slug} info={vitrine} rolagem={rolagem} celular={celular} nome={campeao.nome} />
+              <Suspense fallback={null}>
+                <VistaBorrifada
+                  info={vitrine}
+                  rolagem={rolagem}
+                  celular={celular}
+                  cor={marca.cor_nevoa}
+                  jatoY={celular ? -0.75 : 0}
+                  gotas={celular ? 6000 : 12000}
+                />
+              </Suspense>
+            </>
+          ) : (
+            <Suspense fallback={<div className="vista3d" />}>
+              <Vista3D
+                frasco={marca}
+                rolagem={rolagem}
+                lado={celular ? 0 : 0.13}
+                alto={celular ? 0 : 0.05}
+                centroPx={celular ? window.innerHeight * 0.33 : undefined}
+                tamanho={celular ? 0.72 : 0.85}
+                ocupa={celular ? 0.86 : 0.42}
+                centrarBancada={celular}
+                jatoY={celular ? -0.75 : 0}
+                gotas={celular ? 6000 : 12000}
+              />
+            </Suspense>
+          )}
           <div className="casa-texto">
             <p className="rotulo">
               Casa {String(indice + 1).padStart(2, '0')} <span>/ {total}</span>

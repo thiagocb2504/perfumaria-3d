@@ -87,8 +87,8 @@ try:
     M_VIDRO.use_raytrace_refraction = True
 except AttributeError:
     pass
-M_CETIM = mat("J40_OuroCetim", (0.40, 0.26, 0.09), 0.8, 0.45)   # cor medida na foto
-M_OURO = mat("J40_OuroPolido", (1.0, 0.77, 0.40), 1, 0.12)
+M_CETIM = mat("J40_OuroCetim", (0.62, 0.44, 0.20), 0.9, 0.30)   # v2: cetim mais dourado e com brilho nas bordas, como a foto
+M_OURO = mat("J40_OuroPolido", (0.88, 0.64, 0.30), 1, 0.10)   # v2: ouro mais fundo
 M_SAFIRA = mat("J40_Safira", (0.005, 0.012, 0.12), 0, 0.04)
 M_TEXTO = mat_imagem("J40_Texto", "j40_texto.png", 0, 0.6, cor_da_imagem=False)
 bsdf(M_TEXTO).inputs["Base Color"].default_value = (0.006, 0.005, 0.004, 1)

@@ -75,7 +75,7 @@ def absorcao(m, cor, densidade):
 
 # vidro azul-marinho tingido na massa (a base, só de vidro, é a parte mais escura da foto) e líquido azul mais claro
 M_VIDRO = mat("MC_VidroAzul", tuple(G.get("MC_SUP_VIDRO", (0.96, 0.97, 1.0))), 0, 0.03, 1.0)
-absorcao(M_VIDRO, tuple(G.get("MC_ABS_VIDRO", (0.227, 0.227, 0.387))), float(G.get("MC_DENS_VIDRO", 150)))
+absorcao(M_VIDRO, tuple(G.get("MC_ABS_VIDRO", (0.227, 0.227, 0.387))), float(G.get("MC_DENS_VIDRO", 220))   # v2: base maciça mais escura (foto 26, 25, 41))
 # parede interna da cavidade: mesmo vidro, mas sem refração (IOR 1) -> a fina folga de ar não causa reflexão interna;
 # o líquido refrata como vidro -> líquido (1,36 / 1,5), como no frasco real (líquido encostado no vidro)
 # (um só material: o IOR vem do atributo de face "interno" -> 1,5 por fora, 1,0 na parede da cavidade;
@@ -89,10 +89,10 @@ mr_v.inputs["To Min"].default_value, mr_v.inputs["To Max"].default_value = 1.5, 
 nt_v.links.new(at_v.outputs["Fac"], mr_v.inputs["Value"])
 nt_v.links.new(mr_v.outputs["Result"], bsdf(M_VIDRO).inputs["IOR"])
 M_LIQUIDO = mat("MC_Liquido", (1.0, 1.0, 1.0), 0, 0.02, 1.0, ior=1.36 / 1.5)
-absorcao(M_LIQUIDO, tuple(G.get("MC_ABS_LIQ", (0.095, 0.152, 0.461))), float(G.get("MC_DENS_LIQ", 100)))
-M_ACO = mat("MC_AcoEscovado", tuple(G.get("MC_COR_ACO", (0.62, 0.62, 0.63))), 1, float(G.get("MC_RUG_ACO", 0.38)))
+absorcao(M_LIQUIDO, tuple(G.get("MC_ABS_LIQ", (0.07, 0.13, 0.46))), float(G.get("MC_DENS_LIQ", 100)))   # v2: azul mais puro, como na foto (42, 49, 87)
+M_ACO = mat("MC_AcoEscovado", tuple(G.get("MC_COR_ACO", (0.62, 0.62, 0.63))), 1, float(G.get("MC_RUG_ACO", 0.32)))
 M_PRATA = mat("MC_PrataPolida", (0.92, 0.92, 0.93), 1, 0.08)
-M_TUBO = mat("MC_Tubo", (0.9, 0.92, 0.97), 0, 0.15, 1.0, ior=1.49 / 1.36)   # dentro do líquido: quase some
+M_TUBO = mat("MC_Tubo", (0.9, 0.92, 0.97), 0, 0.15, 1.0, ior=1.02)   # v2: na foto o tubo não aparece   # dentro do líquido: quase some
 M_ROTULO = mat("MC_Rotulo", (1, 1, 1), 0, 0.85, spec=0.05)
 img = bpy.data.images.load(os.path.join(PASTA, "texturas", "mc_rotulo.png"), check_existing=True)
 img.reload()
@@ -172,7 +172,7 @@ corpo.visible_shadow = False
 torno("MC_Liquido", perfil_cavidade(0.0), M_LIQUIDO)
 
 # válvula por dentro (plástico translúcido): coluna larga no gargalo e corpo com fundo em U (y=794 na foto)
-M_VALV = mat("MC_Valvula", (0.95, 0.96, 0.99), 0, 0.12, 1.0, ior=1.04)   # plástico cheio de perfume: só o contorno aparece
+M_VALV = mat("MC_Valvula", (0.95, 0.96, 0.99), 0, 0.35, 1.0, ior=1.02)   # v2: só um contorno discreto, como na foto   # plástico cheio de perfume: só o contorno aparece
 absorcao(M_VALV, tuple(G.get("MC_ABS_LIQ", (0.233, 0.31, 0.76))), float(G.get("MC_DENS_LIQ", 100)))
 R_V, R_VC, Z_U = float(G.get("MC_R_VALV", 28)), float(G.get("MC_R_VALV_TOPO", 38)), Zp(794)
 torno("MC_Valvula", [(0, Z_U)] + arco(0, Z_U + R_V, R_V, -90, 0, 8)[1:] + [(R_V, Zp(500)), (R_VC, Zp(500)), (R_VC, Zp(459)), (0, Zp(459))], M_VALV)
@@ -204,7 +204,7 @@ M_ACO.node_tree.links.new(te.outputs["Color"], nm_.inputs["Color"])
 M_ACO.node_tree.links.new(nm_.outputs["Normal"], bsdf(M_ACO).inputs["Normal"])
 # escovado: reflexo anisotrópico (espalha o brilho ao longo do eixo, como os riscos verticais da foto)
 p_aco = bsdf(M_ACO)
-p_aco.inputs["Anisotropic"].default_value = float(G.get("MC_ANISO", 0.85))
+p_aco.inputs["Anisotropic"].default_value = float(G.get("MC_ANISO", 0.6))   # v2: riscos menos marcados, como o escovado suave da foto
 p_aco.inputs["Anisotropic Rotation"].default_value = 0.25   # 90°: espalha ao longo do eixo (vertical)
 for n_ in [n_ for n_ in M_ACO.node_tree.nodes if n_.type == "TANGENT"]:
     M_ACO.node_tree.nodes.remove(n_)

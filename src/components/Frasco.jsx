@@ -4,6 +4,7 @@ import { useFrame } from '@react-three/fiber'
 import { ContactShadows, RoundedBox, useGLTF } from '@react-three/drei'
 import { rolagem as rolagemAbertura } from '../rolagem.js'
 import Borrifada from './Borrifada.jsx'
+import { SEQUENCIA } from './sequencia.js'
 
 // Os modelos vêm do Blender em tamanho real (metros), cada um com uma altura.
 // Todos são ajustados para ALTURA unidades na cena, com a base em BASE_Y.
@@ -11,13 +12,6 @@ const ALTURA = 2.6
 const BASE_Y = -1.3
 
 // Sequência da abertura, em "segundos" de rolagem (o "s" vem da rolagem da página, via GSAP).
-export const SEQUENCIA = {
-  duracao: 9.9,
-  desloca: [0.2, 2.4], // frasco vai para a direita, abrindo espaço para o texto à esquerda
-  tiraTampa: [0.8, 3.0], // tampa sobe, faz um arco e pousa em pé na bancada
-  disparos: [3.5, 4.9], // duas apertadas no bico
-  poeTampa: [7.2, 9.4], // tampa volta pelo mesmo caminho e encaixa
-}
 const DESLOCAMENTO = 1.5 // unidades da cena para a direita
 const SUBIDA_TAMPA = 0.03 // metros (modelo em tamanho real): o bastante para a tampa passar do bico
 const SUAVIDADE = 5 // quanto o frasco "persegue" a rolagem (menor = mais macio e atrasado)

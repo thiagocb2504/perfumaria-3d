@@ -28,3 +28,5 @@ blender/referencias/
 # prévias geradas pelo Blender
 blender/previas/
 *.blend1
+# sequências renderizadas da vitrine (PNG bruto; o site usa public/vitrine em WebP)
+blender/sequencias/

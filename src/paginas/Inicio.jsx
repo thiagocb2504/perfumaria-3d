@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react'
 import gsap from 'gsap'
 import { useGSAP } from '@gsap/react'
 import Carrossel from '../components/Carrossel.jsx'
-import { MARCAS } from '../data/dados.js'
+import { CASAS } from '../data/casas.js'
 import { asset } from '../asset.js'
 import { irPara, linkCasa } from '../rota.js'
 
@@ -73,8 +73,8 @@ export default function Inicio({ ancora }) {
             </li>
           ))}
         </ul>
-        <a className="botao" href={linkCasa(MARCAS[0].slug)}>
-          Começar por {MARCAS[0].marca}
+        <a className="botao" href={linkCasa(CASAS[0].slug)}>
+          Começar por {CASAS[0].marca}
         </a>
       </section>
     </div>
