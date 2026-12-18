@@ -66,7 +66,7 @@ export default function App() {
     if (vitrine) {
       l.as = 'image'
       l.fetchPriority = 'high'
-      l.href = asset(`vitrine/${marca.slug}/q00.webp?v=${vitrine.versao || 1}`)
+      l.href = asset(`vitrine/${marca.slug}/${vitrine.modo === 'tampa' ? 'inicio' : 'q00'}.webp?v=${vitrine.versao || 1}`)
     } else {
       l.as = 'fetch'
       l.crossOrigin = 'anonymous'
