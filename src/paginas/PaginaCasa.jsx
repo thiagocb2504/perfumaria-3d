@@ -87,7 +87,7 @@ export default function PaginaCasa({ slug }) {
                   celular={celular}
                   cor={marca.cor_nevoa}
                   direcao={celular ? 'pessoa' : [-1, 0, 0.12]}
-                  gotas={celular ? 6000 : 12000}
+                  gotas={12000}
                 />
               </Suspense>
             </>

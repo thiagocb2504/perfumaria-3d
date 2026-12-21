@@ -23,7 +23,8 @@ html {
   color: var(--marrom);
 }
 
-/* Um único 3D fixo atrás da página; a página da casa mostra o frasco pela sua "janela" */
+/* Um único 3D fixo na frente da página (e abaixo do menu): o borrifo passa por cima do frasco e do texto.
+   Fora das "janelas" ele é transparente e nunca recebe toque. */
 .carregando {
   min-height: 100svh;
 }
@@ -33,7 +34,7 @@ html {
   inset: 0;
   width: 100vw !important;
   height: 100vh !important;
-  z-index: 0;
+  z-index: 2;
   pointer-events: none;
 }
 

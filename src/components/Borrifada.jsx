@@ -6,8 +6,12 @@ import { useFrame, useThree } from '@react-three/fiber'
 // Cada gotícula é lançada no cone do jato, freia no ar (arrasto) e cai com a gravidade.
 // Todo o movimento é calculado na placa de vídeo (shader); o JavaScript só passa o tempo,
 // a posição do bico, a direção do jato e o instante de cada borrifada (até 2 seguidas).
-const QUANTIDADE = 14000 // no celular a cena passa menos (prop quantidade)
+const QUANTIDADE = 14000
 export const DURACAO_JATO = 0.45 // segundos de cada apertada no bico
+
+// forma do jato: abertura do cone, velocidade e freio do ar (multiplicadores), gravidade,
+// tamanho das gotículas (multiplicador) e fração de gotas maiores
+const JATO_PADRAO = { abertura: 0.2, velocidade: 1, freio: 1, gravidade: 1.1, tamanho: 1, grandes: 0.07 }
 
 const vertexShader = /* glsl */ `
   uniform float uTempo;
@@ -15,6 +19,12 @@ const vertexShader = /* glsl */ `
   uniform vec3 uDirecao;
   uniform vec2 uDisparos;  // início de cada borrifada (tempo do relógio)
   uniform float uPixels;   // pixels por unidade a 1 unidade da câmera
+  uniform float uAbertura;
+  uniform float uVelocidade;
+  uniform float uFreio;
+  uniform float uGravidade;
+  uniform float uTamanho;
+  uniform float uGrandes;
   attribute vec4 aSorteio; // 4 números aleatórios por gotícula
   attribute float aFase;
   varying float vAlfa;
@@ -28,7 +38,7 @@ const vertexShader = /* glsl */ `
   }
 
   void main() {
-    float grande = step(0.93, aSorteio.w);          // 7% de gotas maiores
+    float grande = step(1.0 - uGrandes, aSorteio.w); // algumas gotas maiores
     float vida = mix(1.3, 2.1, aSorteio.x);
     float t = mod(uTempo + aFase * vida, vida);     // idade da gotícula
     float saida = uTempo - t;                       // quando saiu do bico
@@ -39,24 +49,26 @@ const vertexShader = /* glsl */ `
     vec3 lado = normalize(cross(uDirecao, vec3(0.0, 0.0, 1.0)));
     vec3 frente = normalize(cross(lado, uDirecao));
     float ang = aSorteio.z * 6.2832;
-    float abre = 0.20 * sqrt(aSorteio.y);
+    float abre = uAbertura * sqrt(aSorteio.y);
     vec3 dir = normalize(uDirecao + (lado * cos(ang) + frente * sin(ang)) * abre);
 
     // velocidade cai no fim da apertada (pressão acabando)
-    float v = mix(3.8, 6.2, fract(aSorteio.y * 7.31)) * mix(1.0, 0.55, j * j);
-    float k = mix(2.3, 1.1, grande);                // gotas grandes freiam menos
-    float g = 1.1;
+    float v = mix(3.8, 6.2, fract(aSorteio.y * 7.31)) * mix(1.0, 0.55, j * j) * uVelocidade;
+    float k = mix(2.3, 1.1, grande) * uFreio;       // gotas grandes freiam menos
+    float g = uGravidade;
     float e = 1.0 - exp(-k * t);
     vec3 p = uOrigem + dir * v * e / k;
     p.y += -g / k * t + g / (k * k) * e;            // gravidade com arrasto
 
     vec4 mv = modelViewMatrix * vec4(p, 1.0);
     gl_Position = projectionMatrix * mv;
-    float tamanho = mix(0.008, 0.020, aSorteio.w) + grande * 0.020;
-    gl_PointSize = max(1.5, tamanho * uPixels / -mv.z) * ativa;
+    float tamanho = (mix(0.008, 0.020, aSorteio.w) + grande * 0.020) * uTamanho;
+    float longe = max(-mv.z, 0.05);
+    gl_PointSize = max(1.5, tamanho * uPixels / longe) * ativa;
 
     float fim = 1.0 - smoothstep(0.55, 1.0, t / vida); // evapora no fim
     vAlfa = ativa * smoothstep(0.0, 0.04, t) * fim * mix(0.75, 1.0, grande);
+    vAlfa *= smoothstep(0.6, 2.2, longe);           // some antes de encostar em quem olha
   }
 `
 
@@ -85,7 +97,7 @@ const fragmentShader = /* glsl */ `
 /**
  * controle (ref): { origem: Vector3, direcao: Vector3, disparos: [t1, t2] } — atualizado a cada quadro pelo Frasco.
  */
-export default function Borrifada({ cor, controle, quantidade = QUANTIDADE }) {
+export default function Borrifada({ cor, controle, quantidade = QUANTIDADE, jato }) {
   const material = useRef()
   const { size, camera, gl } = useThree()
 
@@ -112,10 +124,23 @@ export default function Borrifada({ cor, controle, quantidade = QUANTIDADE }) {
       uDisparos: { value: new THREE.Vector2(-100, -100) },
       uPixels: { value: 1 },
       uCor: { value: new THREE.Color() },
+      uAbertura: { value: 0 },
+      uVelocidade: { value: 0 },
+      uFreio: { value: 0 },
+      uGravidade: { value: 0 },
+      uTamanho: { value: 0 },
+      uGrandes: { value: 0 },
     }),
     [],
   )
   uniforms.uCor.value.set(cor)
+  const forma = { ...JATO_PADRAO, ...jato }
+  uniforms.uAbertura.value = forma.abertura
+  uniforms.uVelocidade.value = forma.velocidade
+  uniforms.uFreio.value = forma.freio
+  uniforms.uGravidade.value = forma.gravidade
+  uniforms.uTamanho.value = forma.tamanho
+  uniforms.uGrandes.value = forma.grandes
   uniforms.uPixels.value = (size.height * gl.getPixelRatio()) / (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2))
 
   useFrame((state) => {

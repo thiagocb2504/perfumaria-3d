@@ -8,11 +8,15 @@ import { enquadrar } from './vitrine.js'
 
 const CAMPO_VISAO = 40
 const DISTANCIA = 7
+const PERTO = 3 // até onde a mira do celular é calculada (unidades na frente do frasco)
+
+// jato que vem para perto da câmera: gotículas mais finas (elas crescem ao chegar perto) e com mais alcance
+const JATO_PESSOA = { abertura: 0.2, velocidade: 1.15, freio: 0.85, gravidade: 0.8, tamanho: 0.8, grandes: 0.04 }
 
 // Só a borrifada em 3D (gotículas na placa de vídeo), por cima da imagem do frasco.
 // O furo do bico vem medido do Blender (px da imagem) e é levado para a tela com a mesma conta da imagem.
-// direcao: para onde o jato vai [x, y, z], ou 'pessoa' = mira em quem olha a tela (celular): as gotas vêm
-// direto para a câmera, crescendo, sem fugir para os cantos
+// direcao: para onde o jato vai [x, y, z], ou 'pessoa' = vem para quem olha a tela (celular), passando
+// pela esquerda: reto na câmera o cone é visto de ponta e vira uma "explosão" em volta do bico
 function CenaBorrifada({ info, rolagem, celular, cor, gotas, direcao = [-1, 0, 0.12] }) {
   const size = useThree((s) => s.size)
   const controle = useRef({
@@ -29,7 +33,12 @@ function CenaBorrifada({ info, rolagem, celular, cor, gotas, direcao = [-1, 0, 0
     const sy = y0 + info.bico[1] * k
     controle.current.origem.set((sx - size.width / 2) * unidadePorPx, (size.height / 2 - sy) * unidadePorPx, 0)
     const o = controle.current.origem
-    if (direcao === 'pessoa') controle.current.direcao.set(-o.x, -o.y + 0.5, DISTANCIA - o.z).normalize()
+    if (direcao === 'pessoa') {
+      // ponto a PERTO unidades na frente do frasco que, na tela, fica além da borda esquerda e na altura do bico
+      const escala = (DISTANCIA - PERTO) / DISTANCIA
+      const largura = size.width * unidadePorPx
+      controle.current.direcao.set(-0.9 * largura * escala - o.x, o.y * escala - o.y, PERTO).normalize()
+    }
     else controle.current.direcao.set(...direcao).normalize()
     // cada apertada no bico acontece quando a rolagem passa pelo instante dela (só descendo)
     const s = rolagem.s
@@ -44,7 +53,7 @@ function CenaBorrifada({ info, rolagem, celular, cor, gotas, direcao = [-1, 0, 0
   return (
     <>
       <PerspectiveCamera makeDefault position={[0, 0, DISTANCIA]} fov={CAMPO_VISAO} />
-      <Borrifada cor={cor} controle={controle} quantidade={gotas} />
+      <Borrifada cor={cor} controle={controle} quantidade={gotas} jato={direcao === 'pessoa' ? JATO_PESSOA : undefined} />
     </>
   )
 }
