@@ -212,6 +212,40 @@ main {
   margin-left: auto;
 }
 
+.navbar-direita {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-carrinho {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: var(--marrom);
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.navbar-carrinho span {
+  position: absolute;
+  top: 4px;
+  right: 1px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 18px;
+  text-align: center;
+  color: var(--creme);
+  background: var(--marrom);
+  border-radius: 9px;
+}
+
 /* ---------- painel lateral das casas ---------- */
 .sidecar-fundo {
   position: fixed;
@@ -890,6 +924,33 @@ main {
   font-size: 12px;
 }
 
+.card-comprar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: auto 0 16px;
+  padding: 11px 14px;
+  font-size: 13px;
+  color: var(--marrom);
+  text-decoration: none;
+  border: 1px solid var(--marrom);
+  transition: background 0.3s, color 0.3s;
+}
+
+.card-comprar:hover {
+  color: var(--creme);
+  background: var(--marrom);
+}
+
+.casa-comprar {
+  margin-left: 24px;
+}
+
+.sobre-loja {
+  margin-left: 14px;
+}
+
 .fonte {
   margin-top: auto;
   padding-top: 12px;
@@ -1049,6 +1110,10 @@ main {
 
   .sobre-destaques {
     grid-template-columns: 1fr;
+  }
+
+  .sobre-loja {
+    margin: 14px 0 0;
   }
 
   .sobre-destaques li {

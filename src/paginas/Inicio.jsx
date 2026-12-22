@@ -4,6 +4,7 @@ import { useGSAP } from '@gsap/react'
 import Carrossel from '../components/Carrossel.jsx'
 import { CASAS } from '../data/casas.js'
 import { asset } from '../asset.js'
+import { LOJA_ATIVA } from '../loja/ativa.js'
 import { irPara, linkCasa } from '../rota.js'
 
 const DESTAQUES = [
@@ -76,6 +77,11 @@ export default function Inicio({ ancora }) {
         <a className="botao" href={linkCasa(CASAS[0].slug)}>
           Começar por {CASAS[0].marca}
         </a>
+        {LOJA_ATIVA && (
+          <a className="botao sobre-loja" href="#/loja">
+            Ver a loja
+          </a>
+        )}
       </section>
     </div>
   )

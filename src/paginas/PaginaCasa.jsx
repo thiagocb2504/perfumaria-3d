@@ -8,6 +8,8 @@ import FrascoVitrine from '../components/FrascoVitrine.jsx'
 import { MARCAS, notasDe } from '../data/dados.js'
 import { VITRINES } from '../data/vitrines.js'
 import { linkCasa } from '../rota.js'
+import { LOJA_ATIVA } from '../loja/ativa.js'
+import { useDados } from '../loja/api.js'
 import { useCelular } from '../useCelular.js'
 
 const NOTAS_VISIVEIS = 14
@@ -24,6 +26,9 @@ export default function PaginaCasa({ slug }) {
   const [nota, setNota] = useState(null)
   const [todas, setTodas] = useState(false)
   const celular = useCelular()
+  // sem a API a página continua inteira: só ficam faltando os preços
+  const { dados: loja } = useDados(LOJA_ATIVA ? `/produtos?casa=${slug}` : null)
+  const precoDe = (p) => loja?.produtos.find((x) => x.slug === p.slug)?.preco_min
 
   const indice = MARCAS.indexOf(marca)
   const total = MARCAS.length
@@ -121,6 +126,11 @@ export default function PaginaCasa({ slug }) {
                 Site oficial ↗
               </a>
             )}
+            {LOJA_ATIVA && (
+              <a className="casa-site casa-comprar" href={`#/perfume/${campeao.slug}`}>
+                Comprar
+              </a>
+            )}
             <p className="casa-dica">Role para abrir o frasco</p>
           </div>
         </div>
@@ -155,7 +165,7 @@ export default function PaginaCasa({ slug }) {
         </header>
         <div className="catalogo">
           {marca.perfumes.map((p, i) => (
-            <Card key={p.slug} perfume={p} nota={nota} numero={i + 1} />
+            <Card key={p.slug} perfume={p} nota={nota} numero={i + 1} preco={precoDe(p)} />
           ))}
         </div>
       </section>

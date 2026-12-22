@@ -1,4 +1,6 @@
 import { notasDe } from '../data/dados.js'
+import { LOJA_ATIVA } from '../loja/ativa.js'
+import { reais } from '../loja/formato.js'
 
 const CAMADAS = [
   ['topo', 'Topo'],
@@ -29,7 +31,7 @@ function Fontes({ texto }) {
 
 // Card do catálogo: foto recortada à esquerda; à direita, em blocos fixos,
 // cabeçalho (número + nome), história, pirâmide olfativa e fontes sempre no rodapé.
-export default function Card({ perfume, nota, numero }) {
+export default function Card({ perfume, nota, numero, preco }) {
   const tem = nota ? notasDe(perfume).includes(nota) : true
   // aviso só quando as próprias notas ainda precisam de conferência (outras observações ficam nos dados)
   const revisar = Boolean(perfume.revisar_notas)
@@ -77,6 +79,13 @@ export default function Card({ perfume, nota, numero }) {
             ))}
           </dl>
         </section>
+
+        {LOJA_ATIVA && (
+          <a className="card-comprar" href={`#/perfume/${perfume.slug}`}>
+            <span>{preco ? `a partir de ${reais(preco)}` : 'Tamanhos e preços'}</span>
+            <strong>Comprar</strong>
+          </a>
+        )}
 
         <footer className="fonte">
           Fontes das notas: <Fontes texto={perfume.fonte_notas} />

@@ -24,7 +24,7 @@
     </noscript>
     <script>
       // na página inicial, a arte de abertura é a maior imagem da tela: pede ela antes de tudo
-      if (!location.hash.startsWith('#/casa/')) {
+      if (/^(#\/?(sobre)?)?$/.test(location.hash)) {
         const l = document.createElement('link')
         l.rel = 'preload'
         l.as = 'image'

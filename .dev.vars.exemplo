@@ -1,0 +1,6 @@
+# Copie para .dev.vars e preencha para pagar pelo Stripe em modo de teste.
+# Sem este arquivo a loja usa a tela de pagamento simulado.
+# Chaves em https://dashboard.stripe.com/test/apikeys (só as de teste: a loja recusa chave de verdade).
+STRIPE_SECRET_KEY=sk_test_...
+# "stripe listen --forward-to localhost:8787/api/stripe/webhook" mostra este valor
+STRIPE_WEBHOOK_SECRET=whsec_...

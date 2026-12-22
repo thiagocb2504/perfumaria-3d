@@ -34,3 +34,10 @@ blender/previas/
 *.blend1
 # sequências renderizadas da vitrine (PNG bruto; o site usa public/vitrine em WebP)
 blender/sequencias/
+
+# servidor local (banco D1 e segredos) e resultados dos testes
+.wrangler/
+.dev.vars*
+!.dev.vars.exemplo
+test-results/
+playwright-report/

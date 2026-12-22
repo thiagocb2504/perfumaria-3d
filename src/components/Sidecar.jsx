@@ -3,6 +3,7 @@ import { AnimatePresence, LazyMotion, domAnimation, m as motion } from 'motion/r
 import { CASAS } from '../data/casas.js'
 import { linkCasa } from '../rota.js'
 import { asset } from '../asset.js'
+import { LOJA_ATIVA } from '../loja/ativa.js'
 
 // Painel lateral com as 11 casas. Fica num pacote à parte (com a biblioteca de animação),
 // baixado só quando o menu vai ser usado, para não pesar na abertura do site.
@@ -44,6 +45,16 @@ export default function Sidecar({ aberto, fechar, sobre, rota }) {
                 <a href="#/sobre" onClick={sobre}>
                   Sobre
                 </a>
+                {LOJA_ATIVA && (
+                  <>
+                    <a href="#/loja" onClick={fechar}>
+                      Loja
+                    </a>
+                    <a href="#/conta" onClick={fechar}>
+                      Conta
+                    </a>
+                  </>
+                )}
               </nav>
               <motion.ul
                 className="sidecar-lista"
