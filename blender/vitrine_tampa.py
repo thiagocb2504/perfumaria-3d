@@ -84,7 +84,7 @@ chao = bpy.data.objects.get("Vit_Chao")
 AMOSTRAS = sc.cycles.samples
 AMOSTRAS_T = int(G.get("AMOSTRAS_TAMPA", 32))
 fila = [("inicio", 0.0, "inteiro"), ("sem", 0.0, "sem"), ("fim", 1.0, "inteiro")] + [(f"t{k:02d}", u, "tampa") for k, u in enumerate(us_t)]
-bpy.app.driver_namespace["vit_fila"] = fila
+bpy.app.driver_namespace["vit_fila"] = fila if G.get("RENDER", True) else []
 
 
 def render(nome, u, tipo):

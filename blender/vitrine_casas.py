@@ -24,9 +24,9 @@ CASAS = {
     "bdk": dict(tampa=['GC_Tampa'], colecao="BDK_GrisCharnel", prefixo="GC", estudio=[],
                 luz=dict(L_CHAVE=45, L_PREENCH=34, L_AMB=0.3, L_CONTRA=5, L_TAM=1.2, FUNDO=(0.93, 0.88, 0.82),
                          LADOS_ESCUROS=0.0, LUZ_REFLEXO=True, LUZ_TRANSMISSAO=True, PISO_BRANCO=True, L_PISO=1.5, REBOTES=32)),
-    "amouage": dict(tampa=['J40_Tampa', 'J40_Safira', 'J40_SafiraAro'], colecao="Amouage_Jubilation40", prefixo="J40", estudio=[],
-                    luz=dict(L_CHAVE=45, L_PREENCH=34, L_AMB=0.6, L_CONTRA=5, L_TAM=1.2, FUNDO=(0.93, 0.88, 0.82),
-                             LADOS_ESCUROS=0.0, LUZ_REFLEXO=True, LUZ_TRANSMISSAO=True, REBOTES=16)),
+    "amouage": dict(tampa=['J40_Tampa', 'J40_Safira', 'J40_SafiraAro'], colecao="Amouage_Jubilation40", prefixo="J40", estudio=["PrevX_Reflexos_Amouage"],   # estudio_amouage.py
+                    luz=dict(L_CHAVE=34, L_PREENCH=16, L_AMB=0.75, L_CONTRA=5, L_TAM=1.2, FUNDO=(0.93, 0.88, 0.82),
+                             LADOS_ESCUROS=0.0, LUZ_REFLEXO=True, LUZ_TRANSMISSAO=False, REBOTES=16)),
     "creed": dict(tampa=['CR_Tampa'], colecao="Creed_AventusCologne", prefixo="CR", estudio=["PrevX_Reflexos_Creed"],   # estudio_reflexos.py: E_BASE .95, E_FORTE 4, E_FRACA 2.5, E_TETO 2, E_CHAO .25
                   script=dict(COR_PRATA=(0.75, 0.75, 0.77), RUGOSIDADE_PRATA=0.12),
                   luz=dict(L_CHAVE=45, L_PREENCH=34, L_AMB=1.8, L_CONTRA=5, L_TAM=1.2, FUNDO=(0.79, 0.78, 0.75),

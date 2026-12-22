@@ -25,6 +25,10 @@ dist-ssr
 
 # fotos oficiais das marcas (só referência de estudo, não versionar)
 blender/referencias/
+# recortes das fotos oficiais usados como cor dos frascos (gerados por preparar_camadas.py e preparar_amouage.py)
+blender/texturas/foto/
+blender/texturas/j40_f_*.png
+blender/texturas/j40_sol_foto.png
 # prévias geradas pelo Blender
 blender/previas/
 *.blend1

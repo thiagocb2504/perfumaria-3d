@@ -18,7 +18,7 @@ SEG = 48
 
 # coleção: (prefixo, z da base em mm, anel (raio, altura) ou None, botão (raio, altura), acabamento)
 BICOS = {
-    "Amouage_Jubilation40": ("J40", 102.2, (9.6, 12.5), (7.2, 8.5), "ouro"),
+    "Amouage_Jubilation40": ("J40", 103.6, (9.6, 12.5), (7.2, 8.5), "ouro"),
     "BDK_GrisCharnel": ("GC", 99.9, (9.5, 9.0), (7.0, 8.0), "preto"),
     "Byredo_RoseNoMansLand": ("BY", 51.7, (9.8, 3.2), (6.6, 10.5), "prata"),
     "Creed_AventusCologne": ("CR", 89.3, (6.4, 10.5), (5.0, 7.5), "prata"),   # cabe na tampa (meia-espessura 8,9 mm)

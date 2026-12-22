@@ -22,7 +22,7 @@ CAMERAS = {
     "mfk": dict(ALVO_Z=0.0444, DIST=1.0, LENTE=290),
     "crivelli": dict(ALVO_Z=0.0464, DIST=1.484, LENTE=376),
     "byredo": dict(ALVO_Z=0.042, DIST=0.75, LENTE=200, ELEV=3.4),
-    "amouage": dict(ALVO_Z=0.068, DIST=1.0, LENTE=200),
+    "amouage": dict(ALVO_Z=0.0684, DIST=1.0, LENTE=246),
     "creed": dict(ALVO_Z=0.0617, DIST=0.93, LENTE=200, ELEV=2.0),
     "bdk": dict(ALVO_Z=0.066, DIST=1.0, LENTE=200),
     "initio": dict(ALVO_Z=0.054, DIST=0.85, LENTE=200, ELEV=7.0),
