@@ -3,7 +3,6 @@
 .gaveta {
   --erro: #96382b;
   --ok: #4c6741;
-  --texto-2: #655e54; /* mais escuro que o do resto do site: contraste de leitura (AA) sobre o creme */
 }
 
 .loja {
@@ -36,7 +35,7 @@
 
 .loja .rotulo,
 .loja .piramide dt {
-  color: #745f45;
+  color: var(--taupe-texto);
 }
 
 .loja :focus-visible,

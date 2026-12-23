@@ -7,7 +7,7 @@ import { agora, Falha, type App } from './tipos'
 const ESTOQUE_BAIXO = 3
 const VENDIDO = `('pago', 'enviado', 'entregue')`
 
-// O painel é aberto a qualquer visitante da demonstração: por isso nunca mostra nome nem endereço, só cidade e estado.
+// O painel é aberto a qualquer visitante da demonstração: por isso nunca mostra nada que alguém digitou (nome, endereço, cidade), só o estado, que vem de uma lista.
 export const painel = new Hono<App>()
 painel.use(exigirAdmin)
 
@@ -34,7 +34,7 @@ painel.get('/resumo', async (c) => {
 
 painel.get('/pedidos', async (c) => {
   const { results } = await c.env.DB.prepare(
-    `SELECT p.id, p.status, p.total_centavos, p.cidade, p.uf, p.criado_em, SUM(i.quantidade) AS unidades,
+    `SELECT p.id, p.status, p.total_centavos, p.uf, p.criado_em, SUM(i.quantidade) AS unidades,
        GROUP_CONCAT(i.quantidade || '× ' || i.nome || ' ' || i.ml || ' ml', ', ') AS itens
      FROM pedidos p JOIN pedido_itens i ON i.pedido_id = p.id GROUP BY p.id ORDER BY p.criado_em DESC, p.rowid DESC LIMIT 50`,
   ).all()

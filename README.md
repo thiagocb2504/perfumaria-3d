@@ -49,7 +49,7 @@ Decisões que valem a leitura:
 - **A última unidade é vendida uma vez só.** Criar o pedido e baixar o estoque é uma transação única, com `CHECK (estoque >= 0)` no banco. Um teste dispara 6 compras simultâneas da mesma unidade.
 - **Clicar duas vezes não compra duas vezes:** cada tentativa leva uma chave de idempotência, única por cliente.
 - **Pagamento confirmado pelo Stripe, não pela tela:** o webhook tem a assinatura conferida, o valor pago é comparado com o do pedido e avisos repetidos são ignorados. A loja recusa chave que não seja de teste. Sem chave nenhuma, entra uma tela de pagamento simulado.
-- **Sem dado pessoal:** as contas não têm e-mail nem senha, o cookie de sessão é `HttpOnly` e só o hash do token vai para o banco. O painel, aberto a visitantes, não mostra nome nem endereço, e tudo é apagado depois de 7 dias.
+- **Sem dado pessoal:** as contas não têm e-mail nem senha, o cookie de sessão é `HttpOnly` e só o hash do token vai para o banco. O painel, aberto a visitantes, mostra só o estado da entrega, nunca o que alguém digitou, e tudo é apagado depois de 7 dias.
 - **Acessibilidade testada:** as telas principais passam pelo axe (WCAG 2.1 AA) em computador e celular.
 
 ## Estrutura

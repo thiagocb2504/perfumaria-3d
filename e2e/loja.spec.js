@@ -124,11 +124,50 @@ test('sem WebGL a página da casa abre inteira, só sem a borrifada', async ({ p
   await expect(page.locator('.palco3d')).toHaveCount(0)
 })
 
+async function acessibilidade(page, onde) {
+  const { violations } = await new AxeBuilder({ page }).include(onde).withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze()
+  return violations.flatMap((v) => v.nodes.map((n) => `${v.id}: ${n.target} ${n.any[0]?.message ?? ''}`))
+}
+
+test('acessibilidade das páginas do site', async ({ page }) => {
+  await page.goto('/')
+  await expect(page.getByRole('heading', { level: 1, name: 'Perfumaí' })).toBeVisible()
+  await page.locator('.rodape').scrollIntoViewIfNeeded()
+  await page.waitForTimeout(1500) // os textos entram com animação: mede a cor final
+  expect.soft(await acessibilidade(page, '#root'), 'início').toEqual([])
+  await page.goto('/#/casa/creed')
+  await expect(page.getByRole('heading', { level: 1, name: 'Creed' })).toBeVisible()
+  await page.locator('.catalogo').scrollIntoViewIfNeeded()
+  await page.waitForTimeout(1500)
+  expect.soft(await acessibilidade(page, '#root'), 'casa').toEqual([])
+})
+
+test('a página do perfume não pula enquanto carrega', async ({ page }) => {
+  await page.addInitScript(() => {
+    window.pulos = 0
+    new PerformanceObserver((l) => l.getEntries().forEach((e) => (window.pulos += e.value))).observe({ type: 'layout-shift', buffered: true })
+  })
+  await page.route('**/api/produtos/**', async (r) => {
+    await new Promise((ok) => setTimeout(ok, 600)) // internet lenta
+    await r.continue()
+  })
+  await page.goto('/#/perfume/delina')
+  await expect(page.getByRole('heading', { level: 1, name: 'Delina' })).toBeVisible()
+  await page.waitForTimeout(500)
+  expect(await page.evaluate(() => window.pulos)).toBeLessThan(0.1) // limite do Google para "bom"
+})
+
+test('o link tem prévia com imagem', async ({ page, request }) => {
+  await page.goto('/')
+  const meta = (p) => page.locator(`meta[property="og:${p}"]`).getAttribute('content')
+  expect(await meta('description')).toContain('loja de demonstração')
+  const imagem = new URL(await meta('image'))
+  expect(imagem.protocol).toBe('https:')
+  expect((await request.get(imagem.pathname)).headers()['content-type']).toBe('image/jpeg')
+})
+
 test('acessibilidade das telas da loja', async ({ page }) => {
-  const problemas = async (onde) => {
-    const { violations } = await new AxeBuilder({ page }).include(onde).withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze()
-    return violations.flatMap((v) => v.nodes.map((n) => `${v.id}: ${n.target} ${n.any[0]?.message ?? ''}`))
-  }
+  const problemas = (onde) => acessibilidade(page, onde)
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto('/#/loja')
   await expect(page.locator('.produto').first()).toBeVisible()

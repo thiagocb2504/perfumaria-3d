@@ -93,9 +93,7 @@ function Pedidos({ aoMudar }) {
                     <small>{data(p.criado_em)}</small>
                   </td>
                   <td>{p.itens}</td>
-                  <td>
-                    {p.cidade}/{p.uf}
-                  </td>
+                  <td>{p.uf}</td>
                   <td className="num">{reais(p.total_centavos)}</td>
                   <td>
                     <span className={`estado ${p.status}`}>{STATUS[p.status]}</span>

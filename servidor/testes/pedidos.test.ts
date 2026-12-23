@@ -109,7 +109,7 @@ describe('acesso', () => {
     expect((await navegador()('GET', '/pedidos')).status).toBe(401)
   })
 
-  it('o painel só abre para admin e nunca mostra nome ou endereço', async () => {
+  it('o painel só abre para admin e nunca mostra o que alguém digitou na entrega', async () => {
     const [cliente, admin] = [navegador(), navegador()]
     const { corpo } = await comprar(cliente, um)
     expect((await cliente('GET', '/painel/pedidos')).status).toBe(403)
@@ -119,6 +119,7 @@ describe('acesso', () => {
     expect(lista).toContain(corpo.id)
     expect(lista).not.toContain(ENTREGA.nome)
     expect(lista).not.toContain(ENTREGA.rua)
+    expect(lista).not.toContain(ENTREGA.cidade)
   })
 
   it('o painel avança o pedido na ordem e ajusta o estoque', async () => {

@@ -3,9 +3,10 @@
   --bege: #d8c9b4;
   --creme: #f3ede3;
   --taupe: #a28d72;
+  --taupe-texto: #745f45; /* o mesmo tom, mais escuro: letra pequena precisa de contraste (AA) */
   --marrom: #4b463f;
   --papel: #faf6f0; /* creme mais claro, para cards e painéis */
-  --texto-2: rgba(75, 70, 63, 0.72);
+  --texto-2: #655e54;
   --linha: rgba(162, 141, 114, 0.38);
   --mao: 'Shadows Into Light Two', 'Segoe Print', cursive;
   --serifa: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif;
@@ -38,7 +39,9 @@ html {
   pointer-events: none;
 }
 
+/* nunca mais baixo que a tela: enquanto a página carrega, o rodapé fica fora dela e não pula */
 main {
+  min-height: 100svh;
   position: relative;
   z-index: 1;
 }
@@ -64,7 +67,7 @@ main {
   font-weight: 700;
   letter-spacing: 0.32em;
   text-transform: uppercase;
-  color: var(--taupe);
+  color: var(--taupe-texto);
   margin: 0 0 14px;
 }
 
@@ -313,7 +316,7 @@ main {
   font-weight: 600;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--taupe);
+  color: var(--taupe-texto);
   text-decoration: none;
 }
 
@@ -350,7 +353,7 @@ main {
 .sidecar-num {
   font-size: 12px;
   font-weight: 600;
-  color: var(--taupe);
+  color: var(--taupe-texto);
   letter-spacing: 0.08em;
 }
 
@@ -512,7 +515,7 @@ main {
 }
 
 .carrossel-celula:hover .carrossel-nome {
-  color: var(--taupe);
+  color: var(--taupe-texto);
 }
 
 .carrossel-celula:focus-visible {
@@ -567,7 +570,7 @@ main {
 .sobre-destaques span {
   font-family: var(--mao);
   font-size: 30px;
-  color: var(--taupe);
+  color: var(--taupe-texto);
 }
 
 .sobre-destaques h3 {
@@ -649,7 +652,7 @@ main {
   font-weight: 600;
   letter-spacing: 0.24em;
   text-transform: uppercase;
-  color: var(--taupe);
+  color: var(--taupe-texto);
   display: flex;
   align-items: center;
   gap: 12px;
@@ -713,7 +716,7 @@ main {
 }
 
 .filtro-notas button span {
-  color: var(--taupe);
+  color: var(--taupe-texto);
   font-size: 11px;
   margin-left: 3px;
 }
@@ -734,7 +737,7 @@ main {
 
 .filtro-notas .mais {
   border-style: dashed;
-  color: var(--taupe);
+  color: var(--taupe-texto);
 }
 
 .filtro-aviso {
@@ -802,7 +805,7 @@ main {
 }
 
 .sem-foto {
-  color: var(--taupe);
+  color: var(--taupe-texto);
   font-size: 12px;
   font-style: italic;
 }
@@ -826,7 +829,7 @@ main {
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--taupe);
+  color: var(--taupe-texto);
 }
 
 .card-texto h4 {
@@ -894,7 +897,7 @@ main {
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--taupe);
+  color: var(--taupe-texto);
 }
 
 .piramide dd {
@@ -910,7 +913,7 @@ main {
 }
 
 .separador {
-  color: var(--taupe);
+  color: var(--taupe-texto);
 }
 
 .nota.marcada {
@@ -1004,7 +1007,7 @@ main {
   font-weight: 600;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--taupe);
+  color: var(--marrom);
   margin-bottom: 8px;
 }
 
@@ -1041,7 +1044,7 @@ main {
 
 .rodape-fontes {
   font-size: 12px;
-  opacity: 0.75;
+  opacity: 0.9;
 }
 
 /* ---------- celular ---------- */
