@@ -111,6 +111,19 @@ test('pedido cancelado devolve os itens e dá para comprar de novo', async ({ pa
   await expect(page.getByRole('button', { name: 'Carrinho, 1 item' })).toBeVisible()
 })
 
+test('sem WebGL a página da casa abre inteira, só sem a borrifada', async ({ page }) => {
+  await page.addInitScript(() => {
+    const original = HTMLCanvasElement.prototype.getContext
+    HTMLCanvasElement.prototype.getContext = function (tipo, ...resto) {
+      return /webgl/.test(tipo) ? null : original.call(this, tipo, ...resto)
+    }
+  })
+  await page.goto('/#/casa/creed')
+  await expect(page.getByRole('heading', { level: 1, name: 'Creed' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Os perfumes da Creed' })).toBeVisible()
+  await expect(page.locator('.palco3d')).toHaveCount(0)
+})
+
 test('acessibilidade das telas da loja', async ({ page }) => {
   const problemas = async (onde) => {
     const { violations } = await new AxeBuilder({ page }).include(onde).withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze()

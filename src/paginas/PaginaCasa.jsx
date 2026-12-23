@@ -4,6 +4,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useGSAP } from '@gsap/react'
 import Card from '../components/Card.jsx'
 import { SEQUENCIA } from '../components/sequencia.js'
+import { SeFalhar, temWebGL } from '../components/tresD.jsx'
 import FrascoVitrine from '../components/FrascoVitrine.jsx'
 import { MARCAS, notasDe } from '../data/dados.js'
 import { VITRINES } from '../data/vitrines.js'
@@ -85,16 +86,20 @@ export default function PaginaCasa({ slug }) {
             <>
               {/* frasco renderizado no Blender (aparece na hora); a borrifada em 3D entra depois, por cima */}
               <FrascoVitrine slug={marca.slug} info={vitrine} rolagem={rolagem} celular={celular} nome={campeao.nome} />
-              <Suspense fallback={null}>
-                <VistaBorrifada
-                  info={vitrine}
-                  rolagem={rolagem}
-                  celular={celular}
-                  cor={marca.cor_nevoa}
-                  direcao={celular ? 'pessoa' : [-1, 0, 0.12]}
-                  gotas={12000}
-                />
-              </Suspense>
+              {temWebGL() && (
+                <SeFalhar>
+                  <Suspense fallback={null}>
+                    <VistaBorrifada
+                      info={vitrine}
+                      rolagem={rolagem}
+                      celular={celular}
+                      cor={marca.cor_nevoa}
+                      direcao={celular ? 'pessoa' : [-1, 0, 0.12]}
+                      gotas={12000}
+                    />
+                  </Suspense>
+                </SeFalhar>
+              )}
             </>
           ) : (
             <Suspense fallback={<div className="vista3d" />}>

@@ -3,6 +3,7 @@ import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useGSAP } from '@gsap/react'
 import Navbar from './components/Navbar.jsx'
+import { SeFalhar, temWebGL } from './components/tresD.jsx'
 import Inicio from './paginas/Inicio.jsx'
 import { CASAS } from './data/casas.js'
 import { VITRINES } from './data/vitrines.js'
@@ -26,7 +27,7 @@ let preparado = false
 function preparar3D() {
   if (preparado) return
   preparado = true
-  carregarPalco()
+  if (temWebGL()) carregarPalco()
   carregarCasa()
 }
 
@@ -91,10 +92,12 @@ export default function App() {
 
   return (
     <>
-      {com3D && (
-        <Suspense fallback={null}>
-          <Palco3D />
-        </Suspense>
+      {com3D && temWebGL() && (
+        <SeFalhar>
+          <Suspense fallback={null}>
+            <Palco3D />
+          </Suspense>
+        </SeFalhar>
       )}
       <Navbar rota={rota} />
       <main>
