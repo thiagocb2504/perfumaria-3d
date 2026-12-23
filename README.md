@@ -20,7 +20,7 @@ Landing page de uma perfumaria de nicho fictícia com 11 casas (Amouage, BDK, By
 
 ## Destaques
 
-- **11 frascos modelados por código no Blender:** um script Python por frasco (`blender/*.py`) monta vidro, tampa, bico e acabamentos; outro exporta o GLB já otimizado para `public/models/`
+- **11 frascos modelados por código no Blender:** um script Python por frasco (`blender/*.py`) monta vidro, tampa, bico e acabamentos, reunidos em `blender/perfumai_frascos.blend`
 - **Vitrine renderizada:** o frasco da página de cada casa é uma sequência de quadros renderizada no Blender e convertida em WebP; a tampa sai e volta conforme a rolagem, sem carregar o three.js
 - **Borrifada em 3D:** partículas com React Three Fiber saindo do bico, na cor do frasco; no celular a névoa mira em quem olha a tela
 - **3D só quando precisa:** a cena three.js fica num pacote separado, baixado quando o visitante passa o mouse num link de casa ou quando a página fica parada
@@ -58,13 +58,13 @@ Decisões que valem a leitura:
 .
 ├── src/
 │   ├── paginas/        Inicio (carrossel das casas) e PaginaCasa (vitrine, borrifada e catálogo)
-│   ├── components/     cena 3D (Palco3D, Frasco, Borrifada), vitrine, carrossel, cards e menu
+│   ├── components/     cena 3D (Palco3D, Borrifada), vitrine, carrossel, cards e menu
 │   ├── loja/           loja: catálogo, produto, carrinho, checkout, conta e painel
 │   ├── data/           casas, perfumes por marca (marcas/) e medidas das vitrines (vitrines/)
 │   └── rota.js         rotas pelo "#" (#/casa/creed), sem configurar o servidor
 ├── servidor/           API da loja em TypeScript (src/), banco (migrations/) e testes
 ├── e2e/                compra inteira no navegador, com Playwright
-├── public/             modelos GLB, quadros da vitrine, fotos recortadas e logo
+├── public/             quadros da vitrine, fotos recortadas e logo
 ├── blender/            scripts que modelam, ajustam e exportam os frascos
 ├── scripts/            recorte das fotos, notas do Fragrantica e conversão das imagens para WebP
 ├── design/             referências visuais

@@ -396,7 +396,6 @@
           ]
         }
       ],
-      "frasco": "/models/amouage_jubilation40.glb",
       "cor_nevoa": "#e3c27a"
     },
     {
@@ -705,7 +704,6 @@
           "a_revisar": []
         }
       ],
-      "frasco": "/models/bdk_grischarnel.glb",
       "cor_nevoa": "#e8d0ca"
     },
     {
@@ -986,7 +984,6 @@
           "a_revisar": []
         }
       ],
-      "frasco": "/models/byredo_rose.glb",
       "cor_nevoa": "#f0e2bd"
     },
     {
@@ -1313,7 +1310,6 @@
           ]
         }
       ],
-      "frasco": "/models/creed_aventuscologne.glb",
       "cor_nevoa": "#d5dcd8"
     },
     {
@@ -1601,7 +1597,6 @@
           "sem_piramide": true
         }
       ],
-      "frasco": "/models/initio_oudforgreatness.glb",
       "cor_nevoa": "#d9b56a"
     },
     {
@@ -1898,7 +1893,6 @@
           "sem_piramide": true
         }
       ],
-      "frasco": "/models/crivelli_oudmaracuja.glb",
       "cor_nevoa": "#8fa8f0"
     },
     {
@@ -2187,7 +2181,6 @@
           "sem_piramide": true
         }
       ],
-      "frasco": "/models/mfk_baccaratrouge540.glb",
       "cor_nevoa": "#f2c27a"
     },
     {
@@ -2505,7 +2498,6 @@
           ]
         }
       ],
-      "frasco": "/models/nishane_hacivat.glb",
       "cor_nevoa": "#f1e6cf"
     },
     {
@@ -2805,7 +2797,6 @@
           "a_revisar": []
         }
       ],
-      "frasco": "/models/pdm_delina.glb",
       "cor_nevoa": "#f6c6d4"
     },
     {
@@ -3141,7 +3132,6 @@
           ]
         }
       ],
-      "frasco": "/models/sospiro_vibrato.glb",
       "cor_nevoa": "#3fbf9f"
     },
     {
@@ -3432,7 +3422,6 @@
           "sem_piramide": true
         }
       ],
-      "frasco": "/models/xerjoff_erbapura.glb",
       "cor_nevoa": "#4cc6dc"
     }
   ]

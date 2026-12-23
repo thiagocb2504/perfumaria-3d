@@ -2,67 +2,56 @@
   {
     "marca": "Amouage",
     "slug": "amouage",
-    "frasco": "/models/amouage_jubilation40.glb",
     "campeao": "Jubilation 40 Man"
   },
   {
     "marca": "BDK Parfums",
     "slug": "bdk",
-    "frasco": "/models/bdk_grischarnel.glb",
     "campeao": "Gris Charnel"
   },
   {
     "marca": "Byredo",
     "slug": "byredo",
-    "frasco": "/models/byredo_rose.glb",
     "campeao": "Rose of No Man's Land"
   },
   {
     "marca": "Creed",
     "slug": "creed",
-    "frasco": "/models/creed_aventuscologne.glb",
     "campeao": "Aventus Cologne"
   },
   {
     "marca": "Initio Parfums Privés",
     "slug": "initio",
-    "frasco": "/models/initio_oudforgreatness.glb",
     "campeao": "Oud for Greatness"
   },
   {
     "marca": "Maison Crivelli",
     "slug": "crivelli",
-    "frasco": "/models/crivelli_oudmaracuja.glb",
     "campeao": "Oud Maracujá"
   },
   {
     "marca": "Maison Francis Kurkdjian",
     "slug": "mfk",
-    "frasco": "/models/mfk_baccaratrouge540.glb",
     "campeao": "Baccarat Rouge 540"
   },
   {
     "marca": "Nishane",
     "slug": "nishane",
-    "frasco": "/models/nishane_hacivat.glb",
     "campeao": "Hacivat"
   },
   {
     "marca": "Parfums de Marly",
     "slug": "pdm",
-    "frasco": "/models/pdm_delina.glb",
     "campeao": "Delina"
   },
   {
     "marca": "Sospiro",
     "slug": "sospiro",
-    "frasco": "/models/sospiro_vibrato.glb",
     "campeao": "Vibrato"
   },
   {
     "marca": "Xerjoff",
     "slug": "xerjoff",
-    "frasco": "/models/xerjoff_erbapura.glb",
     "campeao": "Erba Pura"
   }
 ]

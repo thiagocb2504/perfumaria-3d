@@ -65,22 +65,15 @@ export default function App() {
     ScrollTrigger.refresh()
   }, [rota.pagina, rota.slug])
 
-  // na página de uma casa o frasco é o maior arquivo: começa a baixar já, junto com o código
-  // (casa com vitrine: a primeira imagem renderizada; senão, o modelo 3D)
+  // na página de uma casa o frasco é o maior arquivo: a primeira imagem dele começa a baixar já, junto com o código
   useEffect(() => {
-    if (!marca?.frasco) return
+    if (!marca) return
     const vitrine = VITRINES[marca.slug]
     const l = document.createElement('link')
     l.rel = 'preload'
-    if (vitrine) {
-      l.as = 'image'
-      l.fetchPriority = 'high'
-      l.href = asset(`vitrine/${marca.slug}/${vitrine.modo === 'tampa' ? 'inicio' : 'q00'}.webp?v=${vitrine.versao || 1}`)
-    } else {
-      l.as = 'fetch'
-      l.crossOrigin = 'anonymous'
-      l.href = asset(marca.frasco)
-    }
+    l.as = 'image'
+    l.fetchPriority = 'high'
+    l.href = asset(`vitrine/${marca.slug}/${vitrine.modo === 'tampa' ? 'inicio' : 'q00'}.webp?v=${vitrine.versao || 1}`)
     document.head.appendChild(l)
     return () => l.remove()
   }, [marca])

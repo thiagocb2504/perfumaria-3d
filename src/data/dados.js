@@ -4,7 +4,6 @@ import { asset } from '../asset.js'
 // Dados do site (src/data/perfumes.json), com os caminhos já prontos para o computador e o GitHub Pages.
 export const MARCAS = dados.marcas.map((m) => ({
   ...m,
-  frasco: asset(m.frasco),
   perfumes: m.perfumes.map((p) => ({ ...p, foto: p.foto_recortada ? asset(p.foto_recortada) : '' })),
 }))
 

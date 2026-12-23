@@ -1,5 +1,5 @@
 // Tempos da animação do frasco (em "segundos de rolagem"), compartilhados entre
-// a página (GSAP, que leva a rolagem de 0 até a duração) e a cena 3D (Frasco).
+// a página (GSAP, que leva a rolagem de 0 até a duração), o frasco (FrascoVitrine) e a borrifada em 3D.
 // Fica num arquivo sem three.js para a página não precisar esperar o 3D carregar.
 export const SEQUENCIA = {
   duracao: 12,

@@ -2,7 +2,7 @@
 
 Cycles: T = exp(-densidade * (1 - cor) * d)      glTF: T = cor_gltf ^ (d / distancia)
 Para dar a mesma cor na espessura típica d (thicknessFactor): distancia = d e cor_gltf = exp(-densidade * (1 - cor) * d).
-Uso (Ubuntu): python3 ajustar_volume_glb.py ../public/models/arquivo.glb
+Uso (Ubuntu): python3 ajustar_volume_glb.py modelos/arquivo.glb
 """
 import json, math, struct, sys
 

@@ -34,6 +34,8 @@ blender/previas/
 *.blend1
 # sequências renderizadas da vitrine (PNG bruto; o site usa public/vitrine em WebP)
 blender/sequencias/
+# modelos exportados do Blender (o site não usa; saem de novo pelo exportar_glb.py)
+blender/modelos/
 
 # servidor local (banco D1 e segredos) e resultados dos testes
 .wrangler/

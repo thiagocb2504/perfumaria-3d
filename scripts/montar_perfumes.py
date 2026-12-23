@@ -1,6 +1,6 @@
 """Monta src/data/perfumes.json (formato do roteiro, item 4.1) a partir da pesquisa de cada marca.
 
-Entrada: src/data/marcas/<slug>.json (um por marca, feito na pesquisa) + src/frascos.js (frasco 3D e cor da névoa).
+Entrada: src/data/marcas/<slug>.json (um por marca, feito na pesquisa) + src/frascos.js (cor da névoa).
 Marca ainda sem pesquisa entra só com os nomes dos perfumes do roteiro e tudo marcado "a revisar".
 Uso: python3 scripts/montar_perfumes.py
 """
@@ -47,11 +47,11 @@ def slug(txt):
 
 
 def frascos():
-    """lê id, url do frasco e cor da névoa de src/frascos.js"""
+    """lê id e cor da névoa de src/frascos.js"""
     js = open(os.path.join(RAIZ, "src", "frascos.js"), encoding="utf-8").read()
     saida = {}
-    for m in re.finditer(r"id: '([a-z]+)'.*?url: '([^']+)'.*?cor_nevoa: '([^']+)'", js):
-        saida[m.group(1)] = {"frasco": m.group(2), "cor_nevoa": m.group(3)}
+    for m in re.finditer(r"id: '([a-z]+)'.*?cor_nevoa: '([^']+)'", js):
+        saida[m.group(1)] = {"cor_nevoa": m.group(2)}
     return saida
 
 
@@ -90,7 +90,7 @@ def main():
     json.dump({"marcas": marcas}, open(SAIDA, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     # resumo leve para a página inicial, o menu e o carrossel (o arquivo completo só carrega nas casas)
     resumo = [
-        {"marca": m["marca"], "slug": m["slug"], "frasco": m.get("frasco", ""), "campeao": next((p for p in m["perfumes"] if p.get("campeao")), m["perfumes"][0])["nome"]}
+        {"marca": m["marca"], "slug": m["slug"], "campeao": next((p for p in m["perfumes"] if p.get("campeao")), m["perfumes"][0])["nome"]}
         for m in marcas
     ]
     json.dump(resumo, open(os.path.join(os.path.dirname(SAIDA), "casas.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)

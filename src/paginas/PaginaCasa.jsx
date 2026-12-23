@@ -14,10 +14,9 @@ import { useDados } from '../loja/api.js'
 import { useCelular } from '../useCelular.js'
 
 const NOTAS_VISIVEIS = 14
-const Vista3D = lazy(() => import('../components/Vista3D.jsx'))
 const VistaBorrifada = lazy(() => import('../components/VistaBorrifada.jsx'))
 
-// Página de uma casa: palco fixo com a história e o frasco 3D do campeão (a rolagem tira a tampa,
+// Página de uma casa: palco fixo com a história e o frasco do campeão (a rolagem tira a tampa,
 // borrifa e fecha), depois o catálogo de 10 perfumes com filtro por nota e as casas vizinhas.
 export default function PaginaCasa({ slug }) {
   const marca = MARCAS.find((m) => m.slug === slug)
@@ -82,40 +81,21 @@ export default function PaginaCasa({ slug }) {
     <div ref={raiz} className="casa" style={{ '--cor-marca': marca.cor_nevoa }}>
       <section className="casa-palco" ref={palco}>
         <div className="casa-cena">
-          {vitrine ? (
-            <>
-              {/* frasco renderizado no Blender (aparece na hora); a borrifada em 3D entra depois, por cima */}
-              <FrascoVitrine slug={marca.slug} info={vitrine} rolagem={rolagem} celular={celular} nome={campeao.nome} />
-              {temWebGL() && (
-                <SeFalhar>
-                  <Suspense fallback={null}>
-                    <VistaBorrifada
-                      info={vitrine}
-                      rolagem={rolagem}
-                      celular={celular}
-                      cor={marca.cor_nevoa}
-                      direcao={celular ? 'pessoa' : [-1, 0, 0.12]}
-                      gotas={12000}
-                    />
-                  </Suspense>
-                </SeFalhar>
-              )}
-            </>
-          ) : (
-            <Suspense fallback={<div className="vista3d" />}>
-              <Vista3D
-                frasco={marca}
-                rolagem={rolagem}
-                lado={celular ? 0 : 0.13}
-                alto={celular ? 0 : 0.05}
-                centroPx={celular ? window.innerHeight * 0.33 : undefined}
-                tamanho={celular ? 0.72 : 0.85}
-                ocupa={celular ? 0.86 : 0.42}
-                centrarBancada={celular}
-                jatoY={celular ? -0.75 : 0}
-                gotas={celular ? 6000 : 12000}
-              />
-            </Suspense>
+          {/* frasco renderizado no Blender (aparece na hora); a borrifada em 3D entra depois, por cima */}
+          <FrascoVitrine slug={marca.slug} info={vitrine} rolagem={rolagem} celular={celular} nome={campeao.nome} />
+          {temWebGL() && (
+            <SeFalhar>
+              <Suspense fallback={null}>
+                <VistaBorrifada
+                  info={vitrine}
+                  rolagem={rolagem}
+                  celular={celular}
+                  cor={marca.cor_nevoa}
+                  direcao={celular ? 'pessoa' : [-1, 0, 0.12]}
+                  gotas={12000}
+                />
+              </Suspense>
+            </SeFalhar>
           )}
           <div className="casa-texto">
             <p className="rotulo">

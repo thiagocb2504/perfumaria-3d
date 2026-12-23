@@ -4,7 +4,7 @@ Geometria, materiais e demais extensões ficam como estão; só as imagens mudam
 Texturas maiores que LADO_MAX são reduzidas (o frasco ocupa no máximo ~500 px na tela).
 Mapas normais usam qualidade mais alta, porque erros neles viram relevo falso.
 
-Uso (Ubuntu): ~/.venvs/recorte/bin/python blender/otimizar_glb.py public/models/*.glb
+Uso (Ubuntu): ~/.venvs/recorte/bin/python blender/otimizar_glb.py blender/modelos/*.glb
 Rodar de novo num arquivo já otimizado não faz nada (só PNG é convertido).
 """
 

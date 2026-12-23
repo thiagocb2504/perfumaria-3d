@@ -3,7 +3,7 @@
 Uso dentro do Blender: definir COLECAO e ARQUIVO (nome do .glb) e rodar com exec().
 - Copia os objetos, aplica modificadores e junta as peças (menos chamadas de desenho).
 - Objetos com cor por vértice (degradê) ficam separados, para o degradê não vazar para outras peças.
-- Salva em public/models/ do projeto.
+- Salva em blender/modelos/ (fora do Git; o site mostra os frascos por imagens, não pelo GLB).
 - Fase 4: se TAMPA (lista de nomes) for definida, essas peças viram um nó separado "Tampa" (o site tira a tampa)
   e o ponto de saída do spray (propriedade bocal_mm do objeto *_Bico) vira um nó vazio "Bocal".
 """
@@ -13,7 +13,7 @@ PROJETO = r"\\wsl.localhost\Ubuntu-26.04\home\thiagobrito\perfumaria-3d"
 COLECAO = globals().get("COLECAO")
 ARQUIVO = globals().get("ARQUIVO")
 TAMPA = set(globals().get("TAMPA") or [])
-destino = os.path.join(PROJETO, "public", "models")
+destino = os.path.join(PROJETO, "blender", "modelos")
 os.makedirs(destino, exist_ok=True)
 
 col = bpy.data.collections[COLECAO]
